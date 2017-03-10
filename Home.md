@@ -6,11 +6,11 @@
 
 First and foremost, this plugin is made to help you refactor. To that end, its near- and mid-term goals include
 
-1. Generated CRC Model reports (HTML and Markdown friendly) with hyperlinks to associated source code.
-2. Auto-generated Object responsibilities based on parsable documentation annotations, e.g., JSDoc @descriptions.
-3. [Code smell](https://refactoring.guru/smells/smells) detection over time.
+1. Automated CRC Model reports with hyperlinks to associated source code.
+2. Auto-generated Object responsibilities based on annotations, e.g., JSDoc @descriptions, `git` logs, etc.
+3. [Code smell](https://refactoring.guru/smells/smells) detection, over time.
 4. Refactoring recommendations with hyperlinks to popular refactoring catalogs (e.g., [Refactoring Guru](https://refactoring.guru/catalog) and Martin Fowler's [Catalog of Refactorings](https://refactoring.com/catalog/)).
-5. Static source code analysis metrics within time-ranges. These metrics must formally substantiate the previously mentioned goals to avoid [data puke reports](https://www.kaushik.net/avinash/digital-dashboards-strategic-tactical-best-practices-tips-examples/):
+5. Static source code metrics within time-ranges. These metrics must formally substantiate the previously mentioned goals to avoid [data puke reports](https://www.kaushik.net/avinash/digital-dashboards-strategic-tactical-best-practices-tips-examples/):
 
     a. Total/Average SLOC (source lines of code)
 
