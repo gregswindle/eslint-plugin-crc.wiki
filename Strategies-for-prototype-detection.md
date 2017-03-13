@@ -1,14 +1,18 @@
 ## 1. JavaScript object prototypes
 
-Despite ES6 nomenclature, JavaScript has no classes. JavaScript is a **prototype-based language** in which  properties and methods are defined on the Objects' constructor functions, not the object instances themselves.
+Contrary to ES6, ES7, and ES8 keywords and nomenclature, JavaScript has no classes. JavaScript is a **prototype-based language** in which  properties and methods are defined on the Objects' constructor functions, not the object instances themselves.
 
 > Prototypes are the mechanism by which JavaScript objects inherit features from one another, and they work differently than inheritance mechanisms in classical object-oriented programming languages. In this article we explore that difference, explain how prototype chains work, and look at how the prototype property can be used to add methods to existing constructors.<sup>[\[1\]](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_prototypes#A_prototype-based_language)</sup>
 
 Please reference [the MDN article "Object prototypes"](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_prototypes) for an overview of object prototypes and how they differ from Classes and their instances.
 
-## 2. Two definitions for identifying objects' prototypes
+## 2. Definitions for identifying objects' prototypes
+
+In JavaScript runtime contexts, we can discover an object's prototype using either `Object.getPrototypeOf` or `Reflect.getPrototypeOf`. These methods are not available for execution during static code analysis, however, so we need to define strategies for identifying an object's prototype based on a program's abstract syntax tree.
 
 The article "JSClassFinder: A Tool to Detect Class-like Structures in JavaScript" prescribes two definitions for identifying what the authors call "classes":<sup>[\[2\]](https://arxiv.org/pdf/1602.05891.pdf)</sup>
+
+> **Note**: In the following definitions, the variable _A_ (object attributes) is synonymous with the official ECMAScript term `property`.
 
 ### 2.1. Definition 1
 
@@ -41,13 +45,14 @@ Assuming that (`C1`,_A1_,_M1_) and (`C2`,_A2_,_M2_) are objects in a program _P_
 
 ### 2.3. Definition 3 - `extends`
 
-## 3. Identifying objects' prototypes in an (Espree) abstract syntax tree (AST)
+## 3. Identifying objects' prototypes in an ([Espree](https://github.com/eslint/espree)-based) abstract syntax tree (AST)
 
 Let's shift out gazes away from the fields of Academe and cast them down to our keyboards.
 
 ### 3.1. Definition 1 JavaScript examples
 
-View the [examples' abstract syntax tree on AST Explorer](https://astexplorer.net/#/gist/b57a7b2a4abea3b7528b8b47a4486714/latest)
+View the full [examples' abstract syntax tree on AST Explorer](https://astexplorer.net/#/gist/b57a7b2a4abea3b7528b8b47a4486714/latest). You can also review the full source code in [es5-object-prototypes.js](https://github.com/gregswindle/eslint-plugin-crc/blob/develop/tests/fixtures/es5-object-prototypes.js), which is the fixture for `eslint-plugin-crc`'s Mocha specifications.
+
 ```javascript
 // _P_ must have a function with name `C`.
 // FunctionDeclaration
@@ -89,8 +94,7 @@ bob.greet();
 // Hi, I am Bob, the Builder
 ```
 
-
 ## References
 
-###### [1]. Silva, L. H., Hovadick, D., Valente, M. T., Bergel, A., Anquetil, N., & Etien, A. (2016, February 18). JSClassFinder: A Tool to Detect Class-like Structures in JavaScript. Retrieved March 12, 2017, from https://arxiv.org/pdf/1602.05891.pdf
-###### [2]. Mozilla Developer Network and individual contributors. (2016, March 11). Object prototypes. Retrieved March 12, 2017, from https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_prototypes
+###### [1] Silva, L. H., Hovadick, D., Valente, M. T., Bergel, A., Anquetil, N., & Etien, A. (2016, February 18). JSClassFinder: A Tool to Detect Class-like Structures in JavaScript. Retrieved March 12, 2017, from https://arxiv.org/pdf/1602.05891.pdf
+###### [2] Mozilla Developer Network and individual contributors. (2016, March 11). Object prototypes. Retrieved March 12, 2017, from https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_prototypes
