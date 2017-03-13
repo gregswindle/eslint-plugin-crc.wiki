@@ -1,4 +1,4 @@
-## JavaScript object prototypes
+## 1. JavaScript object prototypes
 
 Despite ES6 nomenclature, JavaScript has no classes. JavaScript is a **prototype-based language** in which  properties and methods are defined on the Objects' constructor functions, not the object instances themselves.
 
@@ -6,11 +6,11 @@ Despite ES6 nomenclature, JavaScript has no classes. JavaScript is a **prototype
 
 Please reference [the MDN article "Object prototypes"](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_prototypes) for an overview of object prototypes and how they differ from Classes and their instances.
 
-## Two definitions for identifying objects' prototypes
+## 2. Two definitions for identifying objects' prototypes
 
 The article "JSClassFinder: A Tool to Detect Class-like Structures in JavaScript" prescribes two definitions for identifying what the authors call "classes":<sup>[\[2\]](https://arxiv.org/pdf/1602.05891.pdf)</sup>
 
-### Definition 1
+### 2.1. Definition 1
 
 An object is a tuple (_C_,_A_,_M_), where 
 
@@ -32,39 +32,63 @@ Moreover, an object (`C`,_A_,_M_), defined in a program _P_, must respect the fo
     * function `C` must include an assignment `this.m = function {Exp}` or 
     * _P_ must include an assignment `C.prototype.m = function {Exp}`.
 
-### Definition 2 
+### 2.2. Definition 2 
 
 Assuming that (`C1`,_A1_,_M1_) and (`C2`,_A2_,_M2_) are objects in a program _P_, we define that `C2` is a prototype of `C1` if one of the following conditions holds:
 
 * _P_ includes an assignment `C2.prototype = new C1()`.
 * _P_ includes an assignment `C2.prototype = Object.create(C1.prototype)`.
 
-## Identifying objects' prototypes in an (Espree) abstract syntax tree (AST)
+### 2.3. Definition 3 - `extends`
+
+## 3. Identifying objects' prototypes in an (Espree) abstract syntax tree (AST)
 
 Let's shift out gazes away from the fields of Academe and cast them down to our keyboards.
 
-### Definition 1: JavaScript examples
+### 3.1. Definition 1 JavaScript examples
 
-
-
+View the [examples' abstract syntax tree on AST Explorer](https://astexplorer.net/#/gist/b57a7b2a4abea3b7528b8b47a4486714/latest)
 ```javascript
 // _P_ must have a function with name `C`.
-// ...as a Function Declaration
+// FunctionDeclaration
 function Person() {
   this.canTalk = true;
 };
 
-// ...as a Variable Declaration
+// VariableDeclaration > VariableDeclarator > FunctionExpression
 var Person = function () {
   this.canTalk = true;
 };
 
+// Person    === Program / body[2] / ExpressionStatement / AssignmentExpression / left:MemberExpression / object:MemberExpression / object: Identifier
+// prototype === Program / body[2] / ExpressionStatement / AssignmentExpression / left:MemberExpression / object:MemberExpression / object:prototype
 Person.prototype.greet = function() {
   if (this.canTalk) {
     console.log('Hi, I am ' + this.name);
   }
 };
+
+// Employee === Program / body[3] / VariableDeclaration / declarations[0]:VariableDeclarator
+var Employee = function(name, title) {
+  Person.call(this);
+  this.name = name;
+  this.title = title;
+};
+
+Employee.prototype = Object.create(Person.prototype);
+Employee.prototype.constructor = Employee;
+
+Employee.prototype.greet = function() {
+  if (this.canTalk) {
+    console.log('Hi, I am ' + this.name + ', the ' + this.title);
+  }
+};
+
+var bob = new Employee('Bob', 'Builder');
+bob.greet();
+// Hi, I am Bob, the Builder
 ```
+
 
 ## References
 
