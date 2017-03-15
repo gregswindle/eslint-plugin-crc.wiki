@@ -1,4 +1,4 @@
-## Product status
+## `eslint-plugin-crc` status
 
 | Documentation | Security | Quality | Coverage | Build | Dependencies |
 |:---|:---|:---|:---|:---|:---|
