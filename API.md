@@ -1,0 +1,178 @@
+## Classes
+
+<dl>
+<dt><a href="#CrcModelList">CrcModelList</a></dt>
+<dd><p>Generates an ordered list of <code>CrcModels</code> based on source code strings or
+buffers.</p>
+</dd>
+<dt><a href="#CrcModel">CrcModel</a></dt>
+<dd><p>Represents a Class-Responsibility-Collaboration model, which expresses the
+scope of an object&#39;s behaviors (responsibilities) and the objects it depends
+on to fulfill its responsibilities (collaborators).</p>
+</dd>
+</dl>
+
+<a name="CrcModelList"></a>
+
+## CrcModelList
+Generates an ordered list of `CrcModels` based on source code strings or
+buffers.
+
+**Kind**: global class  
+
+* [CrcModelList](#CrcModelList)
+    * [new CrcModelList(code, [astParsingOptions])](#new_CrcModelList_new)
+    * [.filterBy(predicate)](#CrcModelList+filterBy) ⇒ <code>array</code>
+    * [.find(predicate)](#CrcModelList+find) ⇒ <code>array</code>
+    * [.getPrototypeOf(crcModel)](#CrcModelList+getPrototypeOf) ⇒ <code>[CrcModel](#CrcModel)</code>
+    * [.groupBy(property, predicate)](#CrcModelList+groupBy) ⇒ <code>array</code>
+
+<a name="new_CrcModelList_new"></a>
+
+### new CrcModelList(code, [astParsingOptions])
+Create a hadow of `CrcModelList`.
+
+
+| Param | Type | Description |
+| --- | --- | --- |
+| code | <code>string</code> &#124; <code>buffer</code> | The source code to be analyzed. |
+| [astParsingOptions] | <code>object</code> | [Espree parsing options](https://github.com/eslint/espree/blob/master/espree.js#L624) defining how to tokenize the AST. |
+
+<a name="CrcModelList+filterBy"></a>
+
+### crcModelList.filterBy(predicate) ⇒ <code>array</code>
+Traverses the ast, returning an array of all elements predicate returns
+truthy for.
+
+**Kind**: instance method of <code>[CrcModelList](#CrcModelList)</code>  
+**Returns**: <code>array</code> - Returns a new, filtered array of zero or more CrcModels.  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| predicate | <code>function</code> &#124; <code>object</code> | The function or identity invoked per iteration. |
+
+<a name="CrcModelList+find"></a>
+
+### crcModelList.find(predicate) ⇒ <code>array</code>
+Iterates over the CrcModels collection, returning the first element
+predicate returns truthy for.
+
+**Kind**: instance method of <code>[CrcModelList](#CrcModelList)</code>  
+**Returns**: <code>array</code> - Returns the matched CrcModel, else undefined.  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| predicate | <code>function</code> &#124; <code>object</code> | The function or object literal "matcher" invoked per iteration. |
+
+**Example**  
+```js
+let alpha = crcModelList.find({name: 'Alpha'});
+// => [object Object] // Alpha reference
+```
+<a name="CrcModelList+getPrototypeOf"></a>
+
+### crcModelList.getPrototypeOf(crcModel) ⇒ <code>[CrcModel](#CrcModel)</code>
+GetPrototypeOf - Finds a CrcModel's prototype
+
+**Kind**: instance method of <code>[CrcModelList](#CrcModelList)</code>  
+**Returns**: <code>[CrcModel](#CrcModel)</code> - The prototype of the crcModel, or undefined if
+not found.  
+
+| Param | Type |
+| --- | --- |
+| crcModel | <code>[CrcModel](#CrcModel)</code> | 
+
+<a name="CrcModelList+groupBy"></a>
+
+### crcModelList.groupBy(property, predicate) ⇒ <code>array</code>
+Creates an object composed transformed AST nodes, each of which has
+property <code>name</code>. The <code>name</code> acts as "key" that can
+be used by other methods like [find](#CrcModelList+find). The order
+of grouped values is determined by the order they occur in the AST.
+
+**Kind**: instance method of <code>[CrcModelList](#CrcModelList)</code>  
+**Returns**: <code>array</code> - Returns the composed aggregate object array.  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| property | <code>string</code> | The property/key to group by. |
+| predicate | <code>function</code> &#124; <code>object</code> | The iteratee to transform keys. |
+
+<a name="CrcModel"></a>
+
+## CrcModel
+Represents a Class-Responsibility-Collaboration model, which expresses the
+scope of an object's behaviors (responsibilities) and the objects it depends
+on to fulfill its responsibilities (collaborators).
+
+**Kind**: global class  
+
+* [CrcModel](#CrcModel)
+    * [new CrcModel(name, [options])](#new_CrcModel_new)
+    * [.factory(options, ast)](#CrcModel.factory) ⇒ <code>[CrcModel](#CrcModel)</code>
+
+<a name="new_CrcModel_new"></a>
+
+### new CrcModel(name, [options])
+Create a shadow Class-Responsibility-Collaboration model.
+
+
+| Param | Type | Description |
+| --- | --- | --- |
+| name | <code>string</code> | The source code identifier of the class or object to be modeled. |
+| [options] | <code>object</code> | A parameter object that optionally sets all of the CrcModel's properties. |
+| [options.collaborators] | <code>array</code> | A collection of zero or more CrcModels that this object depends on. |
+| [options.references] | <code>array</code> | A collection of zero or more Espree Tokens representing where this object is used in the source code. |
+| [options.identifier] | <code>object</code> | An Espree Identifier object. |
+| [options.responsibilities] | <code>array</code> | A list of data this object must maintain and/or operations it must perform. |
+| [options.declaration] | <code>object</code> | The Espree Identifier that represents "where" this object was declared into being. |
+
+<a name="CrcModel.factory"></a>
+
+### CrcModel.factory(options, ast) ⇒ <code>[CrcModel](#CrcModel)</code>
+**Kind**: static method of <code>[CrcModel](#CrcModel)</code>  
+**Returns**: <code>[CrcModel](#CrcModel)</code> - A shadow of CrcModel.  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| options | <code>object</code> | A parameter object that optionally sets all of the CrcModel's properties. |
+| options.name | <code>string</code> | The source code identifier of the class or object to be modeled. |
+| [options.collaborators] | <code>array</code> | A collection of zero or more CrcModels that this object depends on. |
+| options.references | <code>array</code> | A collection of zero or more Espree Tokens representing where this object is used in the source code. |
+| [options.identifier] | <code>object</code> | An Espree Identifier object. |
+| [options.responsibilities] | <code>array</code> | A list of data this object must maintain and/or operations it must perform. |
+| [options.declaration] | <code>object</code> | The Espree Identifier that represents "where" this object was declared into being. |
+| ast | <code>object</code> | The Espree abstract syntax tree used to analyze the codebase. |
+
+---
+### HTML-based JSDoc API documentation
+
+#### 1. Clone the repository.
+
+```bash
+$ git clone https://github.com/gregswindle/eslint-plugin-crc.git && cd $_
+```
+
+#### 2. Install all dependencies with `npm` or `yarn`.
+
+##### 2.1. `npm`
+```bash
+$ npm install
+```
+
+##### 2.2. `yarn`
+
+```bash
+$ yarn install
+```
+#### 3. Create the documentation.
+
+```bash
+$ npm run docs
+```
+
+#### 4. View in your browser.
+
+```bash
+$ open ./docs/index.html
+```
