@@ -16,34 +16,52 @@ The article "JSClassFinder: A Tool to Detect Class-like Structures in JavaScript
 
 ### 2.1. Definition 1
 
-An object is a tuple (_C_,_A_,_M_), where 
+An object is a tuple (`C`, _A_, _M_), where
 
 * `C` is the object name,
-* _A_ = {_a<sub>1</sub>_, _a<sub>2</sub>_, . . . , _a<sub>p</sub>_} are the attributes defined by the object, and 
-* _M_ = {_m<sub>1</sub>_, _m<sub>2</sub>_, . . . , _m<sub>q</sub>_} are the methods. 
+* _A_ = {_a<sub>1</sub>_, _a<sub>2</sub>_, . . . , _a<sub>p</sub>_} are the attributes defined by the object, and
+* _M_ = {_m<sub>1</sub>_, _m<sub>2</sub>_, . . . , _m<sub>q</sub>_} are the methods.
 
-Moreover, an object (`C`,_A_,_M_), defined in a program _P_, must respect the following conditions:
+Moreover, an object (`C`, _A_, _M_), defined in a program _P_, must respect the following conditions:
 
 * _P_ must have a function with name `C`.
 * _P_ must include at least one expression of type `new C()` or `Object.create(C.prototype)`.
-* For each _a_ ∈ _A_, 
+* For each _a_ ∈ _A_,
 
-    * The function `C` must include an assignment `this.a = Exp` or 
+    * The function `C` must include an assignment `this.a = Exp` or
     * _P_ must include an assignment `C.prototype.a = Exp`.
 
-* For each _m_ ∈ _M_, 
+* For each _m_ ∈ _M_,
 
-    * function `C` must include an assignment `this.m = function {Exp}` or 
+    * function `C` must include an assignment `this.m = function {Exp}` or
     * _P_ must include an assignment `C.prototype.m = function {Exp}`.
 
-### 2.2. Definition 2 
+### 2.2. Definition 2
 
-Assuming that (`C1`,_A1_,_M1_) and (`C2`,_A2_,_M2_) are objects in a program _P_, we define that `C2` is a prototype of `C1` if one of the following conditions holds:
+Assuming that (`C1`, _A1_, _M1_) and (`C2`, _A2_, _M2_) are objects in a program _P_, we define that `C2` is a prototype of `C1` if one of the following conditions holds:
 
 * _P_ includes an assignment `C2.prototype = new C1()`.
 * _P_ includes an assignment `C2.prototype = Object.create(C1.prototype)`.
 
 ### 2.3. Definition 3 - `extends`
+
+ECMAScript 2015 (aka ECMAScript 6) introduced the `Class` syntax, which is a form of syntactic-sugar around Object prototypes. When using `Classes`, we express prototypal inheritance with the `extends` keyword <sup>[\[3\]](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)</sup>:
+
+```javascript
+class CrcModelMarkdownFormatter extends CrcModelFormatter {
+    // stuff here
+}
+```
+Assuming that (`C1`, _A1_, _M1_) and (`C2`, _A2_, _M2_) are objects in a program _P_, we define that `C2` is a prototype of `C1` if one of the following conditions holds:
+
+* _P_ includes a declaration `class C2 extends C1`.
+
+### 2.4. Definition 4 - `Object.setPrototypeOf`
+
+ECMAScript 6 also introduced the static method `Object.setPrototypeOf` to enable prototypal inheritance.
+
+Assuming that (`C1`, _A1_, _M1_) and (`C2`, _A2_, _M2_) are objects in a program _P_, we define that `C2` is a prototype of `C1` if _P_ includes an expression `Object.setPrototypeOf(C2.prototype, C1)`.
+
 
 ## 3. Identifying objects' prototypes in an ([Espree](https://github.com/eslint/espree)-based) abstract syntax tree (AST)
 
@@ -97,4 +115,5 @@ bob.greet();
 ## References
 
 ###### [1] Silva, L. H., Hovadick, D., Valente, M. T., Bergel, A., Anquetil, N., & Etien, A. (2016, February 18). JSClassFinder: A Tool to Detect Class-like Structures in JavaScript. Retrieved March 12, 2017, from https://arxiv.org/pdf/1602.05891.pdf
-###### [2] Mozilla Developer Network and individual contributors. (2016, March 11). Object prototypes. Retrieved March 12, 2017, from https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_prototypes
+###### [2] Mozilla Developer Network and individual contributors. (2017, March 11). Object prototypes. Retrieved March 12, 2017, from https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_prototypes
+###### [3] Mozilla Developer Network and individual contributors. (2017, March 10). Classes. Retrieved March 15, 2017, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
