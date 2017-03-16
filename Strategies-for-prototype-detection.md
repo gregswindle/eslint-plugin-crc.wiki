@@ -2,7 +2,7 @@
 
 Contrary to ES6, ES7, and ES8 keywords and nomenclature, JavaScript has no classes. JavaScript is a **prototype-based language** in which  properties and methods are defined on the Objects' constructor functions, not the object instances themselves.
 
-> Prototypes are the mechanism by which JavaScript objects inherit features from one another, and they work differently than inheritance mechanisms in classical object-oriented programming languages. In this article we explore that difference, explain how prototype chains work, and look at how the prototype property can be used to add methods to existing constructors.<sup>[\[1\]](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_prototypes#A_prototype-based_language)</sup>
+> Prototypes are the mechanism by which JavaScript objects inherit features from one another, and they work differently than inheritance mechanisms in classical object-oriented programming languages...each object has a prototype object, whose constructor defines its properties and methods. The object's prototype acts as a template object. An object's prototype object may also have a prototype object, which it inherits methods and properties from, and so on. This is often referred to as a prototype chain, and explains why different objects have properties and methods defined on other objects available to them. <sup>[\[1\]](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_prototypes#A_prototype-based_language)</sup>
 
 Please reference [the MDN article "Object prototypes"](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_prototypes) for an overview of object prototypes and how they differ from Classes and their instances.
 
@@ -45,7 +45,7 @@ Assuming that (`C1`, _A1_, _M1_) and (`C2`, _A2_, _M2_) are objects in a program
 
 ### 2.3. Definition 3 - `extends`
 
-ECMAScript 2015 (aka ECMAScript 6) introduced the `Class` syntax, which is a form of syntactic-sugar around Object prototypes. When using `Classes`, we express prototypal inheritance with the `extends` keyword <sup>[\[3\]](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)</sup>:
+ECMAScript 2015 (aka ECMAScript 6) introduced the `Class` syntax, which is a form of syntactic-sugar around Object prototypes. When using `Classes`, we express prototypal inheritance with the `extends` keyword <sup>[\[3\]](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)</sup>, e.g.,
 
 ```javascript
 class CrcModelMarkdownFormatter extends CrcModelFormatter {
@@ -69,7 +69,7 @@ Let's shift out gazes away from the fields of Academe and cast them down to our 
 
 ### 3.1. Definition 1 JavaScript examples
 
-View the full [examples' abstract syntax tree on AST Explorer](https://astexplorer.net/#/gist/b57a7b2a4abea3b7528b8b47a4486714/latest). You can also review the full source code in [es5-object-prototypes.js](https://github.com/gregswindle/eslint-plugin-crc/blob/develop/tests/fixtures/es5-object-prototypes.js), which is the fixture for `eslint-plugin-crc`'s Mocha specifications.
+View the full [example's abstract syntax tree on AST Explorer](https://astexplorer.net/#/gist/b57a7b2a4abea3b7528b8b47a4486714/f0a3d91908343fee1246183ba0d14b89e0d81ae3). You can also review the full source code in [es5-object-prototypes.js](https://github.com/gregswindle/eslint-plugin-crc/blob/develop/tests/fixtures/es5-object-prototypes.js), which is the fixture for `eslint-plugin-crc`'s Mocha specifications.
 
 ```javascript
 // _P_ must have a function with name `C`.

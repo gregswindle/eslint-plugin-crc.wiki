@@ -1,6 +1,10 @@
 ## Classes
 
 <dl>
+<dt><a href="#CrcModelFormatter">CrcModelFormatter</a></dt>
+<dd><p>Transforms one or more <code>CrcModel</code> objects into  human-readable,
+HTML- and markdown-friendly tables, aka &quot;cards&quot;.</p>
+</dd>
 <dt><a href="#CrcModelList">CrcModelList</a></dt>
 <dd><p>Generates an ordered list of <code>CrcModels</code> based on source code strings or
 buffers.</p>
@@ -11,6 +15,41 @@ scope of an object&#39;s behaviors (responsibilities) and the objects it depends
 on to fulfill its responsibilities (collaborators).</p>
 </dd>
 </dl>
+
+<a name="CrcModelFormatter"></a>
+
+## CrcModelFormatter
+Transforms one or more `CrcModel` objects into  human-readable,
+HTML- and markdown-friendly tables, aka "cards".
+
+**Kind**: global class  
+
+* [CrcModelFormatter](#CrcModelFormatter)
+    * [new CrcModelFormatter(template)](#new_CrcModelFormatter_new)
+    * [.format(crcModels)](#CrcModelFormatter+format) ⇒ <code>string</code>
+
+<a name="new_CrcModelFormatter_new"></a>
+
+### new CrcModelFormatter(template)
+Constructor - Creates a `CrcModelFormatter` object.
+
+
+| Param | Type | Description |
+| --- | --- | --- |
+| template | <code>string</code> | A lodash-compliant template string. |
+
+<a name="CrcModelFormatter+format"></a>
+
+### crcModelFormatter.format(crcModels) ⇒ <code>string</code>
+Format - Generaters CRC Model "cards" out of a list of `CrcModels`.
+
+**Kind**: instance method of <code>[CrcModelFormatter](#CrcModelFormatter)</code>  
+**Returns**: <code>string</code> - HTML of human-readable CRC Models.  
+**Requires**: <code>{@link https://lodash.com/docs/4.17.4#template lodash#template}</code>  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| crcModels | <code>[Array.&lt;CrcModel&gt;](#CrcModel)</code> | An array of `CrcModel` objects. |
 
 <a name="CrcModelList"></a>
 
