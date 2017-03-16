@@ -63,7 +63,7 @@ buffers.
     * [new CrcModelList(code, [astParsingOptions])](#new_CrcModelList_new)
     * [.filterBy(predicate)](#CrcModelList+filterBy) ⇒ <code>array</code>
     * [.find(predicate)](#CrcModelList+find) ⇒ <code>array</code>
-    * [.getPrototypeOf(crcModel)](#CrcModelList+getPrototypeOf) ⇒ <code>[CrcModel](#CrcModel)</code>
+    * [.getPrototypeOf(crcModel)](#CrcModelList+getPrototypeOf) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>undefined</code>
     * [.groupBy(property, predicate)](#CrcModelList+groupBy) ⇒ <code>array</code>
 
 <a name="new_CrcModelList_new"></a>
@@ -110,12 +110,13 @@ let alpha = crcModelList.find({name: 'Alpha'});
 ```
 <a name="CrcModelList+getPrototypeOf"></a>
 
-### crcModelList.getPrototypeOf(crcModel) ⇒ <code>[CrcModel](#CrcModel)</code>
-GetPrototypeOf - Finds a CrcModel's prototype
+### crcModelList.getPrototypeOf(crcModel) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>undefined</code>
+Find a `CrcModel`'s prototype.
 
 **Kind**: instance method of <code>[CrcModelList](#CrcModelList)</code>  
-**Returns**: <code>[CrcModel](#CrcModel)</code> - The prototype of the crcModel, or undefined if
+**Returns**: <code>[CrcModel](#CrcModel)</code> &#124; <code>undefined</code> - The prototype of the crcModel, or undefined if
 not found.  
+**See**: https://github.com/gregswindle/eslint-plugin-crc/wiki/Strategies-for-prototype-detection  
 
 | Param | Type |
 | --- | --- |
