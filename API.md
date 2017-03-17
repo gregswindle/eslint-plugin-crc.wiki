@@ -9,6 +9,10 @@ HTML- and markdown-friendly tables, aka &quot;cards&quot;.</p>
 <dd><p>Generates an ordered list of <code>CrcModels</code> based on source code strings or
 buffers.</p>
 </dd>
+<dt><a href="#CrcModelVisitor">CrcModelVisitor</a></dt>
+<dd><p>Collects information needed to construct an overall CRC Model
+by &quot;visiting&quot; the abstract syntax tree.</p>
+</dd>
 <dt><a href="#CrcModel">CrcModel</a></dt>
 <dd><p>Represents a Class-Responsibility-Collaboration model, which expresses the
 scope of an object&#39;s behaviors (responsibilities) and the objects it depends
@@ -45,7 +49,7 @@ Format - Generaters CRC Model "cards" out of a list of `CrcModels`.
 
 **Kind**: instance method of <code>[CrcModelFormatter](#CrcModelFormatter)</code>  
 **Returns**: <code>string</code> - HTML of human-readable CRC Models.  
-**Requires**: <code>{@link https://lodash.com/docs/4.17.4#template lodash#template}</code>  
+**Requires**: <code>module:[lodash#template](https://lodash.com/docs/4.17.4#template)</code>  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -116,7 +120,8 @@ Find a `CrcModel`'s prototype.
 **Kind**: instance method of <code>[CrcModelList](#CrcModelList)</code>  
 **Returns**: <code>[CrcModel](#CrcModel)</code> &#124; <code>undefined</code> - The prototype of the crcModel, or undefined if
 not found.  
-**See**: https://github.com/gregswindle/eslint-plugin-crc/wiki/Strategies-for-prototype-detection  
+**See**: The article [Strategies for prototype detection](https://github.com/gregswindle/eslint-plugin-crc/wiki/Strategies-for-prototype-detection) describes the definitions for identifying an object's
+prototype from an AST.  
 
 | Param | Type |
 | --- | --- |
@@ -137,6 +142,62 @@ of grouped values is determined by the order they occur in the AST.
 | --- | --- | --- |
 | property | <code>string</code> | The property/key to group by. |
 | predicate | <code>function</code> &#124; <code>object</code> | The iteratee to transform keys. |
+
+<a name="CrcModelVisitor"></a>
+
+## CrcModelVisitor
+Collects information needed to construct an overall CRC Model
+by "visiting" the abstract syntax tree.
+
+**Kind**: global class  
+
+* [CrcModelVisitor](#CrcModelVisitor)
+    * [.isDeclaration(node)](#CrcModelVisitor.isDeclaration) ⇒ <code>boolean</code>
+    * [.getCrcModelOptions(node)](#CrcModelVisitor.getCrcModelOptions) ⇒ <code>object</code>
+    * [.getModelDeclaredInRange(node, crcModelList)](#CrcModelVisitor.getModelDeclaredInRange) ⇒ <code>array</code>
+    * [.inOwnDeclarationScope(node, crcModel)](#CrcModelVisitor.inOwnDeclarationScope) ⇒ <code>boolean</code>
+
+<a name="CrcModelVisitor.isDeclaration"></a>
+
+### CrcModelVisitor.isDeclaration(node) ⇒ <code>boolean</code>
+**Kind**: static method of <code>[CrcModelVisitor](#CrcModelVisitor)</code>  
+**Returns**: <code>boolean</code> - `true` if the `node` is a declaration; otherwise false.  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| node | <code>object</code> | An Espree AST node. |
+
+<a name="CrcModelVisitor.getCrcModelOptions"></a>
+
+### CrcModelVisitor.getCrcModelOptions(node) ⇒ <code>object</code>
+**Kind**: static method of <code>[CrcModelVisitor](#CrcModelVisitor)</code>  
+**Returns**: <code>object</code> - An Espress node "summary" object.  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| node | <code>object</code> | An Espree AST node. |
+
+<a name="CrcModelVisitor.getModelDeclaredInRange"></a>
+
+### CrcModelVisitor.getModelDeclaredInRange(node, crcModelList) ⇒ <code>array</code>
+**Kind**: static method of <code>[CrcModelVisitor](#CrcModelVisitor)</code>  
+**Returns**: <code>array</code> - `CrcModel` collaborators.  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| node | <code>object</code> | An Espree node in the AST. |
+| crcModelList | <code>crcModelList</code> | An array of `CrcModels`. |
+
+<a name="CrcModelVisitor.inOwnDeclarationScope"></a>
+
+### CrcModelVisitor.inOwnDeclarationScope(node, crcModel) ⇒ <code>boolean</code>
+**Kind**: static method of <code>[CrcModelVisitor](#CrcModelVisitor)</code>  
+**Returns**: <code>boolean</code> - `true` if the `node` is a collaborator; otherwise false.  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| node | <code>object</code> | As Espree AST node. |
+| crcModel | <code>[CrcModel](#CrcModel)</code> | The `CrcModel` |
 
 <a name="CrcModel"></a>
 
@@ -185,7 +246,7 @@ Create a shadow Class-Responsibility-Collaboration model.
 | ast | <code>object</code> | The Espree abstract syntax tree used to analyze the codebase. |
 
 ---
-### HTML-based JSDoc API documentation
+### Generate HTML-based JSDoc API documentation
 
 #### 1. Clone the repository.
 
@@ -214,5 +275,6 @@ $ npm run docs
 #### 4. View in your browser.
 
 ```bash
-$ open ./docs/index.html
+// x.y.z is the current semantic version
+$ open ./docs/eslint-plugin-crc/x.y.z/index.html
 ```
