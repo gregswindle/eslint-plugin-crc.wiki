@@ -228,6 +228,7 @@ Create a shadow Class-Responsibility-Collaboration model.
 | [options.identifier] | <code>object</code> | An Espree Identifier object. |
 | [options.responsibilities] | <code>array</code> | A list of data this object must maintain and/or operations it must perform. |
 | [options.declaration] | <code>object</code> | The Espree Identifier that represents "where" this object was declared into being. |
+| [options.superClass] | <code>object</code> | The `prototype` of the object being modeled. Defaults to `Object`. |
 
 <a name="CrcModel.factory"></a>
 
