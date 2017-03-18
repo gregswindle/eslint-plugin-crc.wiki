@@ -42,10 +42,11 @@ Assuming that (`C1`, _A1_, _M1_) and (`C2`, _A2_, _M2_) are objects in a program
 
 * _P_ includes an assignment `C2.prototype = new C1()`.
 * _P_ includes an assignment `C2.prototype = Object.create(C1.prototype)`.
+* _P_ includes an assignment `C2.prototype.constructor = C2`. <sup>[3]</sup>
 
 ### 2.3. Definition 3 - `extends`
 
-ECMAScript 2015 (aka ECMAScript 6) introduced the `Class` syntax, which is a form of syntactic-sugar around Object prototypes. When using `Classes`, we express prototypal inheritance with the `extends` keyword <sup>[\[3\]](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)</sup>, e.g.,
+ECMAScript 2015 (aka ECMAScript 6) introduced the `Class` syntax, which is a form of syntactic-sugar around Object prototypes. When using `Classes`, we express prototypal inheritance with the `extends` keyword <sup>[\[4\]](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)</sup>, e.g.,
 
 ```javascript
 class CrcModelMarkdownFormatter extends CrcModelFormatter {
@@ -116,4 +117,5 @@ bob.greet();
 
 ###### [1] Silva, L. H., Hovadick, D., Valente, M. T., Bergel, A., Anquetil, N., & Etien, A. (2016, February 18). JSClassFinder: A Tool to Detect Class-like Structures in JavaScript. Retrieved March 12, 2017, from https://arxiv.org/pdf/1602.05891.pdf
 ###### [2] Mozilla Developer Network and individual contributors. (2017, March 11). Object prototypes. Retrieved March 12, 2017, from https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_prototypes
-###### [3] Mozilla Developer Network and individual contributors. (2017, March 10). Classes. Retrieved March 15, 2017, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
+###### [3] Mozilla Developer Network and individual contributors. (2017, March 8). Inheritance in JavaScript. Retrieved March 18, 2017, from https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Inheritance#Setting_Teacher()'s_prototype_and_constructor_reference
+###### [4] Mozilla Developer Network and individual contributors. (2017, March 10). Classes. Retrieved March 15, 2017, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
