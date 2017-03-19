@@ -67,7 +67,7 @@ If a change at any point during a development iteration results in backwards inc
 
 The only exception to this approach will be the initial launch of the product, which will be versioned at 1.0.0. Anything before or after the 1.0.0 release will resume following the aforementioned principles, rules, and guidelines.
 
-## 2. Release versions vs. semantic versions
+## 4. Release versions vs. semantic versions
 
 > ###### :information_source: Release version defined
 >
