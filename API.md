@@ -67,8 +67,8 @@ buffers.
 * [CrcModelList](#CrcModelList)
     * [new CrcModelList(code, [astParsingOptions])](#new_CrcModelList_new)
     * [.filterBy(predicate)](#CrcModelList+filterBy) ⇒ <code>array</code>
-    * [.find(predicate)](#CrcModelList+find) ⇒ <code>array</code>
-    * [.getPrototypeOf(crcModel)](#CrcModelList+getPrototypeOf) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>undefined</code>
+    * [.find(predicate)](#CrcModelList+find) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>null</code>
+    * [.getPrototypeOf(crcModel)](#CrcModelList+getPrototypeOf) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>null</code>
     * [.groupBy(property, predicate)](#CrcModelList+groupBy) ⇒ <code>array</code>
 
 <a name="new_CrcModelList_new"></a>
@@ -97,12 +97,12 @@ truthy for.
 
 <a name="CrcModelList+find"></a>
 
-### crcModelList.find(predicate) ⇒ <code>array</code>
+### crcModelList.find(predicate) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>null</code>
 Iterates over the CrcModels collection, returning the first element
 predicate returns truthy for.
 
 **Kind**: instance method of <code>[CrcModelList](#CrcModelList)</code>  
-**Returns**: <code>array</code> - Returns the matched CrcModel, else undefined.  
+**Returns**: <code>[CrcModel](#CrcModel)</code> &#124; <code>null</code> - Returns the matched CrcModel, else null.  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -115,11 +115,11 @@ let alpha = crcModelList.find({name: 'Alpha'});
 ```
 <a name="CrcModelList+getPrototypeOf"></a>
 
-### crcModelList.getPrototypeOf(crcModel) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>undefined</code>
+### crcModelList.getPrototypeOf(crcModel) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>null</code>
 Find a `CrcModel`'s prototype.
 
 **Kind**: instance method of <code>[CrcModelList](#CrcModelList)</code>  
-**Returns**: <code>[CrcModel](#CrcModel)</code> &#124; <code>undefined</code> - The prototype of the crcModel, or undefined if
+**Returns**: <code>[CrcModel](#CrcModel)</code> &#124; <code>null</code> - The prototype of the crcModel, or null if
 not found.  
 **See**: The article [Strategies for prototype detection](https://github.com/gregswindle/eslint-plugin-crc/wiki/Strategies-for-prototype-detection) describes the definitions for identifying an object's
 prototype from an AST.  
