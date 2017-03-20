@@ -6,9 +6,15 @@
 <dd><p>Transforms one or more <code>CrcModel</code> objects into  human-readable,
 HTML- and markdown-friendly tables, aka &quot;cards&quot;.</p>
 </dd>
+<dt><a href="#CrcModelListVisitor">CrcModelListVisitor</a></dt>
+<dd><p>An &quot;interface&quot; that all visitors should extend.</p>
+</dd>
 <dt><a href="#CrcModelList">CrcModelList</a></dt>
 <dd><p>Generates an ordered list of <code>CrcModels</code> based on source code strings or
 buffers.</p>
+</dd>
+<dt><a href="#CrcModelPrototypeVisitor">CrcModelPrototypeVisitor</a> ⇐ <code><a href="#CrcModelListVisitor">CrcModelListVisitor</a></code></dt>
+<dd><p>Identifies the <code>prototype</code> of each <code>CrcModel</code> in a <code>CrcModelList</code>.</p>
 </dd>
 <dt><a href="#CrcModelVisitor">CrcModelVisitor</a></dt>
 <dd><p>Collects information needed to construct an overall CRC Model
@@ -31,7 +37,7 @@ HTML- and markdown-friendly tables, aka "cards".
 
 * [CrcModelFormatter](#CrcModelFormatter)
     * [new CrcModelFormatter(template)](#new_CrcModelFormatter_new)
-    * [.format(crcModels)](#CrcModelFormatter+format) ⇒ <code>string</code>
+    * [.format(crcModelList)](#CrcModelFormatter+format) ⇒ <code>string</code>
 
 <a name="new_CrcModelFormatter_new"></a>
 
@@ -45,7 +51,7 @@ Constructor - Creates a `CrcModelFormatter` object.
 
 <a name="CrcModelFormatter+format"></a>
 
-### crcModelFormatter.format(crcModels) ⇒ <code>string</code>
+### crcModelFormatter.format(crcModelList) ⇒ <code>string</code>
 Format - Generaters CRC Model "cards" out of a list of `CrcModels`.
 
 **Kind**: instance method of <code>[CrcModelFormatter](#CrcModelFormatter)</code>  
@@ -54,7 +60,24 @@ Format - Generaters CRC Model "cards" out of a list of `CrcModels`.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| crcModels | <code>[Array.&lt;CrcModel&gt;](#CrcModel)</code> | An array of `CrcModel` objects. |
+| crcModelList | <code>[Array.&lt;CrcModel&gt;](#CrcModel)</code> | An array of `CrcModel` objects. |
+
+<a name="CrcModelListVisitor"></a>
+
+## CrcModelListVisitor
+An "interface" that all visitors should extend.
+
+**Kind**: global class  
+<a name="CrcModelListVisitor+visit"></a>
+
+### crcModelListVisitor.visit(crcModelList) ⇒ <code>undefined</code>
+Perform operations on a `CrcModelList`.
+
+**Kind**: instance method of <code>[CrcModelListVisitor](#CrcModelListVisitor)</code>  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| crcModelList | <code>[CrcModelList](#CrcModelList)</code> | An array of `CrcModels`. |
 
 <a name="CrcModelList"></a>
 
@@ -143,6 +166,73 @@ of grouped values is determined by the order they occur in the AST.
 | --- | --- | --- |
 | property | <code>string</code> | The property/key to group by. |
 | predicate | <code>function</code> &#124; <code>object</code> | The iteratee to transform keys. |
+
+<a name="CrcModelPrototypeVisitor"></a>
+
+## CrcModelPrototypeVisitor ⇐ <code>[CrcModelListVisitor](#CrcModelListVisitor)</code>
+Identifies the `prototype` of each `CrcModel` in a `CrcModelList`.
+
+**Kind**: global class  
+**Extends**: <code>[CrcModelListVisitor](#CrcModelListVisitor)</code>  
+
+* [CrcModelPrototypeVisitor](#CrcModelPrototypeVisitor) ⇐ <code>[CrcModelListVisitor](#CrcModelListVisitor)</code>
+    * [.getPrototypeByObjectCreate(crcModel, crcModelList)](#CrcModelPrototypeVisitor+getPrototypeByObjectCreate) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>Error</code>
+    * [.getPrototypeByClassExtends(crcModel, crcModelList)](#CrcModelPrototypeVisitor+getPrototypeByClassExtends) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>Error</code>
+    * [.getPrototypeByNewExpression(crcModel, crcModelList)](#CrcModelPrototypeVisitor+getPrototypeByNewExpression) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>Error</code>
+    * [.visit(crcModelList)](#CrcModelPrototypeVisitor+visit) ⇒ <code>undefined</code>
+
+<a name="CrcModelPrototypeVisitor+getPrototypeByObjectCreate"></a>
+
+### crcModelPrototypeVisitor.getPrototypeByObjectCreate(crcModel, crcModelList) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>Error</code>
+Find a `CrcModel`'s prototype when expressed with `Object.create`
+
+**Kind**: instance method of <code>[CrcModelPrototypeVisitor](#CrcModelPrototypeVisitor)</code>  
+**Returns**: <code>[CrcModel](#CrcModel)</code> &#124; <code>Error</code> - The `CrcModel`'s prototype or an `Error` if a prototype does not exist for it.'  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| crcModel | <code>[CrcModel](#CrcModel)</code> | The `CrcModel` whose prototype you need. |
+| crcModelList | <code>[CrcModelList](#CrcModelList)</code> | The array of `CrcModels` to which the `CrcModel` in question belongs. |
+
+<a name="CrcModelPrototypeVisitor+getPrototypeByClassExtends"></a>
+
+### crcModelPrototypeVisitor.getPrototypeByClassExtends(crcModel, crcModelList) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>Error</code>
+Find a `CrcModel`'s prototype when expressed with `extends`.
+
+**Kind**: instance method of <code>[CrcModelPrototypeVisitor](#CrcModelPrototypeVisitor)</code>  
+**Returns**: <code>[CrcModel](#CrcModel)</code> &#124; <code>Error</code> - The `CrcModel`'s prototype or an `Error` if a prototype does not exist for it.'  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| crcModel | <code>[CrcModel](#CrcModel)</code> | The `CrcModel` whose prototype you need. |
+| crcModelList | <code>[CrcModelList](#CrcModelList)</code> | The array of `CrcModels` to which the `CrcModel` in question belongs. |
+
+<a name="CrcModelPrototypeVisitor+getPrototypeByNewExpression"></a>
+
+### crcModelPrototypeVisitor.getPrototypeByNewExpression(crcModel, crcModelList) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>Error</code>
+Find a `CrcModel`'s prototype when expressed with the `new` keyword.
+
+**Kind**: instance method of <code>[CrcModelPrototypeVisitor](#CrcModelPrototypeVisitor)</code>  
+**Returns**: <code>[CrcModel](#CrcModel)</code> &#124; <code>Error</code> - The `CrcModel`'s prototype or an `Error` if a prototype does not exist for it.'  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| crcModel | <code>[CrcModel](#CrcModel)</code> | The `CrcModel` whose prototype you need. |
+| crcModelList | <code>[CrcModelList](#CrcModelList)</code> | The array of `CrcModels` to which the `CrcModel` in question belongs. |
+
+<a name="CrcModelPrototypeVisitor+visit"></a>
+
+### crcModelPrototypeVisitor.visit(crcModelList) ⇒ <code>undefined</code>
+Traverses a `CrcModelList`'s AST to find and assign object prototypes
+to each `CrcModel#superClass` property.
+
+**Kind**: instance method of <code>[CrcModelPrototypeVisitor](#CrcModelPrototypeVisitor)</code>  
+**Extends**: <code>[visit](#CrcModelListVisitor+visit)</code>  
+**Overrides**: <code>[visit](#CrcModelListVisitor+visit)</code>  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| crcModelList | <code>[CrcModelList](#CrcModelList)</code> | An array of `CrcModels`. |
 
 <a name="CrcModelVisitor"></a>
 
