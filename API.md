@@ -86,12 +86,21 @@ Generates an ordered list of `CrcModels` based on source code strings or
 buffers.
 
 **Kind**: global class  
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| code | <code>string</code> | The source code that was analyzed. |
+| astParsingOptions | <code>object</code> | [Espree parsing options](https://github.com/eslint/espree/blob/master/espree.js#L624) defining how to tokenize the AST. |
+| ast | <code>object</code> | The abstract syntax tree. |
+| models | <code>array</code> | The `CrcModels` created. |
+
 
 * [CrcModelList](#CrcModelList)
     * [new CrcModelList(code, [astParsingOptions])](#new_CrcModelList_new)
     * [.filterBy(predicate)](#CrcModelList+filterBy) ⇒ <code>array</code>
     * [.find(predicate)](#CrcModelList+find) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>null</code>
-    * [.getPrototypeOf(crcModel)](#CrcModelList+getPrototypeOf) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>null</code>
+    * [.getPrototypeOf(crcModel)](#CrcModelList+getPrototypeOf) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>object</code>
     * [.groupBy(property, predicate)](#CrcModelList+groupBy) ⇒ <code>array</code>
 
 <a name="new_CrcModelList_new"></a>
@@ -138,12 +147,11 @@ let alpha = crcModelList.find({name: 'Alpha'});
 ```
 <a name="CrcModelList+getPrototypeOf"></a>
 
-### crcModelList.getPrototypeOf(crcModel) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>null</code>
+### crcModelList.getPrototypeOf(crcModel) ⇒ <code>[CrcModel](#CrcModel)</code> &#124; <code>object</code>
 Find a `CrcModel`'s prototype.
 
 **Kind**: instance method of <code>[CrcModelList](#CrcModelList)</code>  
-**Returns**: <code>[CrcModel](#CrcModel)</code> &#124; <code>null</code> - The prototype of the crcModel, or null if
-not found.  
+**Returns**: <code>[CrcModel](#CrcModel)</code> &#124; <code>object</code> - The prototype of the crcModel, or `Object`.  
 **See**: The article [Strategies for prototype detection](https://github.com/gregswindle/eslint-plugin-crc/wiki/Strategies-for-prototype-detection) describes the definitions for identifying an object's
 prototype from an AST.  
 
