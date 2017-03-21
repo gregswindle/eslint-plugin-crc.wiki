@@ -159,6 +159,13 @@ prototype from an AST.
 | --- | --- |
 | crcModel | <code>[CrcModel](#CrcModel)</code> | 
 
+**Example**  
+```js
+const crcModelList = new CrcModelList(code);
+const visitor = crcModelList.find({name: 'CrcModelPrototypeVisitor'});
+crcModelList.getPrototypeOf(visitor);
+// => reference to the CrcModelListVisitor
+```
 <a name="CrcModelList+groupBy"></a>
 
 ### crcModelList.groupBy(property, predicate) ⇒ <code>array</code>
@@ -306,6 +313,18 @@ scope of an object's behaviors (responsibilities) and the objects it depends
 on to fulfill its responsibilities (collaborators).
 
 **Kind**: global class  
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| name | <code>string</code> | The source code identifier of the class or object to be modeled. |
+| collaborators | <code>array</code> | A collection of zero or more CrcModels that this object depends on. |
+| references | <code>array</code> | A collection of zero or more Espree Tokens representing where this object is used in the source code. |
+| identifier | <code>object</code> | An Espree Identifier object. |
+| responsibilities | <code>array</code> | A list of data this object must maintain and/or operations it must perform. |
+| declaration | <code>object</code> | The Espree Identifier that represents "where" this object was declared into being. |
+| superClass | <code>object</code> | The `prototype` of the object being modeled. Defaults to `Object`. |
+
 
 * [CrcModel](#CrcModel)
     * [new CrcModel(name, [options])](#new_CrcModel_new)
@@ -314,7 +333,7 @@ on to fulfill its responsibilities (collaborators).
 <a name="new_CrcModel_new"></a>
 
 ### new CrcModel(name, [options])
-Create a shadow Class-Responsibility-Collaboration model.
+Create a Class-Responsibility-Collaboration model.
 
 
 | Param | Type | Description |
@@ -332,7 +351,7 @@ Create a shadow Class-Responsibility-Collaboration model.
 
 ### CrcModel.factory(options, ast) ⇒ <code>[CrcModel](#CrcModel)</code>
 **Kind**: static method of <code>[CrcModel](#CrcModel)</code>  
-**Returns**: <code>[CrcModel](#CrcModel)</code> - A shadow of CrcModel.  
+**Returns**: <code>[CrcModel](#CrcModel)</code> - A CrcModel object.  
 
 | Param | Type | Description |
 | --- | --- | --- |
