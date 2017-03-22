@@ -6,9 +6,6 @@
 <dd><p>Transforms one or more <code>CrcModel</code> objects into  human-readable,
 HTML- and markdown-friendly tables, aka &quot;cards&quot;.</p>
 </dd>
-<dt><a href="#CrcModelListVisitor">CrcModelListVisitor</a></dt>
-<dd><p>An &quot;interface&quot; that all visitors should extend.</p>
-</dd>
 <dt><a href="#CrcModelList">CrcModelList</a></dt>
 <dd><p>Generates an ordered list of <code>CrcModels</code> based on source code strings or
 buffers.</p>
@@ -26,6 +23,21 @@ scope of an object&#39;s behaviors (responsibilities) and the objects it depends
 on to fulfill its responsibilities (collaborators).</p>
 </dd>
 </dl>
+
+<a name="CrcModelListVisitor"></a>
+
+## CrcModelListVisitor
+**Kind**: global interface  
+<a name="CrcModelListVisitor+visit"></a>
+
+### crcModelListVisitor.visit(crcModelList) ⇒ <code>void</code>
+Perform operations on a `CrcModelList`.
+
+**Kind**: instance method of <code>[CrcModelListVisitor](#CrcModelListVisitor)</code>  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| crcModelList | <code>[CrcModelList](#CrcModelList)</code> | An array of `CrcModels`. |
 
 <a name="CrcModelFormatter"></a>
 
@@ -61,23 +73,6 @@ Format - Generaters CRC Model "cards" out of a list of `CrcModels`.
 | Param | Type | Description |
 | --- | --- | --- |
 | crcModelList | <code>[Array.&lt;CrcModel&gt;](#CrcModel)</code> | An array of `CrcModel` objects. |
-
-<a name="CrcModelListVisitor"></a>
-
-## CrcModelListVisitor
-An "interface" that all visitors should extend.
-
-**Kind**: global class  
-<a name="CrcModelListVisitor+visit"></a>
-
-### crcModelListVisitor.visit(crcModelList) ⇒ <code>undefined</code>
-Perform operations on a `CrcModelList`.
-
-**Kind**: instance method of <code>[CrcModelListVisitor](#CrcModelListVisitor)</code>  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| crcModelList | <code>[CrcModelList](#CrcModelList)</code> | An array of `CrcModels`. |
 
 <a name="CrcModelList"></a>
 
