@@ -45,7 +45,7 @@ Versioning requires coordinating several configuration management tasks that you
 > :white_check_mark: This command executes the `preversion`, `version`, and `postversion` scripts in sequence. It also bumps your `package.json`'s version.
 
 ```
-$ npm version patch --force -m "%s"
+$ npm version patch --force -m "v%s"
 ```
 
 > :information_source: `npm version` is part of the Node package manager. Run `npm version --help` at the root of your project before you go crazy with it.
