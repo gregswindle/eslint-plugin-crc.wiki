@@ -87,13 +87,43 @@ $ tag -d OLD
 
 When you're finished with a branch -- i.e., there has been a merged pull request -- you should delete your working branch.
 
-### 3.1. Delete a _local_ branch
+### 3.1. Add a remote
+
+In most cases, the first clone or fork of a `git` repos creates a `remote` with the alias `origin`. Sometimes our Verizon colleagues won't have access to GitHub.com, however. In those cases, we can create another `remote` and point it to Verizon's internal `Bitbucket` repositories.
+
+> :white_check_mark: **Standard naming conventions for Verizon remotes**
+> If `origin` isn't pointing at an internal Verizon repos, keep it simple, and use `vz` as your alternate remote alias.
+> BTW, there is no standard naming convention for this scenario, yet. :neutral_face:
+
+```
+$ git remote add vz <remote-uri>
+# Verify the new remote
+$ git remote -v
+```
+
+###### Reference
+
+[Adding a Remote](https://help.github.com/articles/adding-a-remote/)
+
+### 3.2. Change a remote's URL
+
+If you want to change `origin`'s repository:
+
+```
+$ git remote set-url origin <new-url>
+```
+
+###### Reference
+
+[Changing a remote's URL](https://help.github.com/articles/changing-a-remote-s-url/)
+
+### 3.3. Delete a _local_ branch
 
 ```
 $ git branch -d <branch_name>
 ```
 
-### 3.2. Delete a _remote_ branch
+### 3.4. Delete a _remote_ branch
 
 ```
 $ git push origin --delete <branch_name>
