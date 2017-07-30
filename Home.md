@@ -1,5 +1,7 @@
 ## Goals of `eslint-plugin-crc`
 
+### Generate CRC models for refactoring
+
 First and foremost, this plugin is made to help you refactor. To that end, its near- and mid-term goals include
 
 1. Automated CRC Model reports with hyperlinks to associated source code.
@@ -16,9 +18,29 @@ First and foremost, this plugin is made to help you refactor. To that end, its n
 
     d. [Halstead complexity measures](https://en.wikipedia.org/wiki/Halstead_complexity_measures)
 
-### Future goals
+### Software archeology: derive the semantic intent of software with machine learning
 
-AI-generated responsibilities based on AST structure, identifier names, and code comments would be pretty cool, huh? I'm particularly interested in whether John Sowa's [Conceptual Graphs](http://www.jfsowa.com/cg/index.htm) would be useful, not only for discovering and expressing the semantic intent of source code, but also as a foundation for grander plans. :)
+Clear, unambiguous, and effective communication is hard. Linguists have demonstrated the syntactic and semantic ambiguity of _natural_ languages for centuries. As a consequence, scientists and logicians devised _constructed_ languages in order to communicate more precisely and accurately. Modern programming languages are recent examples of constructed languages.
+
+Even with the exactitude of programming languages, however, cognitive psychologists have proven that humans are not only oblivious to valid and invalid forms of reasoning, but also resistant to exercising one type of conditional logic even after they've formally studied it. [1]
+
+Luckily, most professional programmers and engineers are forced to exercise valid conditional reasoning as part of their trade. Valid reasoning is necessary, but it is not sufficient: expertise with conditional syllogisms does not teach us how to translate a hodgepodge of actions, facts, and goals -- also known as "requirements" -- into conceptual models that execute the purpose and intention lurking somewhere among all the User Stories. The extent to which product delivery teams are able to articulate a proposed product's purpose and intention often dictates the success or failure of the product itself.
+
+Fortunately an entire field of study exists to help us overcome the challenges of converting resources into products that meet objective goals. This field is called design.
+
+####  AI-generated CRC responsibility statements
+
+Infer the purpose of software products based on data mined from:
+
+1. AST structure
+2. Identifier names 
+3. Code comments
+4. Tests
+5. Source control logs
+
+#### Conceptual graphs
+
+In order to infer and communicate the semantic intent lurking within source code, the application of semantic roles feels like a natural fit. John Sowa's [Conceptual Graphs](http://www.jfsowa.com/cg/index.htm) could be useful, not only for discovering and expressing the semantic intent of source code, but also for pointing out risks associated with inconsistent or even contradictory expressions of purpose (i.e., bad design).
 
 ## Sample report from early `v0.1.0` work
 
