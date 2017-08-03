@@ -1,6 +1,6 @@
 # JavaScript inheritance identification
 
-Engineers and developers must first understand a software product before they can extend, repair, or improve such products.  Class-Responsibilities-Collaborator (CRC) models combat complexity with simplicity: their very structure encourages designers to focus on product behavior instead of programming mechanics. 
+Engineers and developers must first understand a software product before they can extend, repair, or improve such products.  Class-Responsibilities-Collaborator (CRC) models combat complexity with simplicity: their very structure encourages designers to focus on product behavior instead of programming mechanics.
 
 ## Table of contents
 
@@ -73,7 +73,9 @@ An object is a tuple (`C`, _A_, _M_), where
 An object (`C`, _A_, _M_), defined in a program _P_, must respect the following conditions:
 
 * _P_ must have a function with name `C`.
-* _P_ must include at least one expression of type `new C()` or `Object.create(C.prototype)`.
+* _P_ must include at least one expression of type
+    * `new C()` or
+    * `Object.create(C.prototype)`.
 * For each _a_ ∈ _A_,
 
     * The function `C` must include an assignment `this.a = Exp` or
@@ -113,6 +115,34 @@ Assuming that (`C1`, _A1_, _M1_) and (`C2`, _A2_, _M2_) are objects in a program
 
 > :link: [Inheritance and the prototype chain][mdn-inheritance-proto-chain-url]
 > goes into more detail.
+
+### 2.5. Object property inheritance matrix
+
+| Property inheritance                         | Notes              |
+|----------------------------------------------|--------------------|
+| `Function.prototype.call()`                  |                    |
+| `Function.prototype.apply()`                 |                    |
+| `this.propertyName` assignment               |                    |
+| `Function.prototype.propertyName` assignment |                    |
+
+### 2.6. Object method inheritance matrix
+
+| Method inheritance                                   | Notes              |
+|------------------------------------------------------|--------------------|
+| `this.methodName = FunctionExpression`               |                    |
+| `Function.prototype.methodName = FunctionExpression` |                    |
+
+### 2.7. `constructor` inheritance matrix
+
+
+
+| Method inheritance                                   | Notes              |
+|------------------------------------------------------|--------------------|
+| `Fxn2.prototype = new Fxn1()`                        |                    |
+| `Fxn2.prototype = Object.create(Fxn1.prototype)`     |                    |
+| `Fxn2.prototype.constructor = Fxn2`                  |                    |
+
+
 
 ## 3. Syntax constructs
 
