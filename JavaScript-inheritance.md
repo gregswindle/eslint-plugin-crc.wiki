@@ -30,6 +30,9 @@ Engineers and developers must first understand a software product before they ca
 - [7. `class` inheritance](#7-class-inheritance)
   * [7.1. Annotated source code example](#71-annotated-source-code-example)
   * [7.2. Class inheritance identification by `extends` and `super`](#72-class-inheritance-identification-by-extends-and-super)
+  * [7.3. Traditional "class" inheritance](#73-traditional-class-inheritance)
+    + [7.3.1. Definition 1](#731-definition-1)
+    + [7.3.2. Definition 2: `constructor` assignments](#732-definition-2-constructor-assignments)
 
 <!-- tocstop -->
 
@@ -414,8 +417,54 @@ We want to identify class inheritance with `esquery`.
 
 ### 7.2. Class inheritance identification by `extends` and `super`
 
+> [View in the source code's abstract syntax tree in AST Explorer][class-inheritance-espree-ast-url]
+
 `esquery` selector:
 
 ```js
-
+// This needs to be validated!
+ClassDeclaration[superClass]
 ```
+
+### 7.3. Traditional "class" inheritance
+
+The article ["JSClassFinder: A Tool to Detect Class-like Structures in JavaScript"](https://arxiv.org/pdf/1602.05891.pdf) prescribes two definitions for identifying what the authors call "classes":
+
+An object is a tuple (`C`, _A_, _M_), where
+
+1. `C` is the object name,
+2. _A_ = {_a<sub>1</sub>_, _a<sub>2</sub>_, . . . , _a<sub>p</sub>_} are the attributes defined by the object, and
+3. _M_ = {_m<sub>1</sub>_, _m<sub>2</sub>_, . . . , _m<sub>q</sub>_} are the methods.
+
+> **Note**: In the following definitions, the variable _A_ (object attributes) is synonymous with the official ECMAScript term `property`.
+
+#### 7.3.1. Definition 1
+
+An object (`C`, _A_, _M_), defined in a program _P_, must respect the following conditions:
+
+1. _P_ must have a function with name `C`.
+2. _P_ must include at least one expression of type
+    * `new C()`
+    * `Object.create(C.prototype)`
+3. For each _a_ ∈ _A_,
+
+    * The function `C` must include an assignment `this.a = {Exp}` or
+    * _P_ must include an assignment `C.prototype.a = {Exp}`.
+
+4. For each _m_ ∈ _M_,
+
+    * function `C` must include an assignment `this.m = function {Exp}` or
+    * _P_ must include an assignment `C.prototype.m = function {Exp}`.
+
+#### 7.3.2. Definition 2: `constructor` assignments
+
+Assuming that (`C1`, _A1_, _M1_) and (`C2`, _A2_, _M2_) are objects in a program _P_, we define that `C2` is a prototype of `C1` if one of the following conditions holds:
+
+1. _P_ includes an assignment `C2.prototype = new C1()`.
+2. _P_ includes an assignment `C2.prototype = Object.create(C1.prototype)`.
+3. _P_ includes an assignment `C2.prototype.constructor = C2`.
+
+
+
+[class-inheritance-espree-ast-url]: https://astexplorer.net/#/gist/feb7076ecc5750b93807a084f1b47a5f/1c2ceca87cd487ef808a533ae4a0b94efd6b8914
+[mdn-inheritance-proto-chain-url]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain
