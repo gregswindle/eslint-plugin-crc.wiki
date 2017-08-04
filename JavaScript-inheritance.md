@@ -1,12 +1,12 @@
 # How to identify JavaScript inheritance
 
-Engineers and developers must first understand a software product before they can extend, repair, or improve such products.  Class-Responsibilities-Collaborators (CRC) Models are useful Agile modeling tools, but in order to be effective, they must be accurate. In the context of JavaScript, that includes accurately identifying inheritance whenever it occurs. Since JavaScript inheritance occurs with `prototype` chains instead of `class` definitions, we must define all possible ways of sharing `prototype` chains.
+`eslint-plugin-crc` generates CRC Models by evaluating static source code that has been transformed into [abstract syntax trees (ASTs)][ast-definition-url]. This document defines inheritance mechanisms with source code examples, references the sample source code's AST generated with the [`espree` JavaScript parser][espree-github-url] in [AST Explorer][ast-explorer-url], and provides [`esquery`][esquery-url] selectors that identify inheritance.
 
 ## Table of contents
 
 <!-- toc -->
 
-- [1. `prototype`-based inheritance](#1-prototype-based-inheritance)
+- [1. Prototype-based inheritance](#1-prototype-based-inheritance)
 - [2. JavaScript objects defined](#2-javascript-objects-defined)
 - [3. Prototypal inheritance](#3-prototypal-inheritance)
 - [4. Property inheritance](#4-property-inheritance)
@@ -33,12 +33,13 @@ Engineers and developers must first understand a software product before they ca
   * [7.3. Traditional "class" inheritance](#73-traditional-class-inheritance)
     + [7.3.1. Definition 1](#731-definition-1)
     + [7.3.2. Definition 2: `constructor` assignments](#732-definition-2-constructor-assignments)
+- [8. References](#8-references)
 
 <!-- tocstop -->
 
 <!-- tocend -->
 
-## 1. `prototype`-based inheritance
+## 1. Prototype-based inheritance
 
 > JavaScript is an object-based language based on prototypes, rather than being
 > class-based. Because of this different basis, it can be less apparent how
@@ -52,7 +53,9 @@ Engineers and developers must first understand a software product before they ca
 
 ## 2. JavaScript objects defined
 
-In their simplest form, JavaScript objects are "collections" of properties.
+JavaScript is a loosely-typed or dynamically typed language. When we refer to JavaScript objects, we mean just that: [**fundamental objects**][mdn-fundamental-objs-url].
+
+In their simplest form, JavaScript objects are merely "collections" of properties.
 
 ```js
 const o = {a: 1}
@@ -102,10 +105,25 @@ function Polygon(height, width) {
 
 ## 3. Prototypal inheritance
 
-Unlike class-based object-oriented (OO) languages, Javascript "inherits" properties, methods, and constructors by linking to `[[Prototype]]`s.
+Unlike class-based object-oriented (OO) languages, Javascript "inherits" properties, methods, and constructors by linking to a hierarchy of `prototypes`. JavaScript uses object `prototypes` to effect inheritance by traversing a hierarchy of `prototypes`. This hierarchy is called the _prototypal chain_.
 
+> Every object in Javascript has a prototype. When a messages reaches an object,
+> JavaScript will attempt to find a property in that object first, if it cannot
+> find it then the message will be sent to the object’s prototype and so on.
+> This works just like single parent inheritance in a class based language.
+>
+> ![JavaScript inheritance via prototypal chains][prototypal-chain-img]
+>
+> Porto, S. (n.d.). Sebastian's Blog: A Plain English Guide to JavaScript Prototypes. Retrieved August 03, 2017, from http://sporto.github.io/blog/2013/02/22/a-plain-english-guide-to-javascript-prototypes/
+
+In order to generate accurate CRC Models that engineers can use for refactoring, we must first:
+
+ 1. Define the ways objects can establish prototypal chains (and thereby "inherit" other properties and functions), and
+ 2. Create queries that will identify inheritance whenever it occurs in abstract syntax trees (ASTs).
 
 ## 4. Property inheritance
+
+There are four ways to effect property inheritance in JavaScript.
 
 |    | Property inheritance                         |
 |---:|----------------------------------------------|
@@ -115,6 +133,47 @@ Unlike class-based object-oriented (OO) languages, Javascript "inherits" propert
 | 4. | `Function.prototype.propertyName` assignment |
 
 ### 4.1. Annotated source code example
+
+```js
+// Option 1: Function.prototype.call()
+function Polygon(height, width) {
+  this.height = height
+  this.width = width
+}
+
+function Square(length) {
+  Polygon.call(this, length, length)
+}
+
+// Option 2: Function.prototype.apply()
+function Polygon(height, width) {
+  this.height = height
+  this.width = width
+}
+
+function Square(length) {
+  Polygon.apply(this, arguments)
+  // apply is nearly identical to call
+  // Polygon.apply(this, [length, length])
+}
+
+// Option 3: this.propertyName AssignmentExpression
+const personName = {
+  givenName: null,
+  familyName: null
+}
+
+function Contact() {
+  this.name = personName
+}
+
+// Option 4: Function.prototype.propertyName AssignmentExpression
+function Address() {}
+
+function Contact() {}
+
+Contact.prototype.address = Address
+```
 
 
 ### 4.2. Property inheritance identification
@@ -464,7 +523,21 @@ Assuming that (`C1`, _A1_, _M1_) and (`C2`, _A2_, _M2_) are objects in a program
 2. _P_ includes an assignment `C2.prototype = Object.create(C1.prototype)`.
 3. _P_ includes an assignment `C2.prototype.constructor = C2`.
 
+## 8. References
 
+ * [A Plain English Guide to JavaScript Prototypes](http://sporto.github.io/blog/2013/02/22/a-plain-english-guide-to-javascript-prototypes/)
+ * [Function Prototypes](https://johnresig.com/apps/learn/#64)
+ * [Inheritance and the prototype chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain)
+ * [JavaScript data types and data structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
+ * [Object.prototype](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/prototype)
+ * [Standard built-in objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects)
 
+[ast-definition-url]: https://en.wikipedia.org/wiki/Abstract_syntax_tree
+[ast-explorer-url]: http://astexplorer.net/
 [class-inheritance-espree-ast-url]: https://astexplorer.net/#/gist/feb7076ecc5750b93807a084f1b47a5f/1c2ceca87cd487ef808a533ae4a0b94efd6b8914
+[espree-github-url]: https://github.com/eslint/espree
+[esquery-url]: https://github.com/estools/esquery
+[mdn-fundamental-objs-url]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#Fundamental_objects
 [mdn-inheritance-proto-chain-url]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain
+[mdn-standard-built-in-objs-url]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
+[prototypal-chain-img]: .assets/media/img/prototypal-chain.png
