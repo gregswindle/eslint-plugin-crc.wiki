@@ -104,7 +104,7 @@
 
 ## Add Parameter
 
-**Topics:** <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -120,7 +120,7 @@ Add a parameter for an object that can pass on this information.
 
 ## Change Bidirectional Association to Unidirectional
 
-**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -136,7 +136,7 @@ Drop the unneeded end of the association.
 
 ## Change Reference to Value
 
-**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -152,7 +152,7 @@ Turn it into a value object.
 
 ## Change Unidirectional Association to Bidirectional
 
-**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -168,7 +168,7 @@ Add back pointers, and change modifiers to update both sets.
 
 ## Change Value to Reference
 
-**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -200,7 +200,7 @@ Merge them together.
 
 ## Consolidate Conditional Expression
 
-**Topics:** <kbd>[conditionals](Refactorings-by-topic#conditionals)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd>
+**Topics:** <kbd>[conditionals](Refactorings-by-topic#conditionals)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd>
 
 ### Problem
 
@@ -232,7 +232,7 @@ Move it outside of the expression.
 
 ## Decompose Conditional
 
-**Topics:** <kbd>[conditionals](Refactorings-by-topic#conditionals)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd>
+**Topics:** <kbd>[conditionals](Refactorings-by-topic#conditionals)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd>
 
 ### Problem
 
@@ -248,7 +248,7 @@ Extract methods from the condition, then part, and else parts.
 
 ## Duplicate Observed Data
 
-**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -264,7 +264,7 @@ Copy the data to a domain object. Set up an observer to synchronize the two piec
 
 ## Dynamic Method Definition
 
-**Topics:** <kbd>[defining methods](Refactorings-by-topic#defining methods)</kbd>
+**Topics:** <kbd>[defining methods](Refactorings-by-topic#defining-methods)</kbd>
 
 ### Problem
 
@@ -280,7 +280,7 @@ Define the methods dynamically.
 
 ## Eagerly Initialized Attribute
 
-**Topics:** <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -296,7 +296,7 @@ Initialize the attribute when you instantiate the object
 
 ## Encapsulate Collection
 
-**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -312,7 +312,7 @@ Make it return a read-only view and provide add/remove methods.
 
 ## Encapsulate Downcast
 
-**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-topic#method calls)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd>
+**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd>
 
 ### Problem
 
@@ -328,7 +328,7 @@ Move the downcast to within the method.
 
 ## Encapsulate Field
 
-**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -344,7 +344,7 @@ Make it private and provide accessors.
 
 ## Extract Class
 
-**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[class extraction](Refactorings-by-topic#class extraction)</kbd> , <kbd>[moving features](Refactorings-by-topic#moving features)</kbd>
+**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[class extraction](Refactorings-by-topic#class-extraction)</kbd> , <kbd>[moving features](Refactorings-by-topic#moving-features)</kbd>
 
 ### Problem
 
@@ -360,7 +360,7 @@ Create a new class and move the relevant fields and methods from the old class i
 
 ## Extract Interface
 
-**Topics:** <kbd>[interfaces](Refactorings-by-topic#interfaces)</kbd> , <kbd>[class extraction](Refactorings-by-topic#class extraction)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd>
+**Topics:** <kbd>[interfaces](Refactorings-by-topic#interfaces)</kbd> , <kbd>[class extraction](Refactorings-by-topic#class-extraction)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd>
 
 ### Problem
 
@@ -376,7 +376,7 @@ Extract the subset into an interface.
 
 ## Extract Method
 
-**Topics:** <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd>
+**Topics:** <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd>
 
 ### Problem
 
@@ -392,7 +392,7 @@ Turn the fragment into a method whose name explains the purpose of the method.
 
 ## Extract Module
 
-**Topics:** <kbd>[class extraction](Refactorings-by-topic#class extraction)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd> , <kbd>[moving features](Refactorings-by-topic#moving features)</kbd>
+**Topics:** <kbd>[class extraction](Refactorings-by-topic#class-extraction)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd> , <kbd>[moving features](Refactorings-by-topic#moving-features)</kbd>
 
 ### Problem
 
@@ -408,7 +408,7 @@ You have duplicated behavior in two or more classes.
 
 ## Extract Subclass
 
-**Topics:** <kbd>[class extraction](Refactorings-by-topic#class extraction)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd>
+**Topics:** <kbd>[class extraction](Refactorings-by-topic#class-extraction)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd>
 
 ### Problem
 
@@ -424,7 +424,7 @@ Create a subclass for that subset of features.
 
 ## Extract Superclass
 
-**Topics:** <kbd>[class extraction](Refactorings-by-topic#class extraction)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd>
+**Topics:** <kbd>[class extraction](Refactorings-by-topic#class-extraction)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd>
 
 ### Problem
 
@@ -440,7 +440,7 @@ Create a superclass and move the common features to the superclass.
 
 ## Extract Surrounding Method
 
-**Topics:** <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd>
+**Topics:** <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd>
 
 ### Problem
 
@@ -456,7 +456,7 @@ Extract the duplication into a method that accepts a block and yields back to th
 
 ## Extract Variable
 
-**Topics:** <kbd>[local variables](Refactorings-by-topic#local variables)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd>
+**Topics:** <kbd>[local variables](Refactorings-by-topic#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd>
 
 ### Problem
 
@@ -472,7 +472,7 @@ Put the result of the expression, or parts of the expression, in a temporary var
 
 ## Form Template Method
 
-**Topics:** <kbd>[GOF Patterns](Refactorings-by-topic#GOF Patterns)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd>
+**Topics:** <kbd>[GOF Patterns](Refactorings-by-topic#GOF-Patterns)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd>
 
 ### Problem
 
@@ -488,7 +488,7 @@ Get the steps into methods with the same signature, so that the original methods
 
 ## Hide Delegate
 
-**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[moving features](Refactorings-by-topic#moving features)</kbd>
+**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[moving features](Refactorings-by-topic#moving-features)</kbd>
 
 ### Problem
 
@@ -504,7 +504,7 @@ Create methods on the server to hide the delegate.
 
 ## Hide Method
 
-**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -520,7 +520,7 @@ Make the method private.
 
 ## Inline Class
 
-**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[moving features](Refactorings-by-topic#moving features)</kbd>
+**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[moving features](Refactorings-by-topic#moving-features)</kbd>
 
 ### Problem
 
@@ -536,7 +536,7 @@ Move all its features into another class and delete it.
 
 ## Inline Method
 
-**Topics:** <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd>
+**Topics:** <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd>
 
 ### Problem
 
@@ -552,7 +552,7 @@ Put the method's body into the body of its callers and remove the method.
 
 ## Inline Module
 
-**Topics:** <kbd>[moving features](Refactorings-by-topic#moving features)</kbd>
+**Topics:** <kbd>[moving features](Refactorings-by-topic#moving-features)</kbd>
 
 ### Problem
 
@@ -568,7 +568,7 @@ Merge the module into the including class.
 
 ## Inline Temp
 
-**Topics:** <kbd>[local variables](Refactorings-by-topic#local variables)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd>
+**Topics:** <kbd>[local variables](Refactorings-by-topic#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd>
 
 ### Problem
 
@@ -600,7 +600,7 @@ Make the assumption explicit with an assertion.
 
 ## Introduce Class Annotation
 
-**Topics:** <kbd>[defining methods](Refactorings-by-topic#defining methods)</kbd>
+**Topics:** <kbd>[defining methods](Refactorings-by-topic#defining-methods)</kbd>
 
 ### Problem
 
@@ -616,7 +616,7 @@ Declare the behavior by calling a class method from the class definition.
 
 ## Introduce Expression Builder
 
-**Topics:** <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -632,7 +632,7 @@ Introduce an Expression Builder and create an interface specific to your applica
 
 ## Introduce Foreign Method
 
-**Topics:** <kbd>[vendor libraries](Refactorings-by-topic#vendor libraries)</kbd> , <kbd>[moving features](Refactorings-by-topic#moving features)</kbd>
+**Topics:** <kbd>[vendor libraries](Refactorings-by-topic#vendor-libraries)</kbd> , <kbd>[moving features](Refactorings-by-topic#moving-features)</kbd>
 
 ### Problem
 
@@ -648,7 +648,7 @@ Create a method in the client class with an instance of the server class as its 
 
 ## Introduce Gateway
 
-**Topics:** <kbd>[vendor libraries](Refactorings-by-topic#vendor libraries)</kbd> , <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[vendor libraries](Refactorings-by-topic#vendor-libraries)</kbd> , <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -664,7 +664,7 @@ Introduce a Gateway that encapsulates access to an external system or resource
 
 ## Introduce Local Extension
 
-**Topics:** <kbd>[vendor libraries](Refactorings-by-topic#vendor libraries)</kbd> , <kbd>[moving features](Refactorings-by-topic#moving features)</kbd>
+**Topics:** <kbd>[vendor libraries](Refactorings-by-topic#vendor-libraries)</kbd> , <kbd>[moving features](Refactorings-by-topic#moving-features)</kbd>
 
 ### Problem
 
@@ -680,7 +680,7 @@ Create a new class that contains these extra methods. Make this extension class 
 
 ## Introduce Named Parameter
 
-**Topics:** <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -712,7 +712,7 @@ Replace the null value with a null object.
 
 ## Introduce Parameter Object
 
-**Topics:** <kbd>[class extraction](Refactorings-by-topic#class extraction)</kbd> , <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[class extraction](Refactorings-by-topic#class-extraction)</kbd> , <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -728,7 +728,7 @@ Replace them with an object.
 
 ## Isolate Dynamic Receptor
 
-**Topics:** <kbd>[defining methods](Refactorings-by-topic#defining methods)</kbd>
+**Topics:** <kbd>[defining methods](Refactorings-by-topic#defining-methods)</kbd>
 
 ### Problem
 
@@ -744,7 +744,7 @@ Introduce a new class and move the method_missing logic to that class.
 
 ## Lazily Initialized Attribute
 
-**Topics:** <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -760,7 +760,7 @@ Initialize when it's first used
 
 ## Move Eval from Runtime to Parse Time
 
-**Topics:** <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd>
+**Topics:** <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd>
 
 ### Problem
 
@@ -776,7 +776,7 @@ Move the use of eval from within the method definition to defining the method it
 
 ## Move Field
 
-**Topics:** <kbd>[moving features](Refactorings-by-topic#moving features)</kbd>
+**Topics:** <kbd>[moving features](Refactorings-by-topic#moving-features)</kbd>
 
 ### Problem
 
@@ -792,7 +792,7 @@ Create a new field in the target class, and change all its users.
 
 ## Move Method
 
-**Topics:** <kbd>[moving features](Refactorings-by-topic#moving features)</kbd>
+**Topics:** <kbd>[moving features](Refactorings-by-topic#moving-features)</kbd>
 
 ### Problem
 
@@ -808,7 +808,7 @@ Create a new method with a similar body in the class it uses most. Either turn t
 
 ## Parameterize Method
 
-**Topics:** <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -824,7 +824,7 @@ Create one method that uses a parameter for the different values.
 
 ## Preserve Whole Object
 
-**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -939,7 +939,7 @@ Replace the conditional code with the more idiomatic Ruby construct.
 
 ## Remove Assignments to Parameters
 
-**Topics:** <kbd>[local variables](Refactorings-by-topic#local variables)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd>
+**Topics:** <kbd>[local variables](Refactorings-by-topic#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd>
 
 ### Problem
 
@@ -955,7 +955,7 @@ Use a temporary variable instead.
 
 ## Remove Control Flag
 
-**Topics:** <kbd>[method calls](Refactorings-by-topic#method calls)</kbd> , <kbd>[conditionals](Refactorings-by-topic#conditionals)</kbd>
+**Topics:** <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd> , <kbd>[conditionals](Refactorings-by-topic#conditionals)</kbd>
 
 ### Problem
 
@@ -971,7 +971,7 @@ Use a break or return instead.
 
 ## Remove Middle Man
 
-**Topics:** <kbd>[moving features](Refactorings-by-topic#moving features)</kbd>
+**Topics:** <kbd>[moving features](Refactorings-by-topic#moving-features)</kbd>
 
 ### Problem
 
@@ -987,7 +987,7 @@ Get the client to call the delegate directly.
 
 ## Remove Named Parameter
 
-**Topics:** <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -1003,7 +1003,7 @@ Convert the named parameter Hash to a standard parameter list.
 
 ## Remove Parameter
 
-**Topics:** <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -1019,7 +1019,7 @@ Remove it.
 
 ## Remove Setting Method
 
-**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -1035,7 +1035,7 @@ Remove any setting method for that field.
 
 ## Remove Unused Default Parameter
 
-**Topics:** <kbd>[defining methods](Refactorings-by-topic#defining methods)</kbd>
+**Topics:** <kbd>[defining methods](Refactorings-by-topic#defining-methods)</kbd>
 
 ### Problem
 
@@ -1051,7 +1051,7 @@ Remove the default value
 
 ## Rename Method
 
-**Topics:** <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -1083,7 +1083,7 @@ Replace the superclass with a module to better communicate your intention.
 
 ## Replace Array with Object
 
-**Topics:** <kbd>[generic types](Refactorings-by-topic#generic types)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[generic types](Refactorings-by-topic#generic-types)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -1115,7 +1115,7 @@ Move each leg of the conditional to an overriding method in a subclass. Make the
 
 ## Replace Constructor with Factory Method
 
-**Topics:** <kbd>[interfaces](Refactorings-by-topic#interfaces)</kbd> , <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[interfaces](Refactorings-by-topic#interfaces)</kbd> , <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -1131,7 +1131,7 @@ Replace the constructor with a factory method.
 
 ## Replace Data Value with Object
 
-**Topics:** <kbd>[generic types](Refactorings-by-topic#generic types)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[generic types](Refactorings-by-topic#generic-types)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -1161,7 +1161,7 @@ Make the delegate a module and include it into the delegating class.
 
 ---
 
-## Replace Delegation with <kbd>[Inheritance](Refactorings-by-topic#Inheritance)</kbd>
+## Replace Delegation with Inheritance</kbd>
 
 **Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd>
 
@@ -1173,13 +1173,13 @@ You're using delegation and are often writing many simple delegations for the en
 
 Make the delegating class a subclass of the delegate.
 
-[more…](https://refactoring.com/catalog/replaceDelegationWith<kbd>[Inheritance](Refactorings-by-topic#Inheritance)</kbd> .html)
+[more…](https://refactoring.com/catalog/replaceDelegationWithInheritance.html)
 
 ---
 
 ## Replace Dynamic Receptor with Dynamic Method Definition
 
-**Topics:** <kbd>[defining methods](Refactorings-by-topic#defining methods)</kbd>
+**Topics:** <kbd>[defining methods](Refactorings-by-topic#defining-methods)</kbd>
 
 ### Problem
 
@@ -1195,7 +1195,7 @@ Use dynamic method definition to define the necessary methods.
 
 ## Replace Error Code with Exception
 
-**Topics:** <kbd>[errors](Refactorings-by-topic#errors)</kbd> , <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[errors](Refactorings-by-topic#errors)</kbd> , <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -1211,7 +1211,7 @@ Throw an exception instead.
 
 ## Replace Exception with Test
 
-**Topics:** <kbd>[errors](Refactorings-by-topic#errors)</kbd> , <kbd>[method calls](Refactorings-by-topic#method calls)</kbd> , <kbd>[conditionals](Refactorings-by-topic#conditionals)</kbd>
+**Topics:** <kbd>[errors](Refactorings-by-topic#errors)</kbd> , <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd> , <kbd>[conditionals](Refactorings-by-topic#conditionals)</kbd>
 
 ### Problem
 
@@ -1227,7 +1227,7 @@ Change the caller to make the test first.
 
 ## Replace Hash with Object
 
-**Topics:** <kbd>[generic types](Refactorings-by-topic#generic types)</kbd>
+**Topics:** <kbd>[generic types](Refactorings-by-topic#generic-types)</kbd>
 
 ### Problem
 
@@ -1241,7 +1241,7 @@ Replace the hash with an object that has a field for each key
 
 ---
 
-## Replace <kbd>[Inheritance](Refactorings-by-topic#Inheritance)</kbd>  with Delegation
+## Replace Inheritance with Delegation
 
 **Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd>
 
@@ -1253,13 +1253,13 @@ A subclass uses only part of a superclasses interface or does not want to inheri
 
 Create a field for the superclass, adjust methods to delegate to the superclass, and remove the subclassing.
 
-[more…](https://refactoring.com/catalog/replace<kbd>[Inheritance](Refactorings-by-topic#Inheritance)</kbd> WithDelegation.html)
+[more…](https://refactoring.com/catalog/replaceInheritanceWithDelegation.html)
 
 ---
 
 ## Replace Loop with Collection Closure Method
 
-**Topics:** <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd>
+**Topics:** <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd>
 
 ### Problem
 
@@ -1275,7 +1275,7 @@ Replace the loop with a collection closure method.
 
 ## Replace Magic Number with Symbolic Constant
 
-**Topics:** <kbd>[generic types](Refactorings-by-topic#generic types)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[generic types](Refactorings-by-topic#generic-types)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -1291,15 +1291,15 @@ Create a constant, name it after the meaning, and replace the number with it.
 
 ## Replace Method with Method Object
 
-**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[local variables](Refactorings-by-topic#local variables)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd> , <kbd>[defining methods](Refactorings-by-topic#defining methods)</kbd>
+**Topics:** <kbd>[associations](Refactorings-by-topic#associations)</kbd> , <kbd>[local variables](Refactorings-by-topic#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd> , <kbd>[defining methods](Refactorings-by-topic#defining-methods)</kbd>
 
 ### Problem
 
-You have a long method that uses <kbd>[local variables](Refactorings-by-topic#local variables)</kbd>  in such a way that you cannot apply
+You have a long method that uses <kbd>[local variables](Refactorings-by-topic#local-variables)</kbd>  in such a way that you cannot apply
 
 ### Solution
 
-Turn the method into its own object so that all the <kbd>[local variables](Refactorings-by-topic#local variables)</kbd>  become fields on that object. You can then decompose the method into other methods on the same object.
+Turn the method into its own object so that all the <kbd>[local variables](Refactorings-by-topic#local-variables)</kbd>  become fields on that object. You can then decompose the method into other methods on the same object.
 
 [more…](https://refactoring.com/catalog/replaceMethodWithMethodObject.html)
 
@@ -1323,7 +1323,7 @@ Use Guard Clauses for all the special cases
 
 ## Replace Parameter with Explicit Methods
 
-**Topics:** <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -1339,7 +1339,7 @@ Create a separate method for each value of the parameter.
 
 ## Replace Parameter with Method
 
-**Topics:** <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -1355,7 +1355,7 @@ Remove the parameter and let the receiver invoke the method.
 
 ## Replace Record with Data Class
 
-**Topics:** <kbd>[generic types](Refactorings-by-topic#generic types)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[generic types](Refactorings-by-topic#generic-types)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -1371,7 +1371,7 @@ Make a dumb data object for the record.
 
 ## Replace Subclass with Fields
 
-**Topics:** <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd>
+**Topics:** <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd>
 
 ### Problem
 
@@ -1387,7 +1387,7 @@ Change the methods to superclass fields and eliminate the subclasses.
 
 ## Replace Temp with Chain
 
-**Topics:** <kbd>[local variables](Refactorings-by-topic#local variables)</kbd>
+**Topics:** <kbd>[local variables](Refactorings-by-topic#local-variables)</kbd>
 
 ### Problem
 
@@ -1403,7 +1403,7 @@ Change the methods to support chaining, thus removing the need for a temp.
 
 ## Replace Temp with Query
 
-**Topics:** <kbd>[local variables](Refactorings-by-topic#local variables)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd>
+**Topics:** <kbd>[local variables](Refactorings-by-topic#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd>
 
 ### Problem
 
@@ -1419,7 +1419,7 @@ Extract the expression into a method. Replace all references to the temp with th
 
 ## Replace Type Code with Class
 
-**Topics:** <kbd>[type codes](Refactorings-by-topic#type codes)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[type codes](Refactorings-by-topic#type-codes)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -1435,7 +1435,7 @@ Replace the number with a new class.
 
 ## Replace Type Code with Module Extension
 
-**Topics:** <kbd>[type codes](Refactorings-by-topic#type codes)</kbd>
+**Topics:** <kbd>[type codes](Refactorings-by-topic#type-codes)</kbd>
 
 ### Problem
 
@@ -1451,7 +1451,7 @@ Replace the type code with dynamic module extension.
 
 ## Replace Type Code With Polymorphism
 
-**Topics:** <kbd>[type codes](Refactorings-by-topic#type codes)</kbd>
+**Topics:** <kbd>[type codes](Refactorings-by-topic#type-codes)</kbd>
 
 ### Problem
 
@@ -1467,7 +1467,7 @@ Replace the type code with classes: one for each type code variant.
 
 ## Replace Type Code with State/Strategy
 
-**Topics:** <kbd>[GOF Patterns](Refactorings-by-topic#GOF Patterns)</kbd> , <kbd>[type codes](Refactorings-by-topic#type codes)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[GOF Patterns](Refactorings-by-topic#GOF-Patterns)</kbd> , <kbd>[type codes](Refactorings-by-topic#type-codes)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -1483,7 +1483,7 @@ Replace the type code with a state object.
 
 ## Replace Type Code with Subclasses
 
-**Topics:** <kbd>[type codes](Refactorings-by-topic#type codes)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd>
+**Topics:** <kbd>[type codes](Refactorings-by-topic#type-codes)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd> , <kbd>[inheritance](Refactorings-by-topic#inheritance)</kbd>
 
 ### Problem
 
@@ -1499,7 +1499,7 @@ Replace the type code with subclasses.
 
 ## Self Encapsulate Field
 
-**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing data)</kbd>
+**Topics:** <kbd>[encapsulation](Refactorings-by-topic#encapsulation)</kbd> , <kbd>[organizing data](Refactorings-by-topic#organizing-data)</kbd>
 
 ### Problem
 
@@ -1515,7 +1515,7 @@ Create getting and setting methods for the field and use only those to access th
 
 ## Separate Query from Modifier
 
-**Topics:** <kbd>[method calls](Refactorings-by-topic#method calls)</kbd>
+**Topics:** <kbd>[method calls](Refactorings-by-topic#method-calls)</kbd>
 
 ### Problem
 
@@ -1531,7 +1531,7 @@ Create two methods, one for the query and one for the modification.
 
 ## Split Temporary Variable
 
-**Topics:** <kbd>[local variables](Refactorings-by-topic#local variables)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd>
+**Topics:** <kbd>[local variables](Refactorings-by-topic#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd>
 
 ### Problem
 
@@ -1547,7 +1547,7 @@ Make a separate temporary variable for each assignment.
 
 ## Substitute Algorithm
 
-**Topics:** <kbd>[composing methods](Refactorings-by-topic#composing methods)</kbd>
+**Topics:** <kbd>[composing methods](Refactorings-by-topic#composing-methods)</kbd>
 
 ### Problem
 
