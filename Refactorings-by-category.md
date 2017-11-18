@@ -1,60 +1,60 @@
-## `Table of contents`
+## Table of contents
 
 <!-- toc -->
 
-1. [`GOF Patterns`](#gof-patterns)
-1. [`associations`](#associations)
-1. [`class extraction`](#class-extraction)
-1. [`composing methods`](#composing-methods)
-1. [`conditionals`](#conditionals)
-1. [`defining methods`](#defining-methods)
-1. [`encapsulation`](#encapsulation)
-1. [`errors`](#errors)
-1. [`generic types`](#generic-types)
-1. [`inheritance`](#inheritance)
-1. [`interfaces`](#interfaces)
-1. [`local variables`](#local-variables)
-1. [`method calls`](#method-calls)
-1. [`moving features`](#moving-features)
-1. [`organizing data`](#organizing-data)
-1. [`type codes`](#type-codes)
-1. [`vendor libraries`](#vendor-libraries)
+1. [GOF Patterns](#gof-patterns)
+1. [associations](#associations)
+1. [class extraction](#class-extraction)
+1. [composing methods](#composing-methods)
+1. [conditionals](#conditionals)
+1. [defining methods](#defining-methods)
+1. [encapsulation](#encapsulation)
+1. [errors](#errors)
+1. [generic types](#generic-types)
+1. [inheritance](#inheritance)
+1. [interfaces](#interfaces)
+1. [local variables](#local-variables)
+1. [method calls](#method-calls)
+1. [moving features](#moving-features)
+1. [organizing data](#organizing-data)
+1. [type codes](#type-codes)
+1. [vendor libraries](#vendor-libraries)
 
 <!-- tocstop -->
 
 <!-- tocend -->
 
 
-## `GOF Patterns`
+## GOF Patterns
 
-## `associations`
+## associations
 
-## `class extraction`
+## class extraction
 
-## `composing methods`
+## composing methods
 
-## `conditionals`
+## conditionals
 
-## `defining methods`
+## defining methods
 
-## `encapsulation`
+## encapsulation
 
-## `errors`
+## errors
 
-## `generic types`
+## generic types
 
-## `inheritance`
+## inheritance
 
-## `interfaces`
+## interfaces
 
-## `local variables`
+## local variables
 
-## `method calls`
+## method calls
 
-## `moving features`
+## moving features
 
-## `organizing data`
+## organizing data
 
-## `type codes`
+## type codes
 
-## `vendor libraries`
+## vendor libraries
