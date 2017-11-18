@@ -1,9 +1,13 @@
+# Refactoring catalog
+> Fowler, M. (2013, December 10). Catalog of Refactorings. Retrieved November 18, 2017, from https://refactoring.com/catalog/
+
+
 ## Table of contents
 
 <!-- toc -->
 
-1. [Add Parameter](#add-parameter)
-1. [Change Bidirectional Association to Unidirectional](#change-bidirectional-association-to-unidirectional)
+1. [Add Parameter[method calls](Refactorings-by-category#method-calls)](#add-parametermethod-callsrefactorings-by-category%23method-calls)
+1. [Change Bidirectional Association to Unidirectionalassociations organizing data](#change-bidirectional-association-to-unidirectionalassociations-organizing-data)
 1. [Change Reference to Value](#change-reference-to-value)
 1. [Change Unidirectional Association to Bidirectional](#change-unidirectional-association-to-bidirectional)
 1. [Change Value to Reference](#change-value-to-reference)
