@@ -2030,5 +2030,8 @@ Introduce a Gateway that encapsulates access to an external system or resource
 
 ---
 
+[**:arrow_up_small: Table of contents**][toc]
+
+---
 
 [toc]: #table-of-contents
