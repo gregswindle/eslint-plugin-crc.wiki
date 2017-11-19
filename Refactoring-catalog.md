@@ -117,7 +117,7 @@ A method needs more information from its caller.
 Add a parameter for an object that can pass on
 this information.
 
-[Learn more...](https://refactoring.com/catalog/addParameter.html "Read about "Add Parameter" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/addParameter.html "Read about \"Add Parameter\" on refactoring.com")
 
 ---
 
@@ -135,7 +135,7 @@ You have a two-way association but one class no longer needs features from the o
 
 Drop the unneeded end of the association.
 
-[Learn more...](https://refactoring.com/catalog/changeBidirectionalAssociationToUnidirectional.html "Read about "Change Bidirectional Association to Unidirectional" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/changeBidirectionalAssociationToUnidirectional.html "Read about \"Change Bidirectional Association to Unidirectional\" on refactoring.com")
 
 ---
 
@@ -154,7 +154,7 @@ awkward to manage.
 
 Turn it into a value object.
 
-[Learn more...](https://refactoring.com/catalog/changeReferenceToValue.html "Read about "Change Reference to Value" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/changeReferenceToValue.html "Read about \"Change Reference to Value\" on refactoring.com")
 
 ---
 
@@ -172,7 +172,7 @@ You have two classes that need to use each other's features, but there is only a
 
 Add back pointers, and change modifiers to update both sets.
 
-[Learn more...](https://refactoring.com/catalog/changeUnidirectionalAssociationToBidirectional.html "Read about "Change Unidirectional Association to Bidirectional" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/changeUnidirectionalAssociationToBidirectional.html "Read about \"Change Unidirectional Association to Bidirectional\" on refactoring.com")
 
 ---
 
@@ -190,7 +190,7 @@ You have a class with many equal instances that you want to replace with a singl
 
 Turn the object into a reference object.
 
-[Learn more...](https://refactoring.com/catalog/changeValueToReference.html "Read about "Change Value to Reference" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/changeValueToReference.html "Read about \"Change Value to Reference\" on refactoring.com")
 
 ---
 
@@ -208,7 +208,7 @@ A superclass and subclass are not very different.
 
 Merge them together.
 
-[Learn more...](https://refactoring.com/catalog/collapseHierarchy.html "Read about "Collapse Hierarchy" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/collapseHierarchy.html "Read about \"Collapse Hierarchy\" on refactoring.com")
 
 ---
 
@@ -226,7 +226,7 @@ You have a sequence of conditional tests with the same result.
 
 Combine them into a single conditional expression and extract it.
 
-[Learn more...](https://refactoring.com/catalog/consolidateConditionalExpression.html "Read about "Consolidate Conditional Expression" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/consolidateConditionalExpression.html "Read about \"Consolidate Conditional Expression\" on refactoring.com")
 
 ---
 
@@ -245,7 +245,7 @@ conditional expression.
 
 Move it outside of the expression.
 
-[Learn more...](https://refactoring.com/catalog/consolidateDuplicateConditionalFragments.html "Read about "Consolidate Duplicate Conditional Fragments" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/consolidateDuplicateConditionalFragments.html "Read about \"Consolidate Duplicate Conditional Fragments\" on refactoring.com")
 
 ---
 
@@ -263,7 +263,7 @@ You have a complicated conditional (if-then-else) statement.
 
 Extract methods from the condition, then part, and else parts.
 
-[Learn more...](https://refactoring.com/catalog/decomposeConditional.html "Read about "Decompose Conditional" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/decomposeConditional.html "Read about \"Decompose Conditional\" on refactoring.com")
 
 ---
 
@@ -282,7 +282,7 @@ You have domain data available only in a GUI control, and domain methods need ac
 Copy the data to a domain object. Set up an observer to
 synchronize the two pieces of data.
 
-[Learn more...](https://refactoring.com/catalog/duplicateObservedData.html "Read about "Duplicate Observed Data" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/duplicateObservedData.html "Read about \"Duplicate Observed Data\" on refactoring.com")
 
 ---
 
@@ -301,7 +301,7 @@ You have methods that can be defined more concisely if
 
 Define the methods dynamically.
 
-[Learn more...](https://refactoring.com/catalog/dynamicMethodDefinition.html "Read about "Dynamic Method Definition" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/dynamicMethodDefinition.html "Read about \"Dynamic Method Definition\" on refactoring.com")
 
 ---
 
@@ -320,7 +320,7 @@ Lazily initialization is causing more confusion than
 
 Initialize the attribute when you instantiate the object
 
-[Learn more...](https://refactoring.com/catalog/eagerlyInitializedAttribute.html "Read about "Eagerly Initialized Attribute" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/eagerlyInitializedAttribute.html "Read about \"Eagerly Initialized Attribute\" on refactoring.com")
 
 ---
 
@@ -339,7 +339,7 @@ A method returns a collection.
 Make it return a read-only view and provide
 add/remove methods.
 
-[Learn more...](https://refactoring.com/catalog/encapsulateCollection.html "Read about "Encapsulate Collection" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/encapsulateCollection.html "Read about \"Encapsulate Collection\" on refactoring.com")
 
 ---
 
@@ -358,7 +358,7 @@ by its callers.
 
 Move the downcast to within the method.
 
-[Learn more...](https://refactoring.com/catalog/encapsulateDowncast.html "Read about "Encapsulate Downcast" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/encapsulateDowncast.html "Read about \"Encapsulate Downcast\" on refactoring.com")
 
 ---
 
@@ -376,7 +376,7 @@ There is a public field.
 
 Make it private and provide accessors.
 
-[Learn more...](https://refactoring.com/catalog/encapsulateField.html "Read about "Encapsulate Field" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/encapsulateField.html "Read about \"Encapsulate Field\" on refactoring.com")
 
 ---
 
@@ -394,7 +394,7 @@ You have one class doing work that should be done by two.
 
 Create a new class and move the relevant fields and methods from the old class into the new class.
 
-[Learn more...](https://refactoring.com/catalog/extractClass.html "Read about "Extract Class" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/extractClass.html "Read about \"Extract Class\" on refactoring.com")
 
 ---
 
@@ -412,7 +412,7 @@ Several clients use the same subset of a class's interface, or two classes have 
 
 Extract the subset into an interface.
 
-[Learn more...](https://refactoring.com/catalog/extractInterface.html "Read about "Extract Interface" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/extractInterface.html "Read about \"Extract Interface\" on refactoring.com")
 
 ---
 
@@ -430,7 +430,7 @@ You have a code fragment that can be grouped together.
 
 Turn the fragment into a method whose name explains the purpose of the method.
 
-[Learn more...](https://refactoring.com/catalog/extractMethod.html "Read about "Extract Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/extractMethod.html "Read about \"Extract Method\" on refactoring.com")
 
 ---
 
@@ -449,7 +449,7 @@ You have duplicated behavior in two or more
 
 You have duplicated behavior in two or more classes.
 
-[Learn more...](https://refactoring.com/catalog/extractModule.html "Read about "Extract Module" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/extractModule.html "Read about \"Extract Module\" on refactoring.com")
 
 ---
 
@@ -467,7 +467,7 @@ A class has features that are used only in some instances.
 
 Create a subclass for that subset of features.
 
-[Learn more...](https://refactoring.com/catalog/extractSubclass.html "Read about "Extract Subclass" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/extractSubclass.html "Read about \"Extract Subclass\" on refactoring.com")
 
 ---
 
@@ -487,7 +487,7 @@ similar features.
 Create a superclass and move the common
 features to the superclass.
 
-[Learn more...](https://refactoring.com/catalog/extractSuperclass.html "Read about "Extract Superclass" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/extractSuperclass.html "Read about \"Extract Superclass\" on refactoring.com")
 
 ---
 
@@ -507,7 +507,7 @@ middle of the method.
 Extract the duplication into a method that accepts a block and yields back to
 the caller to execute the unique code.
 
-[Learn more...](https://refactoring.com/catalog/extractSurroundingMethod.html "Read about "Extract Surrounding Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/extractSurroundingMethod.html "Read about \"Extract Surrounding Method\" on refactoring.com")
 
 ---
 
@@ -525,7 +525,7 @@ You have a complicated expression.
 
 Put the result of the expression, or parts of the expression, in a temporary variable with a name that explains the purpose.
 
-[Learn more...](https://refactoring.com/catalog/extractVariable.html "Read about "Extract Variable" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/extractVariable.html "Read about \"Extract Variable\" on refactoring.com")
 
 ---
 
@@ -545,7 +545,7 @@ Get the steps into methods with the same signature, so
 that the original methods become the same. Then you
 can pull them up.
 
-[Learn more...](https://refactoring.com/catalog/formTemplateMethod.html "Read about "Form Template Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/formTemplateMethod.html "Read about \"Form Template Method\" on refactoring.com")
 
 ---
 
@@ -563,7 +563,7 @@ A client is calling a delegate class of an object.
 
 Create methods on the server to hide the delegate.
 
-[Learn more...](https://refactoring.com/catalog/hideDelegate.html "Read about "Hide Delegate" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/hideDelegate.html "Read about \"Hide Delegate\" on refactoring.com")
 
 ---
 
@@ -581,7 +581,7 @@ A method is not used by any other class.
 
 Make the method private.
 
-[Learn more...](https://refactoring.com/catalog/hideMethod.html "Read about "Hide Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/hideMethod.html "Read about \"Hide Method\" on refactoring.com")
 
 ---
 
@@ -599,7 +599,7 @@ A class isn't doing very much.
 
 Move all its features into another class and delete it.
 
-[Learn more...](https://refactoring.com/catalog/inlineClass.html "Read about "Inline Class" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/inlineClass.html "Read about \"Inline Class\" on refactoring.com")
 
 ---
 
@@ -617,7 +617,7 @@ A method's body is just as clear as its name.
 
 Put the method's body into the body of its callers and remove the method.
 
-[Learn more...](https://refactoring.com/catalog/inlineMethod.html "Read about "Inline Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/inlineMethod.html "Read about \"Inline Method\" on refactoring.com")
 
 ---
 
@@ -636,7 +636,7 @@ tion it is preventing.
 
 Merge the module into the including class.
 
-[Learn more...](https://refactoring.com/catalog/inlineModule.html "Read about "Inline Module" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/inlineModule.html "Read about \"Inline Module\" on refactoring.com")
 
 ---
 
@@ -654,7 +654,7 @@ You have a temp that is assigned to once with a simple expression, and the temp 
 
 Replace all references to that temp with the expression.
 
-[Learn more...](https://refactoring.com/catalog/inlineTemp.html "Read about "Inline Temp" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/inlineTemp.html "Read about \"Inline Temp\" on refactoring.com")
 
 ---
 
@@ -672,7 +672,7 @@ A section of code assumes something about the state of the program.
 
 Make the assumption explicit with an assertion.
 
-[Learn more...](https://refactoring.com/catalog/introduceAssertion.html "Read about "Introduce Assertion" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/introduceAssertion.html "Read about \"Introduce Assertion\" on refactoring.com")
 
 ---
 
@@ -691,7 +691,7 @@ safely be hidden away.
 
 Declare the behavior by calling a class method from the class definition.
 
-[Learn more...](https://refactoring.com/catalog/introduceClassAnnotation.html "Read about "Introduce Class Annotation" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/introduceClassAnnotation.html "Read about \"Introduce Class Annotation\" on refactoring.com")
 
 ---
 
@@ -711,7 +711,7 @@ muddy the interface of an existing object.
 Introduce an Expression Builder and create an interface specific to your
 application.
 
-[Learn more...](https://refactoring.com/catalog/introduceExpressionBuilder.html "Read about "Introduce Expression Builder" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/introduceExpressionBuilder.html "Read about \"Introduce Expression Builder\" on refactoring.com")
 
 ---
 
@@ -729,7 +729,7 @@ A server class you are using needs an additional method, but you can't modify th
 
 Create a method in the client class with an instance of the server class as its first argument.
 
-[Learn more...](https://refactoring.com/catalog/introduceForeignMethod.html "Read about "Introduce Foreign Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/introduceForeignMethod.html "Read about \"Introduce Foreign Method\" on refactoring.com")
 
 ---
 
@@ -748,7 +748,7 @@ simplified way
 
 Introduce a Gateway that encapsulates access to an external system or resource
 
-[Learn more...](https://refactoring.com/catalog/introduceGateway.html "Read about "Introduce Gateway" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/introduceGateway.html "Read about \"Introduce Gateway\" on refactoring.com")
 
 ---
 
@@ -766,7 +766,7 @@ A server class you are using needs several additional methods, but you can't mod
 
 Create a new class that contains these extra methods. Make this extension class a subclass or a wrapper of the original.
 
-[Learn more...](https://refactoring.com/catalog/introduceLocalExtension.html "Read about "Introduce Local Extension" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/introduceLocalExtension.html "Read about \"Introduce Local Extension\" on refactoring.com")
 
 ---
 
@@ -786,7 +786,7 @@ method you are calling.
 Convert the parameter list into a Hash, and use the keys of the Hash as names
 for the parameters.
 
-[Learn more...](https://refactoring.com/catalog/introduceNamedParameter.html "Read about "Introduce Named Parameter" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/introduceNamedParameter.html "Read about \"Introduce Named Parameter\" on refactoring.com")
 
 ---
 
@@ -804,7 +804,7 @@ You have repeated checks for a null value.
 
 Replace the null value with a null object.
 
-[Learn more...](https://refactoring.com/catalog/introduceNullObject.html "Read about "Introduce Null Object" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/introduceNullObject.html "Read about \"Introduce Null Object\" on refactoring.com")
 
 ---
 
@@ -822,7 +822,7 @@ You have a group of parameters that naturally go together.
 
 Replace them with an object.
 
-[Learn more...](https://refactoring.com/catalog/introduceParameterObject.html "Read about "Introduce Parameter Object" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/introduceParameterObject.html "Read about \"Introduce Parameter Object\" on refactoring.com")
 
 ---
 
@@ -840,7 +840,7 @@ A class utilizing method_missing has become painful to alter.
 
 Introduce a new class and move the method_missing logic to that class.
 
-[Learn more...](https://refactoring.com/catalog/isolateDynamicReceptor.html "Read about "Isolate Dynamic Receptor" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/isolateDynamicReceptor.html "Read about \"Isolate Dynamic Receptor\" on refactoring.com")
 
 ---
 
@@ -858,7 +858,7 @@ An attribute takes time to initialize but is only accessed rarely
 
 Initialize when it's first used
 
-[Learn more...](https://refactoring.com/catalog/lazilyInitializedAttribute.html "Read about "Lazily Initialized Attribute" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/lazilyInitializedAttribute.html "Read about \"Lazily Initialized Attribute\" on refactoring.com")
 
 ---
 
@@ -878,7 +878,7 @@ You need to use eval but want to limit the
 Move the use of eval from within the method
   definition to defining the method itself.
 
-[Learn more...](https://refactoring.com/catalog/moveEvalFromRuntimeToParseTime.html "Read about "Move Eval from Runtime to Parse Time" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/moveEvalFromRuntimeToParseTime.html "Read about \"Move Eval from Runtime to Parse Time\" on refactoring.com")
 
 ---
 
@@ -896,7 +896,7 @@ A field is, or will be, used by another class more than the class on which it is
 
 Create a new field in the target class, and change all its users.
 
-[Learn more...](https://refactoring.com/catalog/moveField.html "Read about "Move Field" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/moveField.html "Read about \"Move Field\" on refactoring.com")
 
 ---
 
@@ -916,7 +916,7 @@ A method is, or will be, using or used by more
 
 Create a new method with a similar body in the class it uses most. Either turn the old method into a simple delegation, or remove it altogether.
 
-[Learn more...](https://refactoring.com/catalog/moveMethod.html "Read about "Move Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/moveMethod.html "Read about \"Move Method\" on refactoring.com")
 
 ---
 
@@ -934,7 +934,7 @@ Several methods do similar things but with different values contained in the met
 
 Create one method that uses a parameter for the different values.
 
-[Learn more...](https://refactoring.com/catalog/parameterizeMethod.html "Read about "Parameterize Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/parameterizeMethod.html "Read about \"Parameterize Method\" on refactoring.com")
 
 ---
 
@@ -952,7 +952,7 @@ You are getting several values from an object and passing these values as parame
 
 Send the whole object instead.
 
-[Learn more...](https://refactoring.com/catalog/preserveWholeObject.html "Read about "Preserve Whole Object" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/preserveWholeObject.html "Read about \"Preserve Whole Object\" on refactoring.com")
 
 ---
 
@@ -972,7 +972,7 @@ identical bodies.
 Create a superclass constructor; call this from the
 subclass methods.
 
-[Learn more...](https://refactoring.com/catalog/pullUpConstructorBody.html "Read about "Pull Up Constructor Body" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/pullUpConstructorBody.html "Read about \"Pull Up Constructor Body\" on refactoring.com")
 
 ---
 
@@ -990,7 +990,7 @@ Two subclasses have the same field.
 
 Move the field to the superclass.
 
-[Learn more...](https://refactoring.com/catalog/pullUpField.html "Read about "Pull Up Field" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/pullUpField.html "Read about \"Pull Up Field\" on refactoring.com")
 
 ---
 
@@ -1008,7 +1008,7 @@ You have methods with identical results on subclasses.
 
 Move them to the superclass.
 
-[Learn more...](https://refactoring.com/catalog/pullUpMethod.html "Read about "Pull Up Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/pullUpMethod.html "Read about \"Pull Up Method\" on refactoring.com")
 
 ---
 
@@ -1026,7 +1026,7 @@ A field is used only by some subclasses.
 
 Move the field to those subclasses.
 
-[Learn more...](https://refactoring.com/catalog/pushDownField.html "Read about "Push Down Field" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/pushDownField.html "Read about \"Push Down Field\" on refactoring.com")
 
 ---
 
@@ -1044,7 +1044,7 @@ Behavior on a superclass is relevant only for some of its subclasses.
 
 Move it to those subclasses.
 
-[Learn more...](https://refactoring.com/catalog/pushDownMethod.html "Read about "Push Down Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/pushDownMethod.html "Read about \"Push Down Method\" on refactoring.com")
 
 ---
 
@@ -1063,7 +1063,7 @@ most readable Ruby construct.
 
 Replace the conditional code with the more idiomatic Ruby construct.
 
-[Learn more...](https://refactoring.com/catalog/recomposeConditional.html "Read about "Recompose Conditional" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/recomposeConditional.html "Read about \"Recompose Conditional\" on refactoring.com")
 
 ---
 
@@ -1081,7 +1081,7 @@ The code assigns to a parameter.
 
 Use a temporary variable instead.
 
-[Learn more...](https://refactoring.com/catalog/removeAssignmentsToParameters.html "Read about "Remove Assignments to Parameters" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/removeAssignmentsToParameters.html "Read about \"Remove Assignments to Parameters\" on refactoring.com")
 
 ---
 
@@ -1099,7 +1099,7 @@ You have a variable that is acting as a control flag for a series of boolean exp
 
 Use a break or return instead.
 
-[Learn more...](https://refactoring.com/catalog/removeControlFlag.html "Read about "Remove Control Flag" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/removeControlFlag.html "Read about \"Remove Control Flag\" on refactoring.com")
 
 ---
 
@@ -1117,7 +1117,7 @@ A class is doing too much simple delegation.
 
 Get the client to call the delegate directly.
 
-[Learn more...](https://refactoring.com/catalog/removeMiddleMan.html "Read about "Remove Middle Man" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/removeMiddleMan.html "Read about \"Remove Middle Man\" on refactoring.com")
 
 ---
 
@@ -1136,7 +1136,7 @@ on the receiver.
 
 Convert the named parameter Hash to a standard parameter list.
 
-[Learn more...](https://refactoring.com/catalog/removeNamedParameter.html "Read about "Remove Named Parameter" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/removeNamedParameter.html "Read about \"Remove Named Parameter\" on refactoring.com")
 
 ---
 
@@ -1154,7 +1154,7 @@ A parameter is no longer used by the method body.
 
 Remove it.
 
-[Learn more...](https://refactoring.com/catalog/removeParameter.html "Read about "Remove Parameter" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/removeParameter.html "Read about \"Remove Parameter\" on refactoring.com")
 
 ---
 
@@ -1172,7 +1172,7 @@ A field should be set at creation time and never altered.
 
 Remove any setting method for that field.
 
-[Learn more...](https://refactoring.com/catalog/removeSettingMethod.html "Read about "Remove Setting Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/removeSettingMethod.html "Read about \"Remove Setting Method\" on refactoring.com")
 
 ---
 
@@ -1191,7 +1191,7 @@ parameter.
 
 Remove the default value
 
-[Learn more...](https://refactoring.com/catalog/removeUnusedDefaultParameter.html "Read about "Remove Unused Default Parameter" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/removeUnusedDefaultParameter.html "Read about \"Remove Unused Default Parameter\" on refactoring.com")
 
 ---
 
@@ -1209,7 +1209,7 @@ The name of a method does not reveal its purpose.
 
 Change the name of the method.
 
-[Learn more...](https://refactoring.com/catalog/renameMethod.html "Read about "Rename Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/renameMethod.html "Read about \"Rename Method\" on refactoring.com")
 
 ---
 
@@ -1228,7 +1228,7 @@ instance of the superclass.
 
 Replace the superclass with a module to better communicate your intention.
 
-[Learn more...](https://refactoring.com/catalog/replaceAbstractSuperclassWithModule.html "Read about "Replace Abstract Superclass with Module" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceAbstractSuperclassWithModule.html "Read about \"Replace Abstract Superclass with Module\" on refactoring.com")
 
 ---
 
@@ -1248,7 +1248,7 @@ different things.
 Replace the array with an object that has a
 field for each element.
 
-[Learn more...](https://refactoring.com/catalog/replaceArrayWithObject.html "Read about "Replace Array with Object" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceArrayWithObject.html "Read about \"Replace Array with Object\" on refactoring.com")
 
 ---
 
@@ -1266,7 +1266,7 @@ You have a conditional that chooses different behavior depending on the type of 
 
 Move each leg of the conditional to an overriding method in a subclass. Make the original method abstract.
 
-[Learn more...](https://refactoring.com/catalog/replaceConditionalWithPolymorphism.html "Read about "Replace Conditional with Polymorphism" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceConditionalWithPolymorphism.html "Read about \"Replace Conditional with Polymorphism\" on refactoring.com")
 
 ---
 
@@ -1285,7 +1285,7 @@ you create an object.
 
 Replace the constructor with a factory method.
 
-[Learn more...](https://refactoring.com/catalog/replaceConstructorWithFactoryMethod.html "Read about "Replace Constructor with Factory Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceConstructorWithFactoryMethod.html "Read about \"Replace Constructor with Factory Method\" on refactoring.com")
 
 ---
 
@@ -1303,7 +1303,7 @@ You have a data item that needs additional data or behavior.
 
 Turn the data item into an object.
 
-[Learn more...](https://refactoring.com/catalog/replaceDataValueWithObject.html "Read about "Replace Data Value with Object" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceDataValueWithObject.html "Read about \"Replace Data Value with Object\" on refactoring.com")
 
 ---
 
@@ -1322,7 +1322,7 @@ entire interface
 
 Make the delegate a module and include it into the delegating class.
 
-[Learn more...](https://refactoring.com/catalog/replaceDelegationWithHierarchy.html "Read about "Replace Delegation With Hierarchy" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceDelegationWithHierarchy.html "Read about \"Replace Delegation With Hierarchy\" on refactoring.com")
 
 ---
 
@@ -1341,7 +1341,7 @@ delegations for the entire interface.
 
 Make the delegating class a subclass of the delegate.
 
-[Learn more...](https://refactoring.com/catalog/replaceDelegationWithInheritance.html "Read about "Replace Delegation with Inheritance" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceDelegationWithInheritance.html "Read about \"Replace Delegation with Inheritance\" on refactoring.com")
 
 ---
 
@@ -1360,7 +1360,7 @@ gingmethod_missing.
 
 Use dynamic method definition to define the necessary methods.
 
-[Learn more...](https://refactoring.com/catalog/replaceDynamicReceptorWithDynamicMethodDefinition.html "Read about "Replace Dynamic Receptor with Dynamic Method Definition" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceDynamicReceptorWithDynamicMethodDefinition.html "Read about \"Replace Dynamic Receptor with Dynamic Method Definition\" on refactoring.com")
 
 ---
 
@@ -1378,7 +1378,7 @@ A method returns a special code to indicate an error.
 
 Throw an exception instead.
 
-[Learn more...](https://refactoring.com/catalog/replaceErrorCodeWithException.html "Read about "Replace Error Code with Exception" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceErrorCodeWithException.html "Read about \"Replace Error Code with Exception\" on refactoring.com")
 
 ---
 
@@ -1396,7 +1396,7 @@ You are throwing an exception on a condition the caller could have checked first
 
 Change the caller to make the test first.
 
-[Learn more...](https://refactoring.com/catalog/replaceExceptionWithTest.html "Read about "Replace Exception with Test" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceExceptionWithTest.html "Read about \"Replace Exception with Test\" on refactoring.com")
 
 ---
 
@@ -1415,7 +1415,7 @@ and used for more than one purpose.
 
 Replace the hash with an object that has a field for each key
 
-[Learn more...](https://refactoring.com/catalog/replaceHashWithObject.html "Read about "Replace Hash with Object" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceHashWithObject.html "Read about \"Replace Hash with Object\" on refactoring.com")
 
 ---
 
@@ -1433,7 +1433,7 @@ A subclass uses only part of a superclasses interface or does not want to inheri
 
 Create a field for the superclass, adjust methods to delegate to the superclass, and remove the subclassing.
 
-[Learn more...](https://refactoring.com/catalog/replaceInheritanceWithDelegation.html "Read about "Replace Inheritance with Delegation" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceInheritanceWithDelegation.html "Read about \"Replace Inheritance with Delegation\" on refactoring.com")
 
 ---
 
@@ -1451,7 +1451,7 @@ You are processing the elements of a collection in a loop.
 
 Replace the loop with a collection closure method.
 
-[Learn more...](https://refactoring.com/catalog/replaceLoopWithCollectionClosureMethod.html "Read about "Replace Loop with Collection Closure Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceLoopWithCollectionClosureMethod.html "Read about \"Replace Loop with Collection Closure Method\" on refactoring.com")
 
 ---
 
@@ -1469,7 +1469,7 @@ You have a literal number with a particular meaning.
 
 Create a constant, name it after the meaning, and replace the number with it.
 
-[Learn more...](https://refactoring.com/catalog/replaceMagicNumberWithSymbolicConstant.html "Read about "Replace Magic Number with Symbolic Constant" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceMagicNumberWithSymbolicConstant.html "Read about \"Replace Magic Number with Symbolic Constant\" on refactoring.com")
 
 ---
 
@@ -1488,7 +1488,7 @@ you cannot apply
 
 Turn the method into its own object so that all the local variables become fields on that object. You can then decompose the method into other methods on the same object.
 
-[Learn more...](https://refactoring.com/catalog/replaceMethodWithMethodObject.html "Read about "Replace Method with Method Object" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceMethodWithMethodObject.html "Read about \"Replace Method with Method Object\" on refactoring.com")
 
 ---
 
@@ -1506,7 +1506,7 @@ A method has conditional behavior that does not make clear what the normal path 
 
 Use Guard Clauses for all the special cases
 
-[Learn more...](https://refactoring.com/catalog/replaceNestedConditionalWithGuardClauses.html "Read about "Replace Nested Conditional with Guard Clauses" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceNestedConditionalWithGuardClauses.html "Read about \"Replace Nested Conditional with Guard Clauses\" on refactoring.com")
 
 ---
 
@@ -1524,7 +1524,7 @@ You have a method that runs different code depending on the values of an enumera
 
 Create a separate method for each value of the parameter.
 
-[Learn more...](https://refactoring.com/catalog/replaceParameterWithExplicitMethods.html "Read about "Replace Parameter with Explicit Methods" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceParameterWithExplicitMethods.html "Read about \"Replace Parameter with Explicit Methods\" on refactoring.com")
 
 ---
 
@@ -1542,7 +1542,7 @@ An object invokes a method, then passes the result as a parameter for a method. 
 
 Remove the parameter and let the receiver invoke the method.
 
-[Learn more...](https://refactoring.com/catalog/replaceParameterWithMethod.html "Read about "Replace Parameter with Method" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceParameterWithMethod.html "Read about \"Replace Parameter with Method\" on refactoring.com")
 
 ---
 
@@ -1560,7 +1560,7 @@ You need to interface with a record structure in a traditional programming envir
 
 Make a dumb data object for the record.
 
-[Learn more...](https://refactoring.com/catalog/replaceRecordWithDataClass.html "Read about "Replace Record with Data Class" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceRecordWithDataClass.html "Read about \"Replace Record with Data Class\" on refactoring.com")
 
 ---
 
@@ -1580,7 +1580,7 @@ constant data.
 Change the methods to superclass fields and eliminate
 the subclasses.
 
-[Learn more...](https://refactoring.com/catalog/replaceSubclassWithFields.html "Read about "Replace Subclass with Fields" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceSubclassWithFields.html "Read about \"Replace Subclass with Fields\" on refactoring.com")
 
 ---
 
@@ -1598,7 +1598,7 @@ You are using a temporary variable to hold the result of an expression
 
 Change the methods to support chaining, thus removing the need for a temp.
 
-[Learn more...](https://refactoring.com/catalog/replaceTempWithChain.html "Read about "Replace Temp with Chain" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceTempWithChain.html "Read about \"Replace Temp with Chain\" on refactoring.com")
 
 ---
 
@@ -1616,7 +1616,7 @@ You are using a temporary variable to hold the result of an expression.
 
 Extract the expression into a method. Replace all references to the temp with the expression. The new method can then be used in other methods.
 
-[Learn more...](https://refactoring.com/catalog/replaceTempWithQuery.html "Read about "Replace Temp with Query" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceTempWithQuery.html "Read about \"Replace Temp with Query\" on refactoring.com")
 
 ---
 
@@ -1635,7 +1635,7 @@ affect its behavior.
 
 Replace the number with a new class.
 
-[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithClass.html "Read about "Replace Type Code with Class" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithClass.html "Read about \"Replace Type Code with Class\" on refactoring.com")
 
 ---
 
@@ -1653,7 +1653,7 @@ You have a type code that affects the behavior of a class.
 
 Replace the type code with dynamic module extension.
 
-[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithModuleExtension.html "Read about "Replace Type Code with Module Extension" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithModuleExtension.html "Read about \"Replace Type Code with Module Extension\" on refactoring.com")
 
 ---
 
@@ -1671,7 +1671,7 @@ You have a type code that affects the behavior of a class.
 
 Replace the type code with classes: one for each type code variant.
 
-[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithPolymorphism.html "Read about "Replace Type Code With Polymorphism" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithPolymorphism.html "Read about \"Replace Type Code With Polymorphism\" on refactoring.com")
 
 ---
 
@@ -1689,7 +1689,7 @@ You have a type code that affects the behavior of a class, but you cannot use su
 
 Replace the type code with a state object.
 
-[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithStateStrategy.html "Read about "Replace Type Code with State/Strategy" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithStateStrategy.html "Read about \"Replace Type Code with State/Strategy\" on refactoring.com")
 
 ---
 
@@ -1708,7 +1708,7 @@ of a class.
 
 Replace the type code with subclasses.
 
-[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithSubclasses.html "Read about "Replace Type Code with Subclasses" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithSubclasses.html "Read about \"Replace Type Code with Subclasses\" on refactoring.com")
 
 ---
 
@@ -1726,7 +1726,7 @@ You are accessing a field directly, but the coupling to the field is becoming aw
 
 Create getting and setting methods for the field and use only those to access the field.
 
-[Learn more...](https://refactoring.com/catalog/selfEncapsulateField.html "Read about "Self Encapsulate Field" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/selfEncapsulateField.html "Read about \"Self Encapsulate Field\" on refactoring.com")
 
 ---
 
@@ -1745,7 +1745,7 @@ You have a method that returns a value but also changes the state of an object.
 Create two methods, one for the query and one for
 the modification.
 
-[Learn more...](https://refactoring.com/catalog/separateQueryFromModifier.html "Read about "Separate Query from Modifier" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/separateQueryFromModifier.html "Read about \"Separate Query from Modifier\" on refactoring.com")
 
 ---
 
@@ -1763,7 +1763,7 @@ You have a temporary variable assigned to more than once, but is not a loop vari
 
 Make a separate temporary variable for each assignment.
 
-[Learn more...](https://refactoring.com/catalog/splitTemporaryVariable.html "Read about "Split Temporary Variable" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/splitTemporaryVariable.html "Read about \"Split Temporary Variable\" on refactoring.com")
 
 ---
 
@@ -1781,6 +1781,6 @@ You want to replace an algorithm with one that is clearer.
 
 Replace the body of the method with the new algorithm.
 
-[Learn more...](https://refactoring.com/catalog/substituteAlgorithm.html "Read about "Substitute Algorithm" on refactoring.com")
+[Learn more...](https://refactoring.com/catalog/substituteAlgorithm.html "Read about \"Substitute Algorithm\" on refactoring.com")
 
 ---
