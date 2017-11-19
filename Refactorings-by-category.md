@@ -1,5 +1,11 @@
 > Fowler, M. (2013, December 10). Catalog of Refactorings. Retrieved November 18, 2017, from https://refactoring.com/catalog/
 
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
+
 ## Table of contents
 
 <!-- toc -->
@@ -120,7 +126,6 @@
 
 <!-- tocend -->
 
-
 ## GOF Patterns
 ### Form Template Method
 
@@ -157,6 +162,10 @@ You have a type code that affects the behavior of a class, but you cannot use su
 Replace the type code with a state object.
 
 [Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithStateStrategy.html "Read about \"Replace Type Code with State/Strategy\" on refactoring.com")
+
+---
+
+[**:arrow_up_small: Table of contents**][toc]
 
 ---
 
@@ -371,6 +380,12 @@ Turn the method into its own object so that all the local variables become field
 ---
 
 
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
+
 ## class extraction
 
 ### Extract Class
@@ -484,6 +499,12 @@ Replace them with an object.
 [Learn more...](https://refactoring.com/catalog/introduceParameterObject.html "Read about \"Introduce Parameter Object\" on refactoring.com")
 
 ---
+
+
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
 
 
 ## composing methods
@@ -604,6 +625,12 @@ Replace the body of the method with the new algorithm.
 
 ---
 
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
+
 ## conditionals
 ### Consolidate Conditional Expression
 
@@ -720,6 +747,12 @@ Use Guard Clauses for all the special cases
 ---
 
 
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
+
 ## defining methods
 ### Dynamic Method Definition
 
@@ -818,6 +851,12 @@ Use dynamic method definition to define the necessary methods.
 [Learn more...](https://refactoring.com/catalog/replaceDynamicReceptorWithDynamicMethodDefinition.html "Read about \"Replace Dynamic Receptor with Dynamic Method Definition\" on refactoring.com")
 
 ---
+
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
 
 ## encapsulation
 ### Encapsulate Collection
@@ -970,6 +1009,12 @@ Remove any setting method for that field.
 
 ---
 
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
+
 ## errors
 
 ### Replace Error Code with Exception
@@ -1007,6 +1052,12 @@ Change the caller to make the test first.
 [Learn more...](https://refactoring.com/catalog/replaceExceptionWithTest.html "Read about \"Replace Exception with Test\" on refactoring.com")
 
 ---
+
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
 
 ## generic types
 ### Replace Array with Object
@@ -1105,6 +1156,12 @@ Make a dumb data object for the record.
 [Learn more...](https://refactoring.com/catalog/replaceRecordWithDataClass.html "Read about \"Replace Record with Data Class\" on refactoring.com")
 
 ---
+
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
 
 ## inheritance
 ### Collapse Hierarchy
@@ -1279,6 +1336,12 @@ Move each leg of the conditional to an overriding method in a subclass. Make the
 
 ---
 
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
+
 ## interfaces
 ### Extract Interface
 
@@ -1316,6 +1379,12 @@ Replace the constructor with a factory method.
 [Learn more...](https://refactoring.com/catalog/replaceConstructorWithFactoryMethod.html "Read about \"Replace Constructor with Factory Method\" on refactoring.com")
 
 ---
+
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
 
 ## local variables
 ### Extract Variable
@@ -1447,6 +1516,12 @@ Make a separate temporary variable for each assignment.
 [Learn more...](https://refactoring.com/catalog/splitTemporaryVariable.html "Read about \"Split Temporary Variable\" on refactoring.com")
 
 ---
+
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
 
 ## method calls
 ### Add Parameter
@@ -1663,6 +1738,12 @@ the modification.
 
 ---
 
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
+
 ## moving features
 ### Inline Module
 
@@ -1742,6 +1823,12 @@ Get the client to call the delegate directly.
 
 ---
 
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
+
 ## organizing data
 ### Eagerly Initialized Attribute
 
@@ -1800,6 +1887,12 @@ the subclasses.
 [Learn more...](https://refactoring.com/catalog/replaceSubclassWithFields.html "Read about \"Replace Subclass with Fields\" on refactoring.com")
 
 ---
+
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
 
 ## type codes
 ### Replace Type Code with Class
@@ -1878,6 +1971,12 @@ Replace the type code with subclasses.
 ---
 
 
+[**:arrow_up_small: Table of contents**][toc]
+
+---
+
+
+
 ## vendor libraries
 ### Introduce Foreign Method
 
@@ -1934,3 +2033,6 @@ Introduce a Gateway that encapsulates access to an external system or resource
 [Learn more...](https://refactoring.com/catalog/introduceGateway.html "Read about \"Introduce Gateway\" on refactoring.com")
 
 ---
+
+
+[toc]: #table-of-contents
