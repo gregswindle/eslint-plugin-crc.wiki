@@ -1,11 +1,5 @@
 > Fowler, M. (2013, December 10). Catalog of Refactorings. Retrieved November 18, 2017, from https://refactoring.com/catalog/
 
-[**:arrow_up_small: Table of contents**][toc]
-
----
-
-
-
 ## Table of contents
 
 <!-- toc -->
@@ -125,6 +119,8 @@
 <!-- tocstop -->
 
 <!-- tocend -->
+
+---
 
 ## GOF Patterns
 ### Form Template Method
