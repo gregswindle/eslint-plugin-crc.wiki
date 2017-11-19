@@ -104,7 +104,8 @@
 
 ## Add Parameter
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -114,13 +115,47 @@ A method needs more information from its caller.
 
 Add a parameter for an object that can pass on this information.
 
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="600" height="102" id="svg3953" version="1.1" inkscape:version="0.48.2 r9819" sodipodi:docname="addParameter.svg">
+  <defs id="defs3955"></defs>
+  <sodipodi:namedview inkscape:document-units="px" pagecolor="#ffffff" bordercolor="#666666" borderopacity="1.0" inkscape:pageopacity="0.0" inkscape:pageshadow="2" inkscape:zoom="1" inkscape:cx="391" inkscape:cy="-58.999998" inkscape:current-layer="layer1" id="namedview3957" showgrid="true" units="px" inkscape:window-width="1268" inkscape:window-height="774" inkscape:window-x="1999" inkscape:window-y="142" inkscape:window-maximized="0" fit-margin-top="0" fit-margin-left="0" fit-margin-right="0" fit-margin-bottom="0">
+    <inkscape:grid type="xygrid" id="grid3962" empspacing="5" visible="true" enabled="true" snapvisiblegridlinesonly="true" spacingx="10px" spacingy="10px"></inkscape:grid>
+  </sodipodi:namedview>
+  <metadata id="metadata3959">
+    <rdf:rdf>
+      <cc:work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
+        <dc:title></dc:title>
+      </cc:work>
+    </rdf:rdf>
+  </metadata>
+  <g inkscape:label="Layer 1" inkscape:groupmode="layer" id="layer1" transform="translate(-99,-243.09448)">
+    <rect style="opacity:0.98999999;color:#000000;fill:none;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" id="rect2985" width="150" height="100" x="100" y="90" transform="translate(0,154.09448)"></rect>
+    <text xml:space="preserve" style="font-size:18px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Open Sans;-inkscape-font-specification:Open Sans Bold" x="130" y="264.09448" id="text2987" sodipodi:linespacing="125%"><tspan sodipodi:role="line" id="tspan2989" x="130" y="264.09448">Customer</tspan></text>
+    <path style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 100,120 c 150,0 150,0 150,0 l 0,0 0,0" id="path2991" inkscape:connector-curvature="0" transform="translate(0,154.09448)"></path>
+    <path inkscape:connector-curvature="0" id="path2993" d="m 100,284.09448 c 150,0 150,0 150,0 l 0,0 0,0" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"></path>
+    <text sodipodi:linespacing="125%" id="text2995" y="304.09448" x="110" style="font-size:14px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Open Sans;-inkscape-font-specification:Open Sans" xml:space="preserve"><tspan y="304.09448" x="110" id="tspan2997" sodipodi:role="line">getContact()</tspan></text>
+    <rect y="244.09448" x="450" height="100" width="150" id="rect2999" style="opacity:0.98999999;color:#000000;fill:none;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"></rect>
+    <text sodipodi:linespacing="125%" id="text3001" y="264.09448" x="480" style="font-size:18px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Open Sans;-inkscape-font-specification:Open Sans Bold" xml:space="preserve"><tspan y="264.09448" x="480" id="tspan3003" sodipodi:role="line">Customer</tspan></text>
+    <path inkscape:connector-curvature="0" id="path3005" d="m 450,274.09448 c 150,0 150,0 150,0 l 0,0 0,0" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"></path>
+    <path style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 450,284.09448 c 150,0 150,0 150,0 l 0,0 0,0" id="path3007" inkscape:connector-curvature="0"></path>
+    <text xml:space="preserve" style="font-size:14px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Open Sans;-inkscape-font-specification:Open Sans" x="460" y="304.09448" id="text3009" sodipodi:linespacing="125%"><tspan sodipodi:role="line" id="tspan3011" x="460" y="304.09448">getContact(<tspan style="fill-opacity:1;-inkscape-font-specification:Open Sans Bold;" id="tspan4656" class="highlight">data</tspan>)</tspan></text>
+    <path id="path3036" style="color:#000000;fill:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;" d="m 379.71428,264.09448 c 8.11223,11.13969 9.85715,19.5 24.64286,29.25 -14.78571,4.875 -16.91654,19.06022 -24.64286,29.25 m -78.85714,-19.5 73.92857,0 -14.78571,19.5 m -59.14286,-39 73.92857,0 -14.78571,-19.5" inkscape:connector-curvature="0" class="ref-arrow"></path>
+  </g>
+</svg>
+
+### Inverse
+
+[Remove Parameter](#remove-parameter)
+
 [more…](https://refactoring.com/catalog/addParameter.html)
 
 ---
 
 ## Change Bidirectional Association to Unidirectional
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -136,7 +171,8 @@ Drop the unneeded end of the association.
 
 ## Change Reference to Value
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -152,7 +188,8 @@ Turn it into a value object.
 
 ## Change Unidirectional Association to Bidirectional
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -168,7 +205,8 @@ Add back pointers, and change modifiers to update both sets.
 
 ## Change Value to Reference
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -184,7 +222,8 @@ Turn the object into a reference object.
 
 ## Collapse Hierarchy
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -200,7 +239,8 @@ Merge them together.
 
 ## Consolidate Conditional Expression
 
-**Categories:** <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+>  <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
 
 ### Problem
 
@@ -216,7 +256,8 @@ Combine them into a single conditional expression and extract it.
 
 ## Consolidate Duplicate Conditional Fragments
 
-**Categories:** <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+>  <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
 
 ### Problem
 
@@ -232,7 +273,8 @@ Move it outside of the expression.
 
 ## Decompose Conditional
 
-**Categories:** <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+>  <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
 
 ### Problem
 
@@ -248,7 +290,8 @@ Extract methods from the condition, then part, and else parts.
 
 ## Duplicate Observed Data
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -264,7 +307,8 @@ Copy the data to a domain object. Set up an observer to synchronize the two piec
 
 ## Dynamic Method Definition
 
-**Categories:** <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
+*Categories:*
+>  <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
 
 ### Problem
 
@@ -280,7 +324,8 @@ Define the methods dynamically.
 
 ## Eagerly Initialized Attribute
 
-**Categories:** <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -296,7 +341,8 @@ Initialize the attribute when you instantiate the object
 
 ## Encapsulate Collection
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -312,7 +358,8 @@ Make it return a read-only view and provide add/remove methods.
 
 ## Encapsulate Downcast
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -328,7 +375,8 @@ Move the downcast to within the method.
 
 ## Encapsulate Field
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -344,7 +392,8 @@ Make it private and provide accessors.
 
 ## Extract Class
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> , <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+>  <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
 
 ### Problem
 
@@ -360,7 +409,8 @@ Create a new class and move the relevant fields and methods from the old class i
 
 ## Extract Interface
 
-**Categories:** <kbd>[interfaces](Refactorings-by-category#interfaces)</kbd> , <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[interfaces](Refactorings-by-category#interfaces)</kbd> &nbsp; <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -376,7 +426,8 @@ Extract the subset into an interface.
 
 ## Extract Method
 
-**Categories:** <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+>  <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
 
 ### Problem
 
@@ -392,7 +443,8 @@ Turn the fragment into a method whose name explains the purpose of the method.
 
 ## Extract Module
 
-**Categories:** <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> , <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+>  <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
 
 ### Problem
 
@@ -408,7 +460,8 @@ You have duplicated behavior in two or more classes.
 
 ## Extract Subclass
 
-**Categories:** <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -424,7 +477,8 @@ Create a subclass for that subset of features.
 
 ## Extract Superclass
 
-**Categories:** <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -440,7 +494,8 @@ Create a superclass and move the common features to the superclass.
 
 ## Extract Surrounding Method
 
-**Categories:** <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+>  <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
 
 ### Problem
 
@@ -456,7 +511,8 @@ Extract the duplication into a method that accepts a block and yields back to th
 
 ## Extract Variable
 
-**Categories:** <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+>  <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
 
 ### Problem
 
@@ -472,7 +528,8 @@ Put the result of the expression, or parts of the expression, in a temporary var
 
 ## Form Template Method
 
-**Categories:** <kbd>[GOF Patterns](Refactorings-by-category#GOF-Patterns)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+>  <kbd>[GOF Patterns](Refactorings-by-category#GOF-Patterns)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
 
 ### Problem
 
@@ -488,7 +545,8 @@ Get the steps into methods with the same signature, so that the original methods
 
 ## Hide Delegate
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+>  <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
 
 ### Problem
 
@@ -504,7 +562,8 @@ Create methods on the server to hide the delegate.
 
 ## Hide Method
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -520,7 +579,8 @@ Make the method private.
 
 ## Inline Class
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+>  <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
 
 ### Problem
 
@@ -536,7 +596,8 @@ Move all its features into another class and delete it.
 
 ## Inline Method
 
-**Categories:** <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+>  <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
 
 ### Problem
 
@@ -552,7 +613,8 @@ Put the method's body into the body of its callers and remove the method.
 
 ## Inline Module
 
-**Categories:** <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+>  <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
 
 ### Problem
 
@@ -568,7 +630,8 @@ Merge the module into the including class.
 
 ## Inline Temp
 
-**Categories:** <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+>  <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
 
 ### Problem
 
@@ -584,7 +647,8 @@ Replace all references to that temp with the expression.
 
 ## Introduce Assertion
 
-**Categories:** <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+>  <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
 
 ### Problem
 
@@ -600,7 +664,8 @@ Make the assumption explicit with an assertion.
 
 ## Introduce Class Annotation
 
-**Categories:** <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
+*Categories:*
+>  <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
 
 ### Problem
 
@@ -616,7 +681,8 @@ Declare the behavior by calling a class method from the class definition.
 
 ## Introduce Expression Builder
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -632,7 +698,8 @@ Introduce an Expression Builder and create an interface specific to your applica
 
 ## Introduce Foreign Method
 
-**Categories:** <kbd>[vendor libraries](Refactorings-by-category#vendor-libraries)</kbd> , <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+>  <kbd>[vendor libraries](Refactorings-by-category#vendor-libraries)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
 
 ### Problem
 
@@ -648,7 +715,8 @@ Create a method in the client class with an instance of the server class as its 
 
 ## Introduce Gateway
 
-**Categories:** <kbd>[vendor libraries](Refactorings-by-category#vendor-libraries)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[vendor libraries](Refactorings-by-category#vendor-libraries)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -664,7 +732,8 @@ Introduce a Gateway that encapsulates access to an external system or resource
 
 ## Introduce Local Extension
 
-**Categories:** <kbd>[vendor libraries](Refactorings-by-category#vendor-libraries)</kbd> , <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+>  <kbd>[vendor libraries](Refactorings-by-category#vendor-libraries)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
 
 ### Problem
 
@@ -680,7 +749,8 @@ Create a new class that contains these extra methods. Make this extension class 
 
 ## Introduce Named Parameter
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -696,7 +766,8 @@ Convert the parameter list into a Hash, and use the keys of the Hash as names fo
 
 ## Introduce Null Object
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> , <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+>  <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp; <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
 
 ### Problem
 
@@ -712,7 +783,8 @@ Replace the null value with a null object.
 
 ## Introduce Parameter Object
 
-**Categories:** <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -728,7 +800,8 @@ Replace them with an object.
 
 ## Isolate Dynamic Receptor
 
-**Categories:** <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
+*Categories:*
+>  <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
 
 ### Problem
 
@@ -744,7 +817,8 @@ Introduce a new class and move the method_missing logic to that class.
 
 ## Lazily Initialized Attribute
 
-**Categories:** <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -760,7 +834,8 @@ Initialize when it's first used
 
 ## Move Eval from Runtime to Parse Time
 
-**Categories:** <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+>  <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
 
 ### Problem
 
@@ -776,7 +851,8 @@ Move the use of eval from within the method definition to defining the method it
 
 ## Move Field
 
-**Categories:** <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+>  <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
 
 ### Problem
 
@@ -792,7 +868,8 @@ Create a new field in the target class, and change all its users.
 
 ## Move Method
 
-**Categories:** <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+>  <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
 
 ### Problem
 
@@ -808,7 +885,8 @@ Create a new method with a similar body in the class it uses most. Either turn t
 
 ## Parameterize Method
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -824,7 +902,8 @@ Create one method that uses a parameter for the different values.
 
 ## Preserve Whole Object
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -836,14 +915,12 @@ Send the whole object instead.
 
 [more…](https://refactoring.com/catalog/preserveWholeObject.html)
 
-
-<div class="right">
-
 ---
 
 ## Pull Up Constructor Body
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -859,7 +936,8 @@ Create a superclass constructor; call this from the subclass methods.
 
 ## Pull Up Field
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -875,7 +953,8 @@ Move the field to the superclass.
 
 ## Pull Up Method
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -891,7 +970,8 @@ Move them to the superclass.
 
 ## Push Down Field
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -907,7 +987,8 @@ Move the field to those subclasses.
 
 ## Push Down Method
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -923,7 +1004,8 @@ Move it to those subclasses.
 
 ## Recompose Conditional
 
-**Categories:** <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+>  <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
 
 ### Problem
 
@@ -939,7 +1021,8 @@ Replace the conditional code with the more idiomatic Ruby construct.
 
 ## Remove Assignments to Parameters
 
-**Categories:** <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+>  <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
 
 ### Problem
 
@@ -955,7 +1038,8 @@ Use a temporary variable instead.
 
 ## Remove Control Flag
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> , <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+>  <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp; <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
 
 ### Problem
 
@@ -971,7 +1055,8 @@ Use a break or return instead.
 
 ## Remove Middle Man
 
-**Categories:** <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+>  <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
 
 ### Problem
 
@@ -987,7 +1072,8 @@ Get the client to call the delegate directly.
 
 ## Remove Named Parameter
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -1003,7 +1089,8 @@ Convert the named parameter Hash to a standard parameter list.
 
 ## Remove Parameter
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -1019,7 +1106,8 @@ Remove it.
 
 ## Remove Setting Method
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -1035,7 +1123,8 @@ Remove any setting method for that field.
 
 ## Remove Unused Default Parameter
 
-**Categories:** <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
+*Categories:*
+>  <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
 
 ### Problem
 
@@ -1051,7 +1140,8 @@ Remove the default value
 
 ## Rename Method
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -1067,7 +1157,8 @@ Change the name of the method.
 
 ## Replace Abstract Superclass with Module
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -1083,7 +1174,8 @@ Replace the superclass with a module to better communicate your intention.
 
 ## Replace Array with Object
 
-**Categories:** <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -1099,7 +1191,8 @@ Replace the array with an object that has a field for each element.
 
 ## Replace Conditional with Polymorphism
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> , <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+>  <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp; <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
 
 ### Problem
 
@@ -1115,7 +1208,8 @@ Move each leg of the conditional to an overriding method in a subclass. Make the
 
 ## Replace Constructor with Factory Method
 
-**Categories:** <kbd>[interfaces](Refactorings-by-category#interfaces)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[interfaces](Refactorings-by-category#interfaces)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -1131,7 +1225,8 @@ Replace the constructor with a factory method.
 
 ## Replace Data Value with Object
 
-**Categories:** <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -1147,7 +1242,8 @@ Turn the data item into an object.
 
 ## Replace Delegation With Hierarchy
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -1163,7 +1259,8 @@ Make the delegate a module and include it into the delegating class.
 
 ## Replace Delegation with Inheritance</kbd>
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -1179,7 +1276,8 @@ Make the delegating class a subclass of the delegate.
 
 ## Replace Dynamic Receptor with Dynamic Method Definition
 
-**Categories:** <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
+*Categories:*
+>  <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
 
 ### Problem
 
@@ -1195,7 +1293,8 @@ Use dynamic method definition to define the necessary methods.
 
 ## Replace Error Code with Exception
 
-**Categories:** <kbd>[errors](Refactorings-by-category#errors)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[errors](Refactorings-by-category#errors)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -1211,7 +1310,8 @@ Throw an exception instead.
 
 ## Replace Exception with Test
 
-**Categories:** <kbd>[errors](Refactorings-by-category#errors)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> , <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+>  <kbd>[errors](Refactorings-by-category#errors)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp; <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
 
 ### Problem
 
@@ -1227,7 +1327,8 @@ Change the caller to make the test first.
 
 ## Replace Hash with Object
 
-**Categories:** <kbd>[generic types](Refactorings-by-category#generic-types)</kbd>
+*Categories:*
+>  <kbd>[generic types](Refactorings-by-category#generic-types)</kbd>
 
 ### Problem
 
@@ -1243,7 +1344,8 @@ Replace the hash with an object that has a field for each key
 
 ## Replace Inheritance with Delegation
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -1259,7 +1361,8 @@ Create a field for the superclass, adjust methods to delegate to the superclass,
 
 ## Replace Loop with Collection Closure Method
 
-**Categories:** <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+>  <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
 
 ### Problem
 
@@ -1275,7 +1378,8 @@ Replace the loop with a collection closure method.
 
 ## Replace Magic Number with Symbolic Constant
 
-**Categories:** <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -1291,7 +1395,8 @@ Create a constant, name it after the meaning, and replace the number with it.
 
 ## Replace Method with Method Object
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> , <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
+*Categories:*
+>  <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp; <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
 
 ### Problem
 
@@ -1307,7 +1412,8 @@ Turn the method into its own object so that all the <kbd>[local variables](Refac
 
 ## Replace Nested Conditional with Guard Clauses
 
-**Categories:** <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+>  <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
 
 ### Problem
 
@@ -1323,7 +1429,8 @@ Use Guard Clauses for all the special cases
 
 ## Replace Parameter with Explicit Methods
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -1339,7 +1446,8 @@ Create a separate method for each value of the parameter.
 
 ## Replace Parameter with Method
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -1355,7 +1463,8 @@ Remove the parameter and let the receiver invoke the method.
 
 ## Replace Record with Data Class
 
-**Categories:** <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -1371,7 +1480,8 @@ Make a dumb data object for the record.
 
 ## Replace Subclass with Fields
 
-**Categories:** <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -1387,7 +1497,8 @@ Change the methods to superclass fields and eliminate the subclasses.
 
 ## Replace Temp with Chain
 
-**Categories:** <kbd>[local variables](Refactorings-by-category#local-variables)</kbd>
+*Categories:*
+>  <kbd>[local variables](Refactorings-by-category#local-variables)</kbd>
 
 ### Problem
 
@@ -1403,7 +1514,8 @@ Change the methods to support chaining, thus removing the need for a temp.
 
 ## Replace Temp with Query
 
-**Categories:** <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+>  <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
 
 ### Problem
 
@@ -1419,7 +1531,8 @@ Extract the expression into a method. Replace all references to the temp with th
 
 ## Replace Type Code with Class
 
-**Categories:** <kbd>[type codes](Refactorings-by-category#type-codes)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[type codes](Refactorings-by-category#type-codes)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -1435,7 +1548,8 @@ Replace the number with a new class.
 
 ## Replace Type Code with Module Extension
 
-**Categories:** <kbd>[type codes](Refactorings-by-category#type-codes)</kbd>
+*Categories:*
+>  <kbd>[type codes](Refactorings-by-category#type-codes)</kbd>
 
 ### Problem
 
@@ -1451,7 +1565,8 @@ Replace the type code with dynamic module extension.
 
 ## Replace Type Code With Polymorphism
 
-**Categories:** <kbd>[type codes](Refactorings-by-category#type-codes)</kbd>
+*Categories:*
+>  <kbd>[type codes](Refactorings-by-category#type-codes)</kbd>
 
 ### Problem
 
@@ -1467,7 +1582,8 @@ Replace the type code with classes: one for each type code variant.
 
 ## Replace Type Code with State/Strategy
 
-**Categories:** <kbd>[GOF Patterns](Refactorings-by-category#GOF-Patterns)</kbd> , <kbd>[type codes](Refactorings-by-category#type-codes)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[GOF Patterns](Refactorings-by-category#GOF-Patterns)</kbd> &nbsp; <kbd>[type codes](Refactorings-by-category#type-codes)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -1483,7 +1599,8 @@ Replace the type code with a state object.
 
 ## Replace Type Code with Subclasses
 
-**Categories:** <kbd>[type codes](Refactorings-by-category#type-codes)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+>  <kbd>[type codes](Refactorings-by-category#type-codes)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
 
 ### Problem
 
@@ -1499,7 +1616,8 @@ Replace the type code with subclasses.
 
 ## Self Encapsulate Field
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+>  <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
 
 ### Problem
 
@@ -1515,7 +1633,8 @@ Create getting and setting methods for the field and use only those to access th
 
 ## Separate Query from Modifier
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+>  <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
 
 ### Problem
 
@@ -1531,7 +1650,8 @@ Create two methods, one for the query and one for the modification.
 
 ## Split Temporary Variable
 
-**Categories:** <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+>  <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
 
 ### Problem
 
@@ -1547,7 +1667,8 @@ Make a separate temporary variable for each assignment.
 
 ## Substitute Algorithm
 
-**Categories:** <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+>  <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
 
 ### Problem
 
