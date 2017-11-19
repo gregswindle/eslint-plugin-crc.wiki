@@ -2,44 +2,130 @@
 
 <!-- toc -->
 
-1. [GOF Patterns](#gof-patterns)
-1. [GOF Patterns](#gof-patterns-1)
-1. [associations](#associations)
-1. [associations](#associations-1)
-1. [associations](#associations-2)
-1. [associations](#associations-3)
-1. [associations](#associations-4)
-1. [class extraction](#class-extraction)
-1. [class extraction](#class-extraction-1)
-1. [class extraction](#class-extraction-2)
-1. [composing methods](#composing-methods)
-1. [conditionals](#conditionals)
-1. [conditionals](#conditionals-1)
-1. [defining methods](#defining-methods)
-1. [encapsulation](#encapsulation)
-1. [encapsulation](#encapsulation-1)
-1. [encapsulation](#encapsulation-2)
-1. [encapsulation](#encapsulation-3)
-1. [errors](#errors)
-1. [errors](#errors-1)
-1. [generic types](#generic-types)
-1. [generic types](#generic-types-1)
-1. [inheritance](#inheritance)
-1. [inheritance](#inheritance-1)
-1. [interfaces](#interfaces)
-1. [interfaces](#interfaces-1)
-1. [local variables](#local-variables)
-1. [local variables](#local-variables-1)
 1. [method calls](#method-calls)
-1. [method calls](#method-calls-1)
-1. [moving features](#moving-features)
+  1. [Add Parameter](#add-parameter)
+  1. [Introduce Expression Builder](#introduce-expression-builder)
+  1. [Introduce Named Parameter](#introduce-named-parameter)
+  1. [Parameterize Method](#parameterize-method)
+  1. [Remove Control Flag](#remove-control-flag)
+  1. [Remove Named Parameter](#remove-named-parameter)
+  1. [Remove Parameter](#remove-parameter)
+  1. [Rename Method](#rename-method)
+  1. [Replace Parameter with Explicit Methods](#replace-parameter-with-explicit-methods)
+  1. [Replace Parameter with Method](#replace-parameter-with-method)
+  1. [Separate Query from Modifier](#separate-query-from-modifier)
+1. [associations](#associations)
+  1. [Change Bidirectional Association to Unidirectional](#change-bidirectional-association-to-unidirectional)
+  1. [Change Reference to Value](#change-reference-to-value)
+  1. [Change Unidirectional Association to Bidirectional](#change-unidirectional-association-to-bidirectional)
+  1. [Change Value to Reference](#change-value-to-reference)
+  1. [Duplicate Observed Data](#duplicate-observed-data)
+  1. [Extract Class](#extract-class)
+  1. [Inline Class](#inline-class)
+  1. [Replace Delegation With Hierarchy](#replace-delegation-with-hierarchy)
+  1. [Replace Delegation with Inheritance](#replace-delegation-with-inheritance)
+  1. [Replace Inheritance with Delegation](#replace-inheritance-with-delegation)
+  1. [Replace Method with Method Object](#replace-method-with-method-object)
+1. [inheritance](#inheritance)
+  1. [Collapse Hierarchy](#collapse-hierarchy)
+  1. [Pull Up Constructor Body](#pull-up-constructor-body)
+  1. [Pull Up Field](#pull-up-field)
+  1. [Pull Up Method](#pull-up-method)
+  1. [Push Down Field](#push-down-field)
+  1. [Push Down Method](#push-down-method)
+  1. [Replace Abstract Superclass with Module](#replace-abstract-superclass-with-module)
+1. [conditionals](#conditionals)
+  1. [Consolidate Conditional Expression](#consolidate-conditional-expression)
+  1. [Decompose Conditional](#decompose-conditional)
+1. [conditionals](#conditionals-1)
+  1. [Consolidate Duplicate Conditional Fragments](#consolidate-duplicate-conditional-fragments)
+  1. [Introduce Assertion](#introduce-assertion)
+  1. [Recompose Conditional](#recompose-conditional)
+  1. [Replace Nested Conditional with Guard Clauses](#replace-nested-conditional-with-guard-clauses)
+1. [defining methods](#defining-methods)
+  1. [Dynamic Method Definition](#dynamic-method-definition)
+  1. [Introduce Class Annotation](#introduce-class-annotation)
+  1. [Isolate Dynamic Receptor](#isolate-dynamic-receptor)
+  1. [Remove Unused Default Parameter](#remove-unused-default-parameter)
+  1. [Replace Dynamic Receptor with Dynamic Method Definition](#replace-dynamic-receptor-with-dynamic-method-definition)
 1. [organizing data](#organizing-data)
-1. [organizing data](#organizing-data-1)
-1. [type codes](#type-codes)
-1. [type codes](#type-codes-1)
-1. [type codes](#type-codes-2)
+  1. [Eagerly Initialized Attribute](#eagerly-initialized-attribute)
+  1. [Lazily Initialized Attribute](#lazily-initialized-attribute)
+1. [encapsulation](#encapsulation)
+  1. [Encapsulate Collection](#encapsulate-collection)
+  1. [Encapsulate Field](#encapsulate-field)
+  1. [Self Encapsulate Field](#self-encapsulate-field)
+1. [encapsulation](#encapsulation-1)
+  1. [Encapsulate Downcast](#encapsulate-downcast)
+1. [interfaces](#interfaces)
+  1. [Extract Interface](#extract-interface)
+1. [composing methods](#composing-methods)
+  1. [Extract Method](#extract-method)
+  1. [Extract Surrounding Method](#extract-surrounding-method)
+  1. [Inline Method](#inline-method)
+  1. [Move Eval from Runtime to Parse Time](#move-eval-from-runtime-to-parse-time)
+  1. [Replace Loop with Collection Closure Method](#replace-loop-with-collection-closure-method)
+  1. [Substitute Algorithm](#substitute-algorithm)
+1. [class extraction](#class-extraction)
+  1. [Extract Module](#extract-module)
+1. [class extraction](#class-extraction-1)
+  1. [Extract Subclass](#extract-subclass)
+  1. [Extract Superclass](#extract-superclass)
+1. [local variables](#local-variables)
+  1. [Extract Variable](#extract-variable)
+  1. [Inline Temp](#inline-temp)
+  1. [Remove Assignments to Parameters](#remove-assignments-to-parameters)
+  1. [Replace Temp with Query](#replace-temp-with-query)
+  1. [Split Temporary Variable](#split-temporary-variable)
+1. [GOF Patterns](#gof-patterns)
+  1. [Form Template Method](#form-template-method)
+1. [encapsulation](#encapsulation-2)
+  1. [Hide Delegate](#hide-delegate)
+1. [encapsulation](#encapsulation-3)
+  1. [Hide Method](#hide-method)
+  1. [Preserve Whole Object](#preserve-whole-object)
+  1. [Remove Setting Method](#remove-setting-method)
+1. [moving features](#moving-features)
+  1. [Inline Module](#inline-module)
+  1. [Move Field](#move-field)
+  1. [Move Method](#move-method)
+  1. [Remove Middle Man](#remove-middle-man)
 1. [vendor libraries](#vendor-libraries)
+  1. [Introduce Foreign Method](#introduce-foreign-method)
+  1. [Introduce Local Extension](#introduce-local-extension)
 1. [vendor libraries](#vendor-libraries-1)
+  1. [Introduce Gateway](#introduce-gateway)
+1. [inheritance](#inheritance-1)
+  1. [Introduce Null Object](#introduce-null-object)
+  1. [Replace Conditional with Polymorphism](#replace-conditional-with-polymorphism)
+1. [class extraction](#class-extraction-2)
+  1. [Introduce Parameter Object](#introduce-parameter-object)
+1. [generic types](#generic-types)
+  1. [Replace Array with Object](#replace-array-with-object)
+  1. [Replace Data Value with Object](#replace-data-value-with-object)
+  1. [Replace Magic Number with Symbolic Constant](#replace-magic-number-with-symbolic-constant)
+  1. [Replace Record with Data Class](#replace-record-with-data-class)
+1. [interfaces](#interfaces-1)
+  1. [Replace Constructor with Factory Method](#replace-constructor-with-factory-method)
+1. [errors](#errors)
+  1. [Replace Error Code with Exception](#replace-error-code-with-exception)
+1. [errors](#errors-1)
+  1. [Replace Exception with Test](#replace-exception-with-test)
+1. [generic types](#generic-types-1)
+  1. [Replace Hash with Object](#replace-hash-with-object)
+1. [organizing data](#organizing-data-1)
+  1. [Replace Subclass with Fields](#replace-subclass-with-fields)
+1. [local variables](#local-variables-1)
+  1. [Replace Temp with Chain](#replace-temp-with-chain)
+1. [type codes](#type-codes)
+  1. [Replace Type Code with Class](#replace-type-code-with-class)
+1. [type codes](#type-codes-1)
+  1. [Replace Type Code with Module Extension](#replace-type-code-with-module-extension)
+  1. [Replace Type Code With Polymorphism](#replace-type-code-with-polymorphism)
+1. [GOF Patterns](#gof-patterns-1)
+  1. [Replace Type Code with State/Strategy](#replace-type-code-with-statestrategy)
+1. [type codes](#type-codes-2)
+  1. [Replace Type Code with Subclasses](#replace-type-code-with-subclasses)
 
 <!-- tocstop -->
 
@@ -123,6 +209,24 @@ Several methods do similar things but with different values contained in the met
 Create one method that uses a parameter for the different values.
 
 [Learn more...](https://refactoring.com/catalog/parameterizeMethod.html "Read about \"Parameterize Method\" on refactoring.com")
+
+---
+
+### Remove Control Flag
+
+*Categories:*
+
+> <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp; <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> &nbsp;
+
+#### Problem
+
+You have a variable that is acting as a control flag for a series of boolean expressions.
+
+#### Solution
+
+Use a break or return instead.
+
+[Learn more...](https://refactoring.com/catalog/removeControlFlag.html "Read about \"Remove Control Flag\" on refactoring.com")
 
 ---
 
@@ -337,6 +441,121 @@ Copy the data to a domain object. Set up an observer to
 synchronize the two pieces of data.
 
 [Learn more...](https://refactoring.com/catalog/duplicateObservedData.html "Read about \"Duplicate Observed Data\" on refactoring.com")
+
+---
+
+
+
+### Extract Class
+
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd> &nbsp;
+
+#### Problem
+
+You have one class doing work that should be done by two.
+
+#### Solution
+
+Create a new class and move the relevant fields and methods from the old class into the new class.
+
+[Learn more...](https://refactoring.com/catalog/extractClass.html "Read about \"Extract Class\" on refactoring.com")
+
+---
+
+### Inline Class
+
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd> &nbsp;
+
+#### Problem
+
+A class isn't doing very much.
+
+#### Solution
+
+Move all its features into another class and delete it.
+
+[Learn more...](https://refactoring.com/catalog/inlineClass.html "Read about \"Inline Class\" on refactoring.com")
+
+---
+
+### Replace Delegation With Hierarchy
+
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
+
+#### Problem
+
+You’re using delegation and are often writing many simple delegations for the
+entire interface
+
+#### Solution
+
+Make the delegate a module and include it into the delegating class.
+
+[Learn more...](https://refactoring.com/catalog/replaceDelegationWithHierarchy.html "Read about \"Replace Delegation With Hierarchy\" on refactoring.com")
+
+---
+
+
+### Replace Delegation with Inheritance
+
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
+
+#### Problem
+
+You're using delegation and are often writing many simple
+delegations for the entire interface.
+
+#### Solution
+
+Make the delegating class a subclass of the delegate.
+
+[Learn more...](https://refactoring.com/catalog/replaceDelegationWithInheritance.html "Read about \"Replace Delegation with Inheritance\" on refactoring.com")
+
+---
+
+
+### Replace Inheritance with Delegation
+
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
+
+#### Problem
+
+A subclass uses only part of a superclasses interface or does not want to inherit data.
+
+#### Solution
+
+Create a field for the superclass, adjust methods to delegate to the superclass, and remove the subclassing.
+
+[Learn more...](https://refactoring.com/catalog/replaceInheritanceWithDelegation.html "Read about \"Replace Inheritance with Delegation\" on refactoring.com")
+
+---
+
+### Replace Method with Method Object
+
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp; <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd> &nbsp;
+
+#### Problem
+
+You have a long method that uses local variables in such a way that
+you cannot apply
+
+#### Solution
+
+Turn the method into its own object so that all the local variables become fields on that object. You can then decompose the method into other methods on the same object.
+
+[Learn more...](https://refactoring.com/catalog/replaceMethodWithMethodObject.html "Read about \"Replace Method with Method Object\" on refactoring.com")
 
 ---
 
@@ -815,27 +1034,6 @@ Move the downcast to within the method.
 
 ---
 
-
-## associations
-### Extract Class
-
-*Categories:*
-
-> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd> &nbsp;
-
-#### Problem
-
-You have one class doing work that should be done by two.
-
-#### Solution
-
-Create a new class and move the relevant fields and methods from the old class into the new class.
-
-[Learn more...](https://refactoring.com/catalog/extractClass.html "Read about \"Extract Class\" on refactoring.com")
-
----
-
-
 ## interfaces
 ### Extract Interface
 
@@ -1232,27 +1430,6 @@ Remove any setting method for that field.
 
 ---
 
-
-## associations
-### Inline Class
-
-*Categories:*
-
-> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd> &nbsp;
-
-#### Problem
-
-A class isn't doing very much.
-
-#### Solution
-
-Move all its features into another class and delete it.
-
-[Learn more...](https://refactoring.com/catalog/inlineClass.html "Read about \"Inline Class\" on refactoring.com")
-
----
-
-
 ## moving features
 ### Inline Module
 
@@ -1451,27 +1628,6 @@ Replace them with an object.
 
 ---
 
-
-## method calls
-### Remove Control Flag
-
-*Categories:*
-
-> <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp; <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> &nbsp;
-
-#### Problem
-
-You have a variable that is acting as a control flag for a series of boolean expressions.
-
-#### Solution
-
-Use a break or return instead.
-
-[Learn more...](https://refactoring.com/catalog/removeControlFlag.html "Read about \"Remove Control Flag\" on refactoring.com")
-
----
-
-
 ## generic types
 ### Replace Array with Object
 
@@ -1572,66 +1728,6 @@ Replace the constructor with a factory method.
 ---
 
 
-## associations
-### Replace Delegation With Hierarchy
-
-*Categories:*
-
-> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
-
-#### Problem
-
-You’re using delegation and are often writing many simple delegations for the
-entire interface
-
-#### Solution
-
-Make the delegate a module and include it into the delegating class.
-
-[Learn more...](https://refactoring.com/catalog/replaceDelegationWithHierarchy.html "Read about \"Replace Delegation With Hierarchy\" on refactoring.com")
-
----
-
-
-### Replace Delegation with Inheritance
-
-*Categories:*
-
-> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
-
-#### Problem
-
-You're using delegation and are often writing many simple
-delegations for the entire interface.
-
-#### Solution
-
-Make the delegating class a subclass of the delegate.
-
-[Learn more...](https://refactoring.com/catalog/replaceDelegationWithInheritance.html "Read about \"Replace Delegation with Inheritance\" on refactoring.com")
-
----
-
-
-### Replace Inheritance with Delegation
-
-*Categories:*
-
-> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
-
-#### Problem
-
-A subclass uses only part of a superclasses interface or does not want to inherit data.
-
-#### Solution
-
-Create a field for the superclass, adjust methods to delegate to the superclass, and remove the subclassing.
-
-[Learn more...](https://refactoring.com/catalog/replaceInheritanceWithDelegation.html "Read about \"Replace Inheritance with Delegation\" on refactoring.com")
-
----
-
-
 ## errors
 ### Replace Error Code with Exception
 
@@ -1691,28 +1787,6 @@ Replace the hash with an object that has a field for each key
 [Learn more...](https://refactoring.com/catalog/replaceHashWithObject.html "Read about \"Replace Hash with Object\" on refactoring.com")
 
 ---
-
-
-## associations
-### Replace Method with Method Object
-
-*Categories:*
-
-> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp; <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd> &nbsp;
-
-#### Problem
-
-You have a long method that uses local variables in such a way that
-you cannot apply
-
-#### Solution
-
-Turn the method into its own object so that all the local variables become fields on that object. You can then decompose the method into other methods on the same object.
-
-[Learn more...](https://refactoring.com/catalog/replaceMethodWithMethodObject.html "Read about \"Replace Method with Method Object\" on refactoring.com")
-
----
-
 
 ## organizing data
 ### Replace Subclass with Fields
