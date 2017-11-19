@@ -104,7 +104,9 @@
 
 ## Add Parameter
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
@@ -112,15 +114,18 @@ A method needs more information from its caller.
 
 ### Solution
 
-Add a parameter for an object that can pass on this information.
+Add a parameter for an object that can pass on
+this information.
 
-[more…](https://refactoring.com/catalog/addParameter.html)
+[Learn more...](https://refactoring.com/catalog/addParameter.html "Read about "Add Parameter" on refactoring.com")
 
 ---
 
 ## Change Bidirectional Association to Unidirectional
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
@@ -130,29 +135,34 @@ You have a two-way association but one class no longer needs features from the o
 
 Drop the unneeded end of the association.
 
-[more…](https://refactoring.com/catalog/changeBidirectionalAssociationToUnidirectional.html)
+[Learn more...](https://refactoring.com/catalog/changeBidirectionalAssociationToUnidirectional.html "Read about "Change Bidirectional Association to Unidirectional" on refactoring.com")
 
 ---
 
 ## Change Reference to Value
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
-You have a reference object that is small, immutable, and awkward to manage.
+You have a reference object that is small, immutable, and
+awkward to manage.
 
 ### Solution
 
 Turn it into a value object.
 
-[more…](https://refactoring.com/catalog/changeReferenceToValue.html)
+[Learn more...](https://refactoring.com/catalog/changeReferenceToValue.html "Read about "Change Reference to Value" on refactoring.com")
 
 ---
 
 ## Change Unidirectional Association to Bidirectional
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
@@ -162,13 +172,15 @@ You have two classes that need to use each other's features, but there is only a
 
 Add back pointers, and change modifiers to update both sets.
 
-[more…](https://refactoring.com/catalog/changeUnidirectionalAssociationToBidirectional.html)
+[Learn more...](https://refactoring.com/catalog/changeUnidirectionalAssociationToBidirectional.html "Read about "Change Unidirectional Association to Bidirectional" on refactoring.com")
 
 ---
 
 ## Change Value to Reference
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
@@ -178,13 +190,15 @@ You have a class with many equal instances that you want to replace with a singl
 
 Turn the object into a reference object.
 
-[more…](https://refactoring.com/catalog/changeValueToReference.html)
+[Learn more...](https://refactoring.com/catalog/changeValueToReference.html "Read about "Change Value to Reference" on refactoring.com")
 
 ---
 
 ## Collapse Hierarchy
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
@@ -194,13 +208,15 @@ A superclass and subclass are not very different.
 
 Merge them together.
 
-[more…](https://refactoring.com/catalog/collapseHierarchy.html)
+[Learn more...](https://refactoring.com/catalog/collapseHierarchy.html "Read about "Collapse Hierarchy" on refactoring.com")
 
 ---
 
 ## Consolidate Conditional Expression
 
-**Categories:** <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+
+> <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp;
 
 ### Problem
 
@@ -210,29 +226,34 @@ You have a sequence of conditional tests with the same result.
 
 Combine them into a single conditional expression and extract it.
 
-[more…](https://refactoring.com/catalog/consolidateConditionalExpression.html)
+[Learn more...](https://refactoring.com/catalog/consolidateConditionalExpression.html "Read about "Consolidate Conditional Expression" on refactoring.com")
 
 ---
 
 ## Consolidate Duplicate Conditional Fragments
 
-**Categories:** <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+
+> <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> &nbsp;
 
 ### Problem
 
-The same fragment of code is in all branches of a conditional expression.
+The same fragment of code is in all branches of a
+conditional expression.
 
 ### Solution
 
 Move it outside of the expression.
 
-[more…](https://refactoring.com/catalog/consolidateDuplicateConditionalFragments.html)
+[Learn more...](https://refactoring.com/catalog/consolidateDuplicateConditionalFragments.html "Read about "Consolidate Duplicate Conditional Fragments" on refactoring.com")
 
 ---
 
 ## Decompose Conditional
 
-**Categories:** <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+
+> <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp;
 
 ### Problem
 
@@ -242,13 +263,15 @@ You have a complicated conditional (if-then-else) statement.
 
 Extract methods from the condition, then part, and else parts.
 
-[more…](https://refactoring.com/catalog/decomposeConditional.html)
+[Learn more...](https://refactoring.com/catalog/decomposeConditional.html "Read about "Decompose Conditional" on refactoring.com")
 
 ---
 
 ## Duplicate Observed Data
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
@@ -256,47 +279,56 @@ You have domain data available only in a GUI control, and domain methods need ac
 
 ### Solution
 
-Copy the data to a domain object. Set up an observer to synchronize the two pieces of data.
+Copy the data to a domain object. Set up an observer to
+synchronize the two pieces of data.
 
-[more…](https://refactoring.com/catalog/duplicateObservedData.html)
+[Learn more...](https://refactoring.com/catalog/duplicateObservedData.html "Read about "Duplicate Observed Data" on refactoring.com")
 
 ---
 
 ## Dynamic Method Definition
 
-**Categories:** <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
+*Categories:*
+
+> <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd> &nbsp;
 
 ### Problem
 
-You have methods that can be defined more concisely if defined dynamically.
+You have methods that can be defined more concisely if
+  defined dynamically.
 
 ### Solution
 
 Define the methods dynamically.
 
-[more…](https://refactoring.com/catalog/dynamicMethodDefinition.html)
+[Learn more...](https://refactoring.com/catalog/dynamicMethodDefinition.html "Read about "Dynamic Method Definition" on refactoring.com")
 
 ---
 
 ## Eagerly Initialized Attribute
 
-**Categories:** <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
-Lazily initialization is causing more confusion than benefit
+Lazily initialization is causing more confusion than
+  benefit
 
 ### Solution
 
 Initialize the attribute when you instantiate the object
 
-[more…](https://refactoring.com/catalog/eagerlyInitializedAttribute.html)
+[Learn more...](https://refactoring.com/catalog/eagerlyInitializedAttribute.html "Read about "Eagerly Initialized Attribute" on refactoring.com")
 
 ---
 
 ## Encapsulate Collection
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
@@ -304,31 +336,37 @@ A method returns a collection.
 
 ### Solution
 
-Make it return a read-only view and provide add/remove methods.
+Make it return a read-only view and provide
+add/remove methods.
 
-[more…](https://refactoring.com/catalog/encapsulateCollection.html)
+[Learn more...](https://refactoring.com/catalog/encapsulateCollection.html "Read about "Encapsulate Collection" on refactoring.com")
 
 ---
 
 ## Encapsulate Downcast
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
-A method returns an object that needs to be downcasted by its callers.
+A method returns an object that needs to be downcasted
+by its callers.
 
 ### Solution
 
 Move the downcast to within the method.
 
-[more…](https://refactoring.com/catalog/encapsulateDowncast.html)
+[Learn more...](https://refactoring.com/catalog/encapsulateDowncast.html "Read about "Encapsulate Downcast" on refactoring.com")
 
 ---
 
 ## Encapsulate Field
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
@@ -338,13 +376,15 @@ There is a public field.
 
 Make it private and provide accessors.
 
-[more…](https://refactoring.com/catalog/encapsulateField.html)
+[Learn more...](https://refactoring.com/catalog/encapsulateField.html "Read about "Encapsulate Field" on refactoring.com")
 
 ---
 
 ## Extract Class
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> , <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd> &nbsp;
 
 ### Problem
 
@@ -354,29 +394,33 @@ You have one class doing work that should be done by two.
 
 Create a new class and move the relevant fields and methods from the old class into the new class.
 
-[more…](https://refactoring.com/catalog/extractClass.html)
+[Learn more...](https://refactoring.com/catalog/extractClass.html "Read about "Extract Class" on refactoring.com")
 
 ---
 
 ## Extract Interface
 
-**Categories:** <kbd>[interfaces](Refactorings-by-category#interfaces)</kbd> , <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[interfaces](Refactorings-by-category#interfaces)</kbd> &nbsp; <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
-Several clients use the same subset of a class's interface, or two classes have part of their <kbd>[interfaces](Refactorings-by-category#interfaces)</kbd>  in common.
+Several clients use the same subset of a class's interface, or two classes have part of their interfaces in common.
 
 ### Solution
 
 Extract the subset into an interface.
 
-[more…](https://refactoring.com/catalog/extractInterface.html)
+[Learn more...](https://refactoring.com/catalog/extractInterface.html "Read about "Extract Interface" on refactoring.com")
 
 ---
 
 ## Extract Method
 
-**Categories:** <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+
+> <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp;
 
 ### Problem
 
@@ -386,29 +430,34 @@ You have a code fragment that can be grouped together.
 
 Turn the fragment into a method whose name explains the purpose of the method.
 
-[more…](https://refactoring.com/catalog/extractMethod.html)
+[Learn more...](https://refactoring.com/catalog/extractMethod.html "Read about "Extract Method" on refactoring.com")
 
 ---
 
 ## Extract Module
 
-**Categories:** <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> , <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+
+> <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd> &nbsp;
 
 ### Problem
 
-You have duplicated behavior in two or more classes.
+You have duplicated behavior in two or more
+  classes.
 
 ### Solution
 
 You have duplicated behavior in two or more classes.
 
-[more…](https://refactoring.com/catalog/extractModule.html)
+[Learn more...](https://refactoring.com/catalog/extractModule.html "Read about "Extract Module" on refactoring.com")
 
 ---
 
 ## Extract Subclass
 
-**Categories:** <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
@@ -418,45 +467,55 @@ A class has features that are used only in some instances.
 
 Create a subclass for that subset of features.
 
-[more…](https://refactoring.com/catalog/extractSubclass.html)
+[Learn more...](https://refactoring.com/catalog/extractSubclass.html "Read about "Extract Subclass" on refactoring.com")
 
 ---
 
 ## Extract Superclass
 
-**Categories:** <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
-You have two classes with similar features.
+You have two classes with
+similar features.
 
 ### Solution
 
-Create a superclass and move the common features to the superclass.
+Create a superclass and move the common
+features to the superclass.
 
-[more…](https://refactoring.com/catalog/extractSuperclass.html)
+[Learn more...](https://refactoring.com/catalog/extractSuperclass.html "Read about "Extract Superclass" on refactoring.com")
 
 ---
 
 ## Extract Surrounding Method
 
-**Categories:** <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+
+> <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp;
 
 ### Problem
 
-You have two methods that contain nearly identical code. The variance is in the middle of the method.
+You have two methods that contain nearly identical code. The variance is in the
+middle of the method.
 
 ### Solution
 
-Extract the duplication into a method that accepts a block and yields back to the caller to execute the unique code.
+Extract the duplication into a method that accepts a block and yields back to
+the caller to execute the unique code.
 
-[more…](https://refactoring.com/catalog/extractSurroundingMethod.html)
+[Learn more...](https://refactoring.com/catalog/extractSurroundingMethod.html "Read about "Extract Surrounding Method" on refactoring.com")
 
 ---
 
 ## Extract Variable
 
-**Categories:** <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+
+> <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp;
 
 ### Problem
 
@@ -466,13 +525,15 @@ You have a complicated expression.
 
 Put the result of the expression, or parts of the expression, in a temporary variable with a name that explains the purpose.
 
-[more…](https://refactoring.com/catalog/extractVariable.html)
+[Learn more...](https://refactoring.com/catalog/extractVariable.html "Read about "Extract Variable" on refactoring.com")
 
 ---
 
 ## Form Template Method
 
-**Categories:** <kbd>[GOF Patterns](Refactorings-by-category#GOF-Patterns)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+
+> <kbd>[GOF Patterns](Refactorings-by-category#gof-patterns)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp;
 
 ### Problem
 
@@ -480,15 +541,19 @@ You have two methods in subclasses that perform similar steps in the same order,
 
 ### Solution
 
-Get the steps into methods with the same signature, so that the original methods become the same. Then you can pull them up.
+Get the steps into methods with the same signature, so
+that the original methods become the same. Then you
+can pull them up.
 
-[more…](https://refactoring.com/catalog/formTemplateMethod.html)
+[Learn more...](https://refactoring.com/catalog/formTemplateMethod.html "Read about "Form Template Method" on refactoring.com")
 
 ---
 
 ## Hide Delegate
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+
+> <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd> &nbsp;
 
 ### Problem
 
@@ -498,13 +563,15 @@ A client is calling a delegate class of an object.
 
 Create methods on the server to hide the delegate.
 
-[more…](https://refactoring.com/catalog/hideDelegate.html)
+[Learn more...](https://refactoring.com/catalog/hideDelegate.html "Read about "Hide Delegate" on refactoring.com")
 
 ---
 
 ## Hide Method
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
@@ -514,13 +581,15 @@ A method is not used by any other class.
 
 Make the method private.
 
-[more…](https://refactoring.com/catalog/hideMethod.html)
+[Learn more...](https://refactoring.com/catalog/hideMethod.html "Read about "Hide Method" on refactoring.com")
 
 ---
 
 ## Inline Class
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd> &nbsp;
 
 ### Problem
 
@@ -530,13 +599,15 @@ A class isn't doing very much.
 
 Move all its features into another class and delete it.
 
-[more…](https://refactoring.com/catalog/inlineClass.html)
+[Learn more...](https://refactoring.com/catalog/inlineClass.html "Read about "Inline Class" on refactoring.com")
 
 ---
 
 ## Inline Method
 
-**Categories:** <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+
+> <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp;
 
 ### Problem
 
@@ -546,29 +617,34 @@ A method's body is just as clear as its name.
 
 Put the method's body into the body of its callers and remove the method.
 
-[more…](https://refactoring.com/catalog/inlineMethod.html)
+[Learn more...](https://refactoring.com/catalog/inlineMethod.html "Read about "Inline Method" on refactoring.com")
 
 ---
 
 ## Inline Module
 
-**Categories:** <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+
+> <kbd>[moving features](Refactorings-by-category#moving-features)</kbd> &nbsp;
 
 ### Problem
 
-The resultant indirection of the included module is no longer worth the duplica- tion it is preventing.
+The resultant indirection of the included module is no longer worth the duplica-
+tion it is preventing.
 
 ### Solution
 
 Merge the module into the including class.
 
-[more…](https://refactoring.com/catalog/inlineModule.html)
+[Learn more...](https://refactoring.com/catalog/inlineModule.html "Read about "Inline Module" on refactoring.com")
 
 ---
 
 ## Inline Temp
 
-**Categories:** <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+
+> <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp;
 
 ### Problem
 
@@ -578,13 +654,15 @@ You have a temp that is assigned to once with a simple expression, and the temp 
 
 Replace all references to that temp with the expression.
 
-[more…](https://refactoring.com/catalog/inlineTemp.html)
+[Learn more...](https://refactoring.com/catalog/inlineTemp.html "Read about "Inline Temp" on refactoring.com")
 
 ---
 
 ## Introduce Assertion
 
-**Categories:** <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+
+> <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> &nbsp;
 
 ### Problem
 
@@ -594,45 +672,54 @@ A section of code assumes something about the state of the program.
 
 Make the assumption explicit with an assertion.
 
-[more…](https://refactoring.com/catalog/introduceAssertion.html)
+[Learn more...](https://refactoring.com/catalog/introduceAssertion.html "Read about "Introduce Assertion" on refactoring.com")
 
 ---
 
 ## Introduce Class Annotation
 
-**Categories:** <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
+*Categories:*
+
+> <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd> &nbsp;
 
 ### Problem
 
-You have a method whose implementation steps are so common that they can safely be hidden away.
+You have a method whose implementation steps are so common that they can
+safely be hidden away.
 
 ### Solution
 
 Declare the behavior by calling a class method from the class definition.
 
-[more…](https://refactoring.com/catalog/introduceClassAnnotation.html)
+[Learn more...](https://refactoring.com/catalog/introduceClassAnnotation.html "Read about "Introduce Class Annotation" on refactoring.com")
 
 ---
 
 ## Introduce Expression Builder
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
-You want to interact with a public interface in a more fluent manner and not muddy the interface of an existing object.
+You want to interact with a public interface in a more fluent manner and not
+muddy the interface of an existing object.
 
 ### Solution
 
-Introduce an Expression Builder and create an interface specific to your application.
+Introduce an Expression Builder and create an interface specific to your
+application.
 
-[more…](https://refactoring.com/catalog/introduceExpressionBuilder.html)
+[Learn more...](https://refactoring.com/catalog/introduceExpressionBuilder.html "Read about "Introduce Expression Builder" on refactoring.com")
 
 ---
 
 ## Introduce Foreign Method
 
-**Categories:** <kbd>[vendor libraries](Refactorings-by-category#vendor-libraries)</kbd> , <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+
+> <kbd>[vendor libraries](Refactorings-by-category#vendor-libraries)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd> &nbsp;
 
 ### Problem
 
@@ -642,29 +729,34 @@ A server class you are using needs an additional method, but you can't modify th
 
 Create a method in the client class with an instance of the server class as its first argument.
 
-[more…](https://refactoring.com/catalog/introduceForeignMethod.html)
+[Learn more...](https://refactoring.com/catalog/introduceForeignMethod.html "Read about "Introduce Foreign Method" on refactoring.com")
 
 ---
 
 ## Introduce Gateway
 
-**Categories:** <kbd>[vendor libraries](Refactorings-by-category#vendor-libraries)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[vendor libraries](Refactorings-by-category#vendor-libraries)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
-You want to interact with a complex API of an external system or resource in a simplified way
+You want to interact with a complex API of an external system or resource in a
+simplified way
 
 ### Solution
 
 Introduce a Gateway that encapsulates access to an external system or resource
 
-[more…](https://refactoring.com/catalog/introduceGateway.html)
+[Learn more...](https://refactoring.com/catalog/introduceGateway.html "Read about "Introduce Gateway" on refactoring.com")
 
 ---
 
 ## Introduce Local Extension
 
-**Categories:** <kbd>[vendor libraries](Refactorings-by-category#vendor-libraries)</kbd> , <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+
+> <kbd>[vendor libraries](Refactorings-by-category#vendor-libraries)</kbd> &nbsp; <kbd>[moving features](Refactorings-by-category#moving-features)</kbd> &nbsp;
 
 ### Problem
 
@@ -674,29 +766,35 @@ A server class you are using needs several additional methods, but you can't mod
 
 Create a new class that contains these extra methods. Make this extension class a subclass or a wrapper of the original.
 
-[more…](https://refactoring.com/catalog/introduceLocalExtension.html)
+[Learn more...](https://refactoring.com/catalog/introduceLocalExtension.html "Read about "Introduce Local Extension" on refactoring.com")
 
 ---
 
 ## Introduce Named Parameter
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
-The parameters in a method call cannot easily be deduced from the name of the method you are calling.
+The parameters in a method call cannot easily be deduced from the name of the
+method you are calling.
 
 ### Solution
 
-Convert the parameter list into a Hash, and use the keys of the Hash as names for the parameters.
+Convert the parameter list into a Hash, and use the keys of the Hash as names
+for the parameters.
 
-[more…](https://refactoring.com/catalog/introduceNamedParameter.html)
+[Learn more...](https://refactoring.com/catalog/introduceNamedParameter.html "Read about "Introduce Named Parameter" on refactoring.com")
 
 ---
 
 ## Introduce Null Object
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> , <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+
+> <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp; <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> &nbsp;
 
 ### Problem
 
@@ -706,13 +804,15 @@ You have repeated checks for a null value.
 
 Replace the null value with a null object.
 
-[more…](https://refactoring.com/catalog/introduceNullObject.html)
+[Learn more...](https://refactoring.com/catalog/introduceNullObject.html "Read about "Introduce Null Object" on refactoring.com")
 
 ---
 
 ## Introduce Parameter Object
 
-**Categories:** <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[class extraction](Refactorings-by-category#class-extraction)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
@@ -722,13 +822,15 @@ You have a group of parameters that naturally go together.
 
 Replace them with an object.
 
-[more…](https://refactoring.com/catalog/introduceParameterObject.html)
+[Learn more...](https://refactoring.com/catalog/introduceParameterObject.html "Read about "Introduce Parameter Object" on refactoring.com")
 
 ---
 
 ## Isolate Dynamic Receptor
 
-**Categories:** <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
+*Categories:*
+
+> <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd> &nbsp;
 
 ### Problem
 
@@ -738,13 +840,15 @@ A class utilizing method_missing has become painful to alter.
 
 Introduce a new class and move the method_missing logic to that class.
 
-[more…](https://refactoring.com/catalog/isolateDynamicReceptor.html)
+[Learn more...](https://refactoring.com/catalog/isolateDynamicReceptor.html "Read about "Isolate Dynamic Receptor" on refactoring.com")
 
 ---
 
 ## Lazily Initialized Attribute
 
-**Categories:** <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
@@ -754,29 +858,35 @@ An attribute takes time to initialize but is only accessed rarely
 
 Initialize when it's first used
 
-[more…](https://refactoring.com/catalog/lazilyInitializedAttribute.html)
+[Learn more...](https://refactoring.com/catalog/lazilyInitializedAttribute.html "Read about "Lazily Initialized Attribute" on refactoring.com")
 
 ---
 
 ## Move Eval from Runtime to Parse Time
 
-**Categories:** <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+
+> <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp;
 
 ### Problem
 
-You need to use eval but want to limit the number of times eval is necessary.
+You need to use eval but want to limit the
+  number of times eval is necessary.
 
 ### Solution
 
-Move the use of eval from within the method definition to defining the method itself.
+Move the use of eval from within the method
+  definition to defining the method itself.
 
-[more…](https://refactoring.com/catalog/moveEvalFromRuntimeToParseTime.html)
+[Learn more...](https://refactoring.com/catalog/moveEvalFromRuntimeToParseTime.html "Read about "Move Eval from Runtime to Parse Time" on refactoring.com")
 
 ---
 
 ## Move Field
 
-**Categories:** <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+
+> <kbd>[moving features](Refactorings-by-category#moving-features)</kbd> &nbsp;
 
 ### Problem
 
@@ -786,29 +896,35 @@ A field is, or will be, used by another class more than the class on which it is
 
 Create a new field in the target class, and change all its users.
 
-[more…](https://refactoring.com/catalog/moveField.html)
+[Learn more...](https://refactoring.com/catalog/moveField.html "Read about "Move Field" on refactoring.com")
 
 ---
 
 ## Move Method
 
-**Categories:** <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+
+> <kbd>[moving features](Refactorings-by-category#moving-features)</kbd> &nbsp;
 
 ### Problem
 
-A method is, or will be, using or used by more features of another class than the class on which it is defined.
+A method is, or will be, using or used by more
+	features of another class than the class on which it
+	is defined.
 
 ### Solution
 
 Create a new method with a similar body in the class it uses most. Either turn the old method into a simple delegation, or remove it altogether.
 
-[more…](https://refactoring.com/catalog/moveMethod.html)
+[Learn more...](https://refactoring.com/catalog/moveMethod.html "Read about "Move Method" on refactoring.com")
 
 ---
 
 ## Parameterize Method
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
@@ -818,13 +934,15 @@ Several methods do similar things but with different values contained in the met
 
 Create one method that uses a parameter for the different values.
 
-[more…](https://refactoring.com/catalog/parameterizeMethod.html)
+[Learn more...](https://refactoring.com/catalog/parameterizeMethod.html "Read about "Parameterize Method" on refactoring.com")
 
 ---
 
 ## Preserve Whole Object
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
@@ -834,32 +952,35 @@ You are getting several values from an object and passing these values as parame
 
 Send the whole object instead.
 
-[more…](https://refactoring.com/catalog/preserveWholeObject.html)
-
-
-<div class="right">
+[Learn more...](https://refactoring.com/catalog/preserveWholeObject.html "Read about "Preserve Whole Object" on refactoring.com")
 
 ---
 
 ## Pull Up Constructor Body
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
-You have constructors on subclasses with mostly identical bodies.
+You have constructors on subclasses with mostly
+identical bodies.
 
 ### Solution
 
-Create a superclass constructor; call this from the subclass methods.
+Create a superclass constructor; call this from the
+subclass methods.
 
-[more…](https://refactoring.com/catalog/pullUpConstructorBody.html)
+[Learn more...](https://refactoring.com/catalog/pullUpConstructorBody.html "Read about "Pull Up Constructor Body" on refactoring.com")
 
 ---
 
 ## Pull Up Field
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
@@ -869,13 +990,15 @@ Two subclasses have the same field.
 
 Move the field to the superclass.
 
-[more…](https://refactoring.com/catalog/pullUpField.html)
+[Learn more...](https://refactoring.com/catalog/pullUpField.html "Read about "Pull Up Field" on refactoring.com")
 
 ---
 
 ## Pull Up Method
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
@@ -885,13 +1008,15 @@ You have methods with identical results on subclasses.
 
 Move them to the superclass.
 
-[more…](https://refactoring.com/catalog/pullUpMethod.html)
+[Learn more...](https://refactoring.com/catalog/pullUpMethod.html "Read about "Pull Up Method" on refactoring.com")
 
 ---
 
 ## Push Down Field
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
@@ -901,13 +1026,15 @@ A field is used only by some subclasses.
 
 Move the field to those subclasses.
 
-[more…](https://refactoring.com/catalog/pushDownField.html)
+[Learn more...](https://refactoring.com/catalog/pushDownField.html "Read about "Push Down Field" on refactoring.com")
 
 ---
 
 ## Push Down Method
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
@@ -917,29 +1044,34 @@ Behavior on a superclass is relevant only for some of its subclasses.
 
 Move it to those subclasses.
 
-[more…](https://refactoring.com/catalog/pushDownMethod.html)
+[Learn more...](https://refactoring.com/catalog/pushDownMethod.html "Read about "Push Down Method" on refactoring.com")
 
 ---
 
 ## Recompose Conditional
 
-**Categories:** <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+
+> <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> &nbsp;
 
 ### Problem
 
-You have conditional code that is unnecessarily verbose and does not use the most readable Ruby construct.
+You have conditional code that is unnecessarily verbose and does not use the
+most readable Ruby construct.
 
 ### Solution
 
 Replace the conditional code with the more idiomatic Ruby construct.
 
-[more…](https://refactoring.com/catalog/recomposeConditional.html)
+[Learn more...](https://refactoring.com/catalog/recomposeConditional.html "Read about "Recompose Conditional" on refactoring.com")
 
 ---
 
 ## Remove Assignments to Parameters
 
-**Categories:** <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+
+> <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp;
 
 ### Problem
 
@@ -949,13 +1081,15 @@ The code assigns to a parameter.
 
 Use a temporary variable instead.
 
-[more…](https://refactoring.com/catalog/removeAssignmentsToParameters.html)
+[Learn more...](https://refactoring.com/catalog/removeAssignmentsToParameters.html "Read about "Remove Assignments to Parameters" on refactoring.com")
 
 ---
 
 ## Remove Control Flag
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> , <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+
+> <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp; <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> &nbsp;
 
 ### Problem
 
@@ -965,13 +1099,15 @@ You have a variable that is acting as a control flag for a series of boolean exp
 
 Use a break or return instead.
 
-[more…](https://refactoring.com/catalog/removeControlFlag.html)
+[Learn more...](https://refactoring.com/catalog/removeControlFlag.html "Read about "Remove Control Flag" on refactoring.com")
 
 ---
 
 ## Remove Middle Man
 
-**Categories:** <kbd>[moving features](Refactorings-by-category#moving-features)</kbd>
+*Categories:*
+
+> <kbd>[moving features](Refactorings-by-category#moving-features)</kbd> &nbsp;
 
 ### Problem
 
@@ -981,29 +1117,34 @@ A class is doing too much simple delegation.
 
 Get the client to call the delegate directly.
 
-[more…](https://refactoring.com/catalog/removeMiddleMan.html)
+[Learn more...](https://refactoring.com/catalog/removeMiddleMan.html "Read about "Remove Middle Man" on refactoring.com")
 
 ---
 
 ## Remove Named Parameter
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
-The fluency that the named parameter brings is no longer worth the complexity on the receiver.
+The fluency that the named parameter brings is no longer worth the complexity
+on the receiver.
 
 ### Solution
 
 Convert the named parameter Hash to a standard parameter list.
 
-[more…](https://refactoring.com/catalog/removeNamedParameter.html)
+[Learn more...](https://refactoring.com/catalog/removeNamedParameter.html "Read about "Remove Named Parameter" on refactoring.com")
 
 ---
 
 ## Remove Parameter
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
@@ -1013,13 +1154,15 @@ A parameter is no longer used by the method body.
 
 Remove it.
 
-[more…](https://refactoring.com/catalog/removeParameter.html)
+[Learn more...](https://refactoring.com/catalog/removeParameter.html "Read about "Remove Parameter" on refactoring.com")
 
 ---
 
 ## Remove Setting Method
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
@@ -1029,29 +1172,34 @@ A field should be set at creation time and never altered.
 
 Remove any setting method for that field.
 
-[more…](https://refactoring.com/catalog/removeSettingMethod.html)
+[Learn more...](https://refactoring.com/catalog/removeSettingMethod.html "Read about "Remove Setting Method" on refactoring.com")
 
 ---
 
 ## Remove Unused Default Parameter
 
-**Categories:** <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
+*Categories:*
+
+> <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd> &nbsp;
 
 ### Problem
 
-A parameter has a default value, but the method is never called without the parameter.
+A parameter has a default value, but the method is never called without the
+parameter.
 
 ### Solution
 
 Remove the default value
 
-[more…](https://refactoring.com/catalog/removeUnusedDefaultParameter.html)
+[Learn more...](https://refactoring.com/catalog/removeUnusedDefaultParameter.html "Read about "Remove Unused Default Parameter" on refactoring.com")
 
 ---
 
 ## Rename Method
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
@@ -1061,45 +1209,54 @@ The name of a method does not reveal its purpose.
 
 Change the name of the method.
 
-[more…](https://refactoring.com/catalog/renameMethod.html)
+[Learn more...](https://refactoring.com/catalog/renameMethod.html "Read about "Rename Method" on refactoring.com")
 
 ---
 
 ## Replace Abstract Superclass with Module
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
-You have an <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>  hierarchy, but never intend to explicitly instantiate an instance of the superclass.
+You have an inheritance hierarchy, but never intend to explicitly instantiate an
+instance of the superclass.
 
 ### Solution
 
 Replace the superclass with a module to better communicate your intention.
 
-[more…](https://refactoring.com/catalog/replaceAbstractSuperclassWithModule.html)
+[Learn more...](https://refactoring.com/catalog/replaceAbstractSuperclassWithModule.html "Read about "Replace Abstract Superclass with Module" on refactoring.com")
 
 ---
 
 ## Replace Array with Object
 
-**Categories:** <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
-You have an array in which certain elements mean different things.
+You have an array in which certain elements mean
+different things.
 
 ### Solution
 
-Replace the array with an object that has a field for each element.
+Replace the array with an object that has a
+field for each element.
 
-[more…](https://refactoring.com/catalog/replaceArrayWithObject.html)
+[Learn more...](https://refactoring.com/catalog/replaceArrayWithObject.html "Read about "Replace Array with Object" on refactoring.com")
 
 ---
 
 ## Replace Conditional with Polymorphism
 
-**Categories:** <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> , <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+
+> <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp; <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> &nbsp;
 
 ### Problem
 
@@ -1109,29 +1266,34 @@ You have a conditional that chooses different behavior depending on the type of 
 
 Move each leg of the conditional to an overriding method in a subclass. Make the original method abstract.
 
-[more…](https://refactoring.com/catalog/replaceConditionalWithPolymorphism.html)
+[Learn more...](https://refactoring.com/catalog/replaceConditionalWithPolymorphism.html "Read about "Replace Conditional with Polymorphism" on refactoring.com")
 
 ---
 
 ## Replace Constructor with Factory Method
 
-**Categories:** <kbd>[interfaces](Refactorings-by-category#interfaces)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[interfaces](Refactorings-by-category#interfaces)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
-You want to do more than simple construction when you create an object.
+You want to do more than simple construction when
+you create an object.
 
 ### Solution
 
 Replace the constructor with a factory method.
 
-[more…](https://refactoring.com/catalog/replaceConstructorWithFactoryMethod.html)
+[Learn more...](https://refactoring.com/catalog/replaceConstructorWithFactoryMethod.html "Read about "Replace Constructor with Factory Method" on refactoring.com")
 
 ---
 
 ## Replace Data Value with Object
 
-**Categories:** <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
@@ -1141,61 +1303,72 @@ You have a data item that needs additional data or behavior.
 
 Turn the data item into an object.
 
-[more…](https://refactoring.com/catalog/replaceDataValueWithObject.html)
+[Learn more...](https://refactoring.com/catalog/replaceDataValueWithObject.html "Read about "Replace Data Value with Object" on refactoring.com")
 
 ---
 
 ## Replace Delegation With Hierarchy
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
-You’re using delegation and are often writing many simple delegations for the entire interface
+You’re using delegation and are often writing many simple delegations for the
+entire interface
 
 ### Solution
 
 Make the delegate a module and include it into the delegating class.
 
-[more…](https://refactoring.com/catalog/replaceDelegationWithHierarchy.html)
+[Learn more...](https://refactoring.com/catalog/replaceDelegationWithHierarchy.html "Read about "Replace Delegation With Hierarchy" on refactoring.com")
 
 ---
 
-## Replace Delegation with Inheritance</kbd>
+## Replace Delegation with Inheritance
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
-You're using delegation and are often writing many simple delegations for the entire interface.
+You're using delegation and are often writing many simple
+delegations for the entire interface.
 
 ### Solution
 
 Make the delegating class a subclass of the delegate.
 
-[more…](https://refactoring.com/catalog/replaceDelegationWithInheritance.html)
+[Learn more...](https://refactoring.com/catalog/replaceDelegationWithInheritance.html "Read about "Replace Delegation with Inheritance" on refactoring.com")
 
 ---
 
 ## Replace Dynamic Receptor with Dynamic Method Definition
 
-**Categories:** <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
+*Categories:*
+
+> <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd> &nbsp;
 
 ### Problem
 
-You have methods you want to handle dynamically without the pain of debug- gingmethod_missing.
+You have methods you want to handle dynamically without the pain of debug-
+gingmethod_missing.
 
 ### Solution
 
 Use dynamic method definition to define the necessary methods.
 
-[more…](https://refactoring.com/catalog/replaceDynamicReceptorWithDynamicMethodDefinition.html)
+[Learn more...](https://refactoring.com/catalog/replaceDynamicReceptorWithDynamicMethodDefinition.html "Read about "Replace Dynamic Receptor with Dynamic Method Definition" on refactoring.com")
 
 ---
 
 ## Replace Error Code with Exception
 
-**Categories:** <kbd>[errors](Refactorings-by-category#errors)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[errors](Refactorings-by-category#errors)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
@@ -1205,13 +1378,15 @@ A method returns a special code to indicate an error.
 
 Throw an exception instead.
 
-[more…](https://refactoring.com/catalog/replaceErrorCodeWithException.html)
+[Learn more...](https://refactoring.com/catalog/replaceErrorCodeWithException.html "Read about "Replace Error Code with Exception" on refactoring.com")
 
 ---
 
 ## Replace Exception with Test
 
-**Categories:** <kbd>[errors](Refactorings-by-category#errors)</kbd> , <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> , <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+
+> <kbd>[errors](Refactorings-by-category#errors)</kbd> &nbsp; <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp; <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> &nbsp;
 
 ### Problem
 
@@ -1221,29 +1396,34 @@ You are throwing an exception on a condition the caller could have checked first
 
 Change the caller to make the test first.
 
-[more…](https://refactoring.com/catalog/replaceExceptionWithTest.html)
+[Learn more...](https://refactoring.com/catalog/replaceExceptionWithTest.html "Read about "Replace Exception with Test" on refactoring.com")
 
 ---
 
 ## Replace Hash with Object
 
-**Categories:** <kbd>[generic types](Refactorings-by-category#generic-types)</kbd>
+*Categories:*
+
+> <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> &nbsp;
 
 ### Problem
 
-You have a hash that stores several different types of objects, and is passed around and used for more than one purpose.
+You have a hash that stores several different types of objects, and is passed around
+and used for more than one purpose.
 
 ### Solution
 
 Replace the hash with an object that has a field for each key
 
-[more…](https://refactoring.com/catalog/replaceHashWithObject.html)
+[Learn more...](https://refactoring.com/catalog/replaceHashWithObject.html "Read about "Replace Hash with Object" on refactoring.com")
 
 ---
 
 ## Replace Inheritance with Delegation
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
@@ -1253,13 +1433,15 @@ A subclass uses only part of a superclasses interface or does not want to inheri
 
 Create a field for the superclass, adjust methods to delegate to the superclass, and remove the subclassing.
 
-[more…](https://refactoring.com/catalog/replaceInheritanceWithDelegation.html)
+[Learn more...](https://refactoring.com/catalog/replaceInheritanceWithDelegation.html "Read about "Replace Inheritance with Delegation" on refactoring.com")
 
 ---
 
 ## Replace Loop with Collection Closure Method
 
-**Categories:** <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+
+> <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp;
 
 ### Problem
 
@@ -1269,13 +1451,15 @@ You are processing the elements of a collection in a loop.
 
 Replace the loop with a collection closure method.
 
-[more…](https://refactoring.com/catalog/replaceLoopWithCollectionClosureMethod.html)
+[Learn more...](https://refactoring.com/catalog/replaceLoopWithCollectionClosureMethod.html "Read about "Replace Loop with Collection Closure Method" on refactoring.com")
 
 ---
 
 ## Replace Magic Number with Symbolic Constant
 
-**Categories:** <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
@@ -1285,29 +1469,34 @@ You have a literal number with a particular meaning.
 
 Create a constant, name it after the meaning, and replace the number with it.
 
-[more…](https://refactoring.com/catalog/replaceMagicNumberWithSymbolicConstant.html)
+[Learn more...](https://refactoring.com/catalog/replaceMagicNumberWithSymbolicConstant.html "Read about "Replace Magic Number with Symbolic Constant" on refactoring.com")
 
 ---
 
 ## Replace Method with Method Object
 
-**Categories:** <kbd>[associations](Refactorings-by-category#associations)</kbd> , <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> , <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd>
+*Categories:*
+
+> <kbd>[associations](Refactorings-by-category#associations)</kbd> &nbsp; <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp; <kbd>[defining methods](Refactorings-by-category#defining-methods)</kbd> &nbsp;
 
 ### Problem
 
-You have a long method that uses <kbd>[local variables](Refactorings-by-category#local-variables)</kbd>  in such a way that you cannot apply
+You have a long method that uses local variables in such a way that
+you cannot apply
 
 ### Solution
 
-Turn the method into its own object so that all the <kbd>[local variables](Refactorings-by-category#local-variables)</kbd>  become fields on that object. You can then decompose the method into other methods on the same object.
+Turn the method into its own object so that all the local variables become fields on that object. You can then decompose the method into other methods on the same object.
 
-[more…](https://refactoring.com/catalog/replaceMethodWithMethodObject.html)
+[Learn more...](https://refactoring.com/catalog/replaceMethodWithMethodObject.html "Read about "Replace Method with Method Object" on refactoring.com")
 
 ---
 
 ## Replace Nested Conditional with Guard Clauses
 
-**Categories:** <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd>
+*Categories:*
+
+> <kbd>[conditionals](Refactorings-by-category#conditionals)</kbd> &nbsp;
 
 ### Problem
 
@@ -1317,13 +1506,15 @@ A method has conditional behavior that does not make clear what the normal path 
 
 Use Guard Clauses for all the special cases
 
-[more…](https://refactoring.com/catalog/replaceNestedConditionalWithGuardClauses.html)
+[Learn more...](https://refactoring.com/catalog/replaceNestedConditionalWithGuardClauses.html "Read about "Replace Nested Conditional with Guard Clauses" on refactoring.com")
 
 ---
 
 ## Replace Parameter with Explicit Methods
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
@@ -1333,13 +1524,15 @@ You have a method that runs different code depending on the values of an enumera
 
 Create a separate method for each value of the parameter.
 
-[more…](https://refactoring.com/catalog/replaceParameterWithExplicitMethods.html)
+[Learn more...](https://refactoring.com/catalog/replaceParameterWithExplicitMethods.html "Read about "Replace Parameter with Explicit Methods" on refactoring.com")
 
 ---
 
 ## Replace Parameter with Method
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
@@ -1349,13 +1542,15 @@ An object invokes a method, then passes the result as a parameter for a method. 
 
 Remove the parameter and let the receiver invoke the method.
 
-[more…](https://refactoring.com/catalog/replaceParameterWithMethod.html)
+[Learn more...](https://refactoring.com/catalog/replaceParameterWithMethod.html "Read about "Replace Parameter with Method" on refactoring.com")
 
 ---
 
 ## Replace Record with Data Class
 
-**Categories:** <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[generic types](Refactorings-by-category#generic-types)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
@@ -1365,29 +1560,35 @@ You need to interface with a record structure in a traditional programming envir
 
 Make a dumb data object for the record.
 
-[more…](https://refactoring.com/catalog/replaceRecordWithDataClass.html)
+[Learn more...](https://refactoring.com/catalog/replaceRecordWithDataClass.html "Read about "Replace Record with Data Class" on refactoring.com")
 
 ---
 
 ## Replace Subclass with Fields
 
-**Categories:** <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
-You have subclasses that vary only in methods that return constant data.
+You have subclasses that vary only in methods that return
+constant data.
 
 ### Solution
 
-Change the methods to superclass fields and eliminate the subclasses.
+Change the methods to superclass fields and eliminate
+the subclasses.
 
-[more…](https://refactoring.com/catalog/replaceSubclassWithFields.html)
+[Learn more...](https://refactoring.com/catalog/replaceSubclassWithFields.html "Read about "Replace Subclass with Fields" on refactoring.com")
 
 ---
 
 ## Replace Temp with Chain
 
-**Categories:** <kbd>[local variables](Refactorings-by-category#local-variables)</kbd>
+*Categories:*
+
+> <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp;
 
 ### Problem
 
@@ -1397,13 +1598,15 @@ You are using a temporary variable to hold the result of an expression
 
 Change the methods to support chaining, thus removing the need for a temp.
 
-[more…](https://refactoring.com/catalog/replaceTempWithChain.html)
+[Learn more...](https://refactoring.com/catalog/replaceTempWithChain.html "Read about "Replace Temp with Chain" on refactoring.com")
 
 ---
 
 ## Replace Temp with Query
 
-**Categories:** <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+
+> <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp;
 
 ### Problem
 
@@ -1413,29 +1616,34 @@ You are using a temporary variable to hold the result of an expression.
 
 Extract the expression into a method. Replace all references to the temp with the expression. The new method can then be used in other methods.
 
-[more…](https://refactoring.com/catalog/replaceTempWithQuery.html)
+[Learn more...](https://refactoring.com/catalog/replaceTempWithQuery.html "Read about "Replace Temp with Query" on refactoring.com")
 
 ---
 
 ## Replace Type Code with Class
 
-**Categories:** <kbd>[type codes](Refactorings-by-category#type-codes)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[type codes](Refactorings-by-category#type-codes)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
-A class has a numeric type code that does not affect its behavior.
+A class has a numeric type code that does not
+affect its behavior.
 
 ### Solution
 
 Replace the number with a new class.
 
-[more…](https://refactoring.com/catalog/replaceTypeCodeWithClass.html)
+[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithClass.html "Read about "Replace Type Code with Class" on refactoring.com")
 
 ---
 
 ## Replace Type Code with Module Extension
 
-**Categories:** <kbd>[type codes](Refactorings-by-category#type-codes)</kbd>
+*Categories:*
+
+> <kbd>[type codes](Refactorings-by-category#type-codes)</kbd> &nbsp;
 
 ### Problem
 
@@ -1445,13 +1653,15 @@ You have a type code that affects the behavior of a class.
 
 Replace the type code with dynamic module extension.
 
-[more…](https://refactoring.com/catalog/replaceTypeCodeWithModuleExtension.html)
+[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithModuleExtension.html "Read about "Replace Type Code with Module Extension" on refactoring.com")
 
 ---
 
 ## Replace Type Code With Polymorphism
 
-**Categories:** <kbd>[type codes](Refactorings-by-category#type-codes)</kbd>
+*Categories:*
+
+> <kbd>[type codes](Refactorings-by-category#type-codes)</kbd> &nbsp;
 
 ### Problem
 
@@ -1461,13 +1671,15 @@ You have a type code that affects the behavior of a class.
 
 Replace the type code with classes: one for each type code variant.
 
-[more…](https://refactoring.com/catalog/replaceTypeCodeWithPolymorphism.html)
+[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithPolymorphism.html "Read about "Replace Type Code With Polymorphism" on refactoring.com")
 
 ---
 
 ## Replace Type Code with State/Strategy
 
-**Categories:** <kbd>[GOF Patterns](Refactorings-by-category#GOF-Patterns)</kbd> , <kbd>[type codes](Refactorings-by-category#type-codes)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[GOF Patterns](Refactorings-by-category#gof-patterns)</kbd> &nbsp; <kbd>[type codes](Refactorings-by-category#type-codes)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
@@ -1477,29 +1689,34 @@ You have a type code that affects the behavior of a class, but you cannot use su
 
 Replace the type code with a state object.
 
-[more…](https://refactoring.com/catalog/replaceTypeCodeWithStateStrategy.html)
+[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithStateStrategy.html "Read about "Replace Type Code with State/Strategy" on refactoring.com")
 
 ---
 
 ## Replace Type Code with Subclasses
 
-**Categories:** <kbd>[type codes](Refactorings-by-category#type-codes)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> , <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd>
+*Categories:*
+
+> <kbd>[type codes](Refactorings-by-category#type-codes)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp; <kbd>[inheritance](Refactorings-by-category#inheritance)</kbd> &nbsp;
 
 ### Problem
 
-You have an immutable type code that affects the behavior of a class.
+You have an immutable type code that affects the behavior
+of a class.
 
 ### Solution
 
 Replace the type code with subclasses.
 
-[more…](https://refactoring.com/catalog/replaceTypeCodeWithSubclasses.html)
+[Learn more...](https://refactoring.com/catalog/replaceTypeCodeWithSubclasses.html "Read about "Replace Type Code with Subclasses" on refactoring.com")
 
 ---
 
 ## Self Encapsulate Field
 
-**Categories:** <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> , <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd>
+*Categories:*
+
+> <kbd>[encapsulation](Refactorings-by-category#encapsulation)</kbd> &nbsp; <kbd>[organizing data](Refactorings-by-category#organizing-data)</kbd> &nbsp;
 
 ### Problem
 
@@ -1509,13 +1726,15 @@ You are accessing a field directly, but the coupling to the field is becoming aw
 
 Create getting and setting methods for the field and use only those to access the field.
 
-[more…](https://refactoring.com/catalog/selfEncapsulateField.html)
+[Learn more...](https://refactoring.com/catalog/selfEncapsulateField.html "Read about "Self Encapsulate Field" on refactoring.com")
 
 ---
 
 ## Separate Query from Modifier
 
-**Categories:** <kbd>[method calls](Refactorings-by-category#method-calls)</kbd>
+*Categories:*
+
+> <kbd>[method calls](Refactorings-by-category#method-calls)</kbd> &nbsp;
 
 ### Problem
 
@@ -1523,15 +1742,18 @@ You have a method that returns a value but also changes the state of an object.
 
 ### Solution
 
-Create two methods, one for the query and one for the modification.
+Create two methods, one for the query and one for
+the modification.
 
-[more…](https://refactoring.com/catalog/separateQueryFromModifier.html)
+[Learn more...](https://refactoring.com/catalog/separateQueryFromModifier.html "Read about "Separate Query from Modifier" on refactoring.com")
 
 ---
 
 ## Split Temporary Variable
 
-**Categories:** <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> , <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+
+> <kbd>[local variables](Refactorings-by-category#local-variables)</kbd> &nbsp; <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp;
 
 ### Problem
 
@@ -1541,13 +1763,15 @@ You have a temporary variable assigned to more than once, but is not a loop vari
 
 Make a separate temporary variable for each assignment.
 
-[more…](https://refactoring.com/catalog/splitTemporaryVariable.html)
+[Learn more...](https://refactoring.com/catalog/splitTemporaryVariable.html "Read about "Split Temporary Variable" on refactoring.com")
 
 ---
 
 ## Substitute Algorithm
 
-**Categories:** <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd>
+*Categories:*
+
+> <kbd>[composing methods](Refactorings-by-category#composing-methods)</kbd> &nbsp;
 
 ### Problem
 
@@ -1557,4 +1781,6 @@ You want to replace an algorithm with one that is clearer.
 
 Replace the body of the method with the new algorithm.
 
-[more…](https://refactoring.com/catalog/substituteAlgorithm.html)
+[Learn more...](https://refactoring.com/catalog/substituteAlgorithm.html "Read about "Substitute Algorithm" on refactoring.com")
+
+---
