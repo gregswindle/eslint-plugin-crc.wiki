@@ -5,8 +5,8 @@
 <!-- toc -->
 
 1. [GOF Patterns](#gof-patterns)
-  1. [Form Template Method](#form-template-method)
-  1. [Replace Type Code with State/Strategy](#replace-type-code-with-statestrategy)
+    1. [Form Template Method](#form-template-method)
+    1. [Replace Type Code with State/Strategy](#replace-type-code-with-statestrategy)
 1. [associations](#associations)
     1. [Change Bidirectional Association to Unidirectional](#change-bidirectional-association-to-unidirectional)
     1. [Change Reference to Value](#change-reference-to-value)
