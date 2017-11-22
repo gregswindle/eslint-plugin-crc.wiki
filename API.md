@@ -39,7 +39,7 @@ An ESLint rule to identify ECMAScript `classes` and generate CRC Model reports.
 | meta.docs | <code>Object</code> | Provides Rule documentation. |
 | meta.docs.category | <code>String</code> | Specifies the heading under which the rule is listed in the [rules index](https://eslint.org/docs/rules/). |
 | meta.docs.description | <code>String</code> | Provides the short description of the rule in the [rules index](https://eslint.org/docs/rules/). |
-| meta.docs.recommended | <code>Boolean</code> | whether the "extends": `"eslint:recommended"` property in a [configuration file](https://eslint.org/docs/user-guide/configuring#extending-configuration-files) enables the rule. |
+| meta.docs.recommended | <code>Boolean</code> | Whether the "extends": `"eslint:recommended"` property in a [configuration file](https://eslint.org/docs/user-guide/configuring#extending-configuration-files) enables the rule. |
 
 <a name="module_crc-generator..create"></a>
 
@@ -53,6 +53,10 @@ Create an AST node visitor.
 | --- | --- | --- |
 | context | <code>Context</code> | Contains additional functionality that is helpful for rules to do their jobs. As the name implies, the {@link  https://eslint.org/docs/developer-guide/working-with-rules-new#the-context-object `context`} object contains information that is relevant to the `context` of the rule. |
 
+**Example**  
+```js
+eslint .
+```
 <a name="CrcModel"></a>
 
 ## CrcModel
@@ -74,15 +78,21 @@ Create a shadow Class-Responsibility-Collaboration model.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| name | <code>String</code> | The source code identifier of the class or object to be modeled. |
+| name | <code>string</code> | The source code identifier of the class or object to be modeled. |
 | [options] | <code>Object</code> | A parameter object that optionally sets all of the CrcModel's properties. |
 | [options.collaborators] | <code>[array.&lt;CrcModel&gt;](#CrcModel)</code> | A collection of zero or more CrcModels that this object depends on. |
 | [options.references] | <code>[array.&lt;CrcModel&gt;](#CrcModel)</code> | A collection of zero or more Espree Tokens representing where this object is used in the source code. |
-| [options.identifier] | <code>object</code> | An Espree Identifier object. |
+| [options.identifier] | <code>Object</code> | An Espree Identifier object. |
 | [options.responsibilities] | <code>array.&lt;string&gt;</code> | A list of data this object must maintain and/or operations it must perform. |
-| [options.declaration] | <code>object</code> | The Espree Identifier that represents "where" this object was declared into being. |
-| [options.superClass] | <code>object</code> | The `prototype` of the object being modeled. Defaults to `Object`. |
+| [options.declaration] | <code>Object</code> | The Espree Identifier that represents "where" this object was declared into being. |
+| [options.superClass] | <code>Object</code> | The `prototype` of the object being modeled. Defaults to `Object`. |
 
+**Example**  
+```js
+const crcModel = new CrcModel("Bravo", {
+  superClass: Alpha
+});
+```
 <a name="CrcModel.factory"></a>
 
 ### CrcModel.factory(node, context) ⇒ <code>[CrcModel](#CrcModel)</code>
@@ -92,6 +102,10 @@ Create a shadow Class-Responsibility-Collaboration model.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| node | <code>ASTNode</code> | An abstract syntax tree node |
+| node | <code>ASTNode</code> | An abstract syntax tree node. |
 | context | <code>Context</code> | An object with relevant information. |
 
+**Example**  
+```js
+const crcModel = CrcModel.factory(node, context);
+```
