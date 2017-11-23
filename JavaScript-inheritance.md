@@ -1,6 +1,4 @@
-# How to identify JavaScript inheritance
-
-`eslint-plugin-crc` generates CRC Models by evaluating static source code that has been transformed into [abstract syntax trees (ASTs)][ast-definition-url]. This document defines inheritance mechanisms with source code examples, references the sample source code's AST generated with the [`espree` JavaScript parser][espree-github-url] in [AST Explorer][ast-explorer-url], and provides [`esquery`][esquery-url] selectors that identify inheritance.
+> `eslint-plugin-crc` generates CRC Models by evaluating static source code that has been transformed into [abstract syntax trees (ASTs)][ast-definition-url]. This document defines inheritance mechanisms with source code examples, references the sample source code's AST generated with the [`espree` JavaScript parser][espree-github-url] in [AST Explorer][ast-explorer-url], and provides [`esquery`][esquery-url] selectors that identify inheritance.
 
 ## Table of contents
 

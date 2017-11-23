@@ -1,6 +1,4 @@
-# JavaScript inheritance identification
-
-Engineers and developers must first understand a software product before they can extend, repair, or improve such products.  Class-Responsibilities-Collaborator (CRC) models combat complexity with simplicity: their very structure encourages designers to focus on product behavior instead of programming mechanics.
+> Engineers and developers must first understand a software product before they can extend, repair, or improve such products.  Class-Responsibilities-Collaborator (CRC) models combat complexity with simplicity: their very structure encourages designers to focus on product behavior instead of programming mechanics.
 
 ## Table of contents
 
