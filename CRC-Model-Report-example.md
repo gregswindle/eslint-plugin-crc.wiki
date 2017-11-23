@@ -38,7 +38,7 @@
 ---
 
 <details>
-  <summary><img src="icon-javascript-filled-26.png" alt="Select to toggle">
+  <summary><img src="icon-javascript-filled-26.png" alt="Select to toggle" align="center">
     <tt>Square's</tt> source code.</summary>
   <pre><code language="javascript">Square.prototype = new Polygon()</code></pre>
 </details>
