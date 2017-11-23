@@ -8,7 +8,7 @@
   <thead>
     <tr valign="top" align="left">
       <th colspan="2"><h3><tt>
-          Square extends <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object" target="mdn">Object</a>
+          Square extends <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object" target="_blank">Object</a>
         </tt></h3></th>
     </tr>
     <tr valign="top" align="left">
