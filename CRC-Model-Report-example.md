@@ -45,3 +45,20 @@
 
 ---
 <!--/crc-model-template:html,markdown -->
+
+## Notes
+
+### Responsibilities
+
+Derived from:
+
+ 1. JSDoc comments or
+ 2. Method names
+
+### Collaborators
+
+Derived from `objects` invoked within the `class`.
+
+### Description
+
+Derived from JSDoc comments; otherwise, `undefined`.

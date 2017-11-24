@@ -47,7 +47,9 @@ An ESLint rule to identify ECMAScript `classes` and generate CRC Model reports.
 Create an AST node visitor.
 
 **Kind**: inner method of <code>[crc-generator](#module_crc-generator)</code>  
-**Returns**: <code>Object</code> - An object with methods that ESLint calls to “visit” nodes while traversing the abstract syntax tree (AST as defined by [ESTree](https://github.com/estree/estree)) of JavaScript code.  
+**Returns**: <code>Object</code> - An object with methods that ESLint calls to “visit”
+nodes while traversing the abstract syntax tree (AST as defined by
+[ESTree](https://github.com/estree/estree)) of JavaScript code.  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -81,6 +83,7 @@ Create a shadow Class-Responsibility-Collaboration model.
 | name | <code>string</code> | The source code identifier of the class or object to be modeled. |
 | [options] | <code>Object</code> | A parameter object that optionally sets all of the CrcModel's properties. |
 | [options.collaborators] | <code>[array.&lt;CrcModel&gt;](#CrcModel)</code> | A collection of zero or more CrcModels that this object depends on. |
+| [options.description] | <code>string</code> | A summary of the object's purpose. |
 | [options.references] | <code>[array.&lt;CrcModel&gt;](#CrcModel)</code> | A collection of zero or more Espree Tokens representing where this object is used in the source code. |
 | [options.identifier] | <code>Object</code> | An Espree Identifier object. |
 | [options.responsibilities] | <code>array.&lt;string&gt;</code> | A list of data this object must maintain and/or operations it must perform. |
