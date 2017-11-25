@@ -19,23 +19,22 @@
   </thead>
   <tfoot valign="top" align="left">
     <tr>
-      <td colspan="2">
+      <td bgcolor="#fcfcfc" colspan="2">
         <details>
-          <summary><h4><img src="icon-javascript-filled-25.png" alt="Select to toggle" align="top">Details...</h4></summary>
-            <ul>
-            <li><strong>Description</strong>
+          <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle" align="top"> Toggle here for details.</summary>
+            <dl>
+            <dt><strong>Description</strong></dt>
             <blockquote>
-            Represents a plane figure with four equal straight sides and four right angles.
-            </blockquote></li>
-            <li><strong>References</strong>
+            <dd><dfn>Represents a plane figure with four equal straight sides and four right angles.</dfn>
+            </blockquote>
+            </dd>
+            <dt><strong>References</strong></dt>
             <blockquote>
-            TODO: add references.
-            </blockquote></li>
-            <li><strong>Source code</strong>
-            <blockquote>
-            <pre><code language="javascript">Square.prototype = new Polygon()</code></pre>
-            </blockquote></li>
-            </ul>
+            <dd>TODO: add references.</dd>
+            </blockquote>
+            <dt><strong>Source code</dt>
+            <dd><pre><code language="javascript">Square.prototype = new Polygon()</code></pre></dd>
+            </dl>
         </details>
       </td>
     </tr>
