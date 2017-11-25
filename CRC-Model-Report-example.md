@@ -10,10 +10,6 @@
       <th colspan="2"><h3><tt>
           Square extends Polygon
         </tt></h3>
-        <details>
-          <summary>Description...</summary>
-          <dfn>Represents a plane figure with four equal straight sides and four right angles.</dfn>
-        </details>
        </th>
     </tr>
     <tr valign="top" align="left">
