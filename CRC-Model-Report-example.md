@@ -8,8 +8,13 @@
   <thead>
     <tr valign="top" align="left">
       <th colspan="2"><h3><tt>
-          Square extends <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object" target="mdn">Object</a>
-        </tt></h3></th>
+          Square extends Polygon
+        </tt></h3>
+        <details>
+          <summary>Description...</summary>
+          <dfn>Represents a plane figure with four equal straight sides and four right angles.</dfn>
+        </details>
+       </th>
     </tr>
     <tr valign="top" align="left">
       <th>Responsibilities</th>
@@ -18,7 +23,7 @@
   </thead>
   <tfoot valign="top" align="left">
     <tr>
-      <td colspan="2"><strong>Description:</strong> <tt>undefined.</tt></td>
+      <td colspan="2"><strong>Description:</strong> Represents a plane figure with four equal straight sides and four right angles.</td>
     </tr>
   </tfoot>
   <tbody>
@@ -29,7 +34,9 @@
             <li>Set the number of unit squares equal in measure to the surface.</li></ol>
       </td>
       <td width="50%">
-        <ol></ol>
+        <ol>
+          <li><code><a rel="noopener" title="View documentation for Math." href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math">Math</a> (<a title="Introduced on line 10, column 20." href="#">10</a>:<a title="Introduced on line 10, column 20." href="#">20</a>)</code>
+        </ol>
       </td>
     </tr>
   </tbody>
