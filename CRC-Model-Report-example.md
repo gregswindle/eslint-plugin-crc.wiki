@@ -19,7 +19,25 @@
   </thead>
   <tfoot valign="top" align="left">
     <tr>
-      <td colspan="2"><strong>Description:</strong> Represents a plane figure with four equal straight sides and four right angles.</td>
+      <td colspan="2">
+        <details>
+          <summary><h4><img src="icon-javascript-filled-25.png" alt="Select to toggle" align="top">Details...</h4></summary>
+            <ul>
+            <li><strong>Description</strong>
+            <blockquote>
+            Represents a plane figure with four equal straight sides and four right angles.
+            </blockquote></li>
+            <li><strong>References</strong>
+            <blockquote>
+            TODO: add references.
+            </blockquote></li>
+            <li><strong>Source code</strong>
+            <blockquote>
+            <pre><code language="javascript">Square.prototype = new Polygon()</code></pre>
+            </blockquote></li>
+            </ul>
+        </details>
+      </td>
     </tr>
   </tfoot>
   <tbody>
@@ -38,15 +56,6 @@
   </tbody>
 </table>
 
----
-
-<details>
-  <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle" align="top">
-    <tt>Square's</tt> source code.</summary>
-  <pre><code language="javascript">Square.prototype = new Polygon()</code></pre>
-</details>
-
----
 <!--/crc-model-template:html,markdown -->
 
 ## Notes
