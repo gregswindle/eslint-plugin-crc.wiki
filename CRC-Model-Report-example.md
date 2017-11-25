@@ -18,7 +18,7 @@
     </tr>
   </thead>
   <tfoot valign="top" align="left">
-    <tr>
+    <tr valign="top" align="left" width="100%">
       <td bgcolor="#fcfcfc" colspan="2">
         <details>
           <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle" align="top"> Toggle here for details.</summary>
