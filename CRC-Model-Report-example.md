@@ -72,4 +72,5 @@ Derived from `objects` invoked within the `class`.
 
 ### Description
 
-Derived from JSDoc comments; otherwise, `undefined`.
+ 1. MVP1: Derived from JSDoc comments; otherwise, `undefined`.
+ 2. MVP3: Include commit message NLP analysis?
