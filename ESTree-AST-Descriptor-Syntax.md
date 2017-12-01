@@ -1,4 +1,4 @@
-## ES5<sup>![ES5/ES2009][icon-es5]</sup>
+## ES5 ![ES5/ES2009][icon-es5]
 
 ### Table of contents
 
