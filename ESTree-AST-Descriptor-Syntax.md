@@ -1,14 +1,3 @@
-# ESTree ECMAScript AST Descriptor Syntax
-
-@dherman dherman
-@kittens kittens
-@mikesherov mikesherov
-@getify getify
-@olsonpm olsonpm
-@michaelficarra michaelficarra
-@hzoo hzoo
-@ReadmeCritic ReadmeCritic
-
 ## ES5<sup>![ES5/ES2009][icon-es5]</sup>
 
 ### Table of contents
