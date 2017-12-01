@@ -1,4 +1,4 @@
-## ES5 ![ES5/ES2009][icon-es5]
+## ES5 <img alt="ES5 / ES2009" src="./icon-es5-es2009-40.png" aligh="right">
 
 ### Table of contents
 
