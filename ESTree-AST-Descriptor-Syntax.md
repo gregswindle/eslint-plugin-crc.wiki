@@ -1,73 +1,126 @@
-## ES5 table of contents
+> This document specifies the extensions to the core ESTree AST types to support the ES5, ES6 (ES2015), ES7 (ES2016), and ES8 (2017) grammars.
+>
+> :book: Estree/estree. (2017, October 05). Retrieved December 01, 2017,<br>&nbsp;&nbsp;&nbsp;&nbsp;from https://github.com/estree/estree
+
+
+
+## Table of contents
 
 <!-- toc -->
 
-- [Node objects](#node-objects)
-- [Identifier](#identifier)
-- [Literal](#literal)
-  * [RegExpLiteral](#regexpliteral)
-- [Programs](#programs)
-- [Functions](#functions)
-- [Statements](#statements)
-  * [ExpressionStatement](#expressionstatement)
-  * [Directive](#directive)
-  * [BlockStatement](#blockstatement)
-  * [FunctionBody](#functionbody)
-  * [EmptyStatement](#emptystatement)
-  * [DebuggerStatement](#debuggerstatement)
-  * [WithStatement](#withstatement)
-  * [Control flow](#control-flow)
-    + [ReturnStatement](#returnstatement)
-    + [LabeledStatement](#labeledstatement)
-    + [BreakStatement](#breakstatement)
-    + [ContinueStatement](#continuestatement)
-  * [Choice](#choice)
-    + [IfStatement](#ifstatement)
-    + [SwitchStatement](#switchstatement)
-      - [SwitchCase](#switchcase)
-  * [Exceptions](#exceptions)
-    + [ThrowStatement](#throwstatement)
-    + [TryStatement](#trystatement)
-      - [CatchClause](#catchclause)
-  * [Loops](#loops)
-    + [WhileStatement](#whilestatement)
-    + [DoWhileStatement](#dowhilestatement)
-    + [ForStatement](#forstatement)
-    + [ForInStatement](#forinstatement)
-- [Declarations](#declarations)
-  * [FunctionDeclaration](#functiondeclaration)
-  * [VariableDeclaration](#variabledeclaration)
-    + [VariableDeclarator](#variabledeclarator)
-- [Expressions](#expressions)
-  * [ThisExpression](#thisexpression)
-  * [ArrayExpression](#arrayexpression)
-  * [ObjectExpression](#objectexpression)
-    + [Property](#property)
-  * [FunctionExpression](#functionexpression)
-  * [Unary operations](#unary-operations)
-    + [UnaryExpression](#unaryexpression)
-      - [UnaryOperator](#unaryoperator)
-    + [UpdateExpression](#updateexpression)
-      - [UpdateOperator](#updateoperator)
-  * [Binary operations](#binary-operations)
-    + [BinaryExpression](#binaryexpression)
-      - [BinaryOperator](#binaryoperator)
-    + [AssignmentExpression](#assignmentexpression)
-      - [AssignmentOperator](#assignmentoperator)
-    + [LogicalExpression](#logicalexpression)
-      - [LogicalOperator](#logicaloperator)
-    + [MemberExpression](#memberexpression)
-  * [ConditionalExpression](#conditionalexpression)
-  * [CallExpression](#callexpression)
-  * [NewExpression](#newexpression)
-  * [SequenceExpression](#sequenceexpression)
-- [Patterns](#patterns)
+- [ES5 / ES2009 AST node types](#es5--es2009-ast-node-types)
+  * [Node objects](#node-objects)
+  * [Identifier](#identifier)
+  * [Literal](#literal)
+    + [RegExpLiteral](#regexpliteral)
+  * [Programs](#programs)
+  * [Functions](#functions)
+  * [Statements](#statements)
+    + [ExpressionStatement](#expressionstatement)
+    + [Directive](#directive)
+    + [BlockStatement](#blockstatement)
+    + [FunctionBody](#functionbody)
+    + [EmptyStatement](#emptystatement)
+    + [DebuggerStatement](#debuggerstatement)
+    + [WithStatement](#withstatement)
+    + [Control flow](#control-flow)
+      - [ReturnStatement](#returnstatement)
+      - [LabeledStatement](#labeledstatement)
+      - [BreakStatement](#breakstatement)
+      - [ContinueStatement](#continuestatement)
+    + [Choice](#choice)
+      - [IfStatement](#ifstatement)
+      - [SwitchStatement](#switchstatement)
+        * [SwitchCase](#switchcase)
+    + [Exceptions](#exceptions)
+      - [ThrowStatement](#throwstatement)
+      - [TryStatement](#trystatement)
+        * [CatchClause](#catchclause)
+    + [Loops](#loops)
+      - [WhileStatement](#whilestatement)
+      - [DoWhileStatement](#dowhilestatement)
+      - [ForStatement](#forstatement)
+      - [ForInStatement](#forinstatement)
+  * [Declarations](#declarations)
+    + [FunctionDeclaration](#functiondeclaration)
+    + [VariableDeclaration](#variabledeclaration)
+      - [VariableDeclarator](#variabledeclarator)
+  * [Expressions](#expressions)
+    + [ThisExpression](#thisexpression)
+    + [ArrayExpression](#arrayexpression)
+    + [ObjectExpression](#objectexpression)
+      - [Property](#property)
+    + [FunctionExpression](#functionexpression)
+    + [Unary operations](#unary-operations)
+      - [UnaryExpression](#unaryexpression)
+        * [UnaryOperator](#unaryoperator)
+      - [UpdateExpression](#updateexpression)
+        * [UpdateOperator](#updateoperator)
+    + [Binary operations](#binary-operations)
+      - [BinaryExpression](#binaryexpression)
+        * [BinaryOperator](#binaryoperator)
+      - [AssignmentExpression](#assignmentexpression)
+        * [AssignmentOperator](#assignmentoperator)
+      - [LogicalExpression](#logicalexpression)
+        * [LogicalOperator](#logicaloperator)
+      - [MemberExpression](#memberexpression)
+    + [ConditionalExpression](#conditionalexpression)
+    + [CallExpression](#callexpression)
+    + [NewExpression](#newexpression)
+    + [SequenceExpression](#sequenceexpression)
+  * [Patterns](#patterns)
+- [ES6 / ES2015 AST node types](#es6--es2015-ast-node-types)
+  * [Programs](#programs)
+  * [Functions](#functions)
+  * [Statements](#statements)
+    + [ForOfStatement](#forofstatement)
+  * [Declarations](#declarations)
+    + [VariableDeclaration](#variabledeclaration)
+  * [Expressions](#expressions)
+    + [ArrowFunctionExpression](#arrowfunctionexpression)
+    + [YieldExpression](#yieldexpression)
+  * [Template Literals](#template-literals)
+    + [TemplateLiteral](#templateliteral)
+    + [TaggedTemplateExpression](#taggedtemplateexpression)
+    + [TemplateElement](#templateelement)
+  * [Patterns](#patterns)
+    + [ObjectPattern](#objectpattern)
+    + [ArrayPattern](#arraypattern)
+    + [RestElement](#restelement)
+    + [AssignmentPattern](#assignmentpattern)
+  * [Classes](#classes)
+    + [ClassBody](#classbody)
+    + [MethodDefinition](#methoddefinition)
+    + [ClassDeclaration](#classdeclaration)
+    + [ClassExpression](#classexpression)
+    + [MetaProperty](#metaproperty)
+  * [Modules](#modules)
+    + [ModuleDeclaration](#moduledeclaration)
+    + [ModuleSpecifier](#modulespecifier)
+    + [Imports](#imports)
+      - [ImportDeclaration](#importdeclaration)
+      - [ImportSpecifier](#importspecifier)
+      - [ImportDefaultSpecifier](#importdefaultspecifier)
+      - [ImportNamespaceSpecifier](#importnamespacespecifier)
+    + [Exports](#exports)
+      - [ExportNamedDeclaration](#exportnameddeclaration)
+      - [ExportSpecifier](#exportspecifier)
+      - [ExportDefaultDeclaration](#exportdefaultdeclaration)
+      - [ExportAllDeclaration](#exportalldeclaration)
+- [ES7 / ES2016 node types](#es7--es2016-node-types)
+  * [BinaryOperator](#binaryoperator)
+  * [AssignmentOperator](#assignmentoperator)
+- [ES8 / ES2017 AST node types](#es8--es2017-ast-node-types)
+  * [Function](#function)
+  * [AwaitExpression](#awaitexpression)
 
 <!-- tocstop -->
 
 <!-- tocend -->
 
-### Node objects<sup>![ES5/ES2009][icon-es5]</sup>
+## ES5 / ES2009 AST node types
+
+### Node objects<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ESTree AST nodes are represented as `Node` objects, which may have any prototype inheritance but which implement the following interface:
 
@@ -99,7 +152,7 @@ interface Position {
 }
 ```
 
-### Identifier<sup>![ES5/ES2009][icon-es5]</sup>
+### Identifier<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface Identifier <: Expression, Pattern {
@@ -110,7 +163,7 @@ interface Identifier <: Expression, Pattern {
 
 An identifier. Note that an identifier may be an expression or a destructuring pattern.
 
-### Literal<sup>![ES5/ES2009][icon-es5]</sup>
+### Literal<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface Literal <: Expression {
@@ -121,7 +174,7 @@ interface Literal <: Expression {
 
 A literal token. Note that a literal can be an expression.
 
-#### RegExpLiteral<sup>![ES5/ES2009][icon-es5]</sup>
+#### RegExpLiteral<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface RegExpLiteral <: Literal {
@@ -136,7 +189,7 @@ The `regex` property allows regexes to be represented in environments that donâ€
 support certain flags such as `y` or `u`. In environments that don't support
 these flags `value` will be `null` as the regex can't be represented natively.
 
-### Programs<sup>![ES5/ES2009][icon-es5]</sup>
+### Programs<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface Program <: Node {
@@ -147,7 +200,7 @@ interface Program <: Node {
 
 A complete program source tree.
 
-### Functions<sup>![ES5/ES2009][icon-es5]</sup>
+### Functions<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface Function <: Node {
@@ -159,7 +212,7 @@ interface Function <: Node {
 
 A function [declaration](#functiondeclaration) or [expression](#functionexpression).
 
-### Statements<sup>![ES5/ES2009][icon-es5]</sup>
+### Statements<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface Statement <: Node { }
@@ -167,7 +220,7 @@ interface Statement <: Node { }
 
 Any statement.
 
-#### ExpressionStatement<sup>![ES5/ES2009][icon-es5]</sup>
+#### ExpressionStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface ExpressionStatement <: Statement {
@@ -178,7 +231,7 @@ interface ExpressionStatement <: Statement {
 
 An expression statement, i.e., a statement consisting of a single expression.
 
-#### Directive<sup>![ES5/ES2009][icon-es5]</sup>
+#### Directive<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface Directive <: Node {
@@ -191,7 +244,7 @@ interface Directive <: Node {
 A directive from the directive prologue of a script or function.
 The `directive` property is the raw string source of the directive without quotes.
 
-#### BlockStatement<sup>![ES5/ES2009][icon-es5]</sup>
+#### BlockStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface BlockStatement <: Statement {
@@ -202,7 +255,7 @@ interface BlockStatement <: Statement {
 
 A block statement, i.e., a sequence of statements surrounded by braces.
 
-#### FunctionBody<sup>![ES5/ES2009][icon-es5]</sup>
+#### FunctionBody<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface FunctionBody <: BlockStatement {
@@ -212,7 +265,7 @@ interface FunctionBody <: BlockStatement {
 
 The body of a function, which is a block statement that may begin with directives.
 
-#### EmptyStatement<sup>![ES5/ES2009][icon-es5]</sup>
+#### EmptyStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface EmptyStatement <: Statement {
@@ -222,7 +275,7 @@ interface EmptyStatement <: Statement {
 
 An empty statement, i.e., a solitary semicolon.
 
-#### DebuggerStatement<sup>![ES5/ES2009][icon-es5]</sup>
+#### DebuggerStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface DebuggerStatement <: Statement {
@@ -232,7 +285,7 @@ interface DebuggerStatement <: Statement {
 
 A `debugger` statement.
 
-#### WithStatement<sup>![ES5/ES2009][icon-es5]</sup>
+#### WithStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface WithStatement <: Statement {
@@ -244,9 +297,9 @@ interface WithStatement <: Statement {
 
 A `with` statement.
 
-#### Control flow<sup>![ES5/ES2009][icon-es5]</sup>
+#### Control flow<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
-##### ReturnStatement<sup>![ES5/ES2009][icon-es5]</sup>
+##### ReturnStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface ReturnStatement <: Statement {
@@ -257,7 +310,7 @@ interface ReturnStatement <: Statement {
 
 A `return` statement.
 
-##### LabeledStatement<sup>![ES5/ES2009][icon-es5]</sup>
+##### LabeledStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface LabeledStatement <: Statement {
@@ -269,7 +322,7 @@ interface LabeledStatement <: Statement {
 
 A labeled statement, i.e., a statement prefixed by a `break`/`continue` label.
 
-##### BreakStatement<sup>![ES5/ES2009][icon-es5]</sup>
+##### BreakStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface BreakStatement <: Statement {
@@ -280,7 +333,7 @@ interface BreakStatement <: Statement {
 
 A `break` statement.
 
-##### ContinueStatement<sup>![ES5/ES2009][icon-es5]</sup>
+##### ContinueStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface ContinueStatement <: Statement {
@@ -291,9 +344,9 @@ interface ContinueStatement <: Statement {
 
 A `continue` statement.
 
-#### Choice<sup>![ES5/ES2009][icon-es5]</sup>
+#### Choice<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
-##### IfStatement<sup>![ES5/ES2009][icon-es5]</sup>
+##### IfStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface IfStatement <: Statement {
@@ -306,7 +359,7 @@ interface IfStatement <: Statement {
 
 An `if` statement.
 
-##### SwitchStatement<sup>![ES5/ES2009][icon-es5]</sup>
+##### SwitchStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface SwitchStatement <: Statement {
@@ -318,7 +371,7 @@ interface SwitchStatement <: Statement {
 
 A `switch` statement.
 
-###### SwitchCase<sup>![ES5/ES2009][icon-es5]</sup>
+###### SwitchCase<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface SwitchCase <: Node {
@@ -330,9 +383,9 @@ interface SwitchCase <: Node {
 
 A `case` (if `test` is an `Expression`) or `default` (if `test === null`) clause in the body of a `switch` statement.
 
-#### Exceptions<sup>![ES5/ES2009][icon-es5]</sup>
+#### Exceptions<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
-##### ThrowStatement<sup>![ES5/ES2009][icon-es5]</sup>
+##### ThrowStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface ThrowStatement <: Statement {
@@ -343,7 +396,7 @@ interface ThrowStatement <: Statement {
 
 A `throw` statement.
 
-##### TryStatement<sup>![ES5/ES2009][icon-es5]</sup>
+##### TryStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface TryStatement <: Statement {
@@ -356,7 +409,7 @@ interface TryStatement <: Statement {
 
 A `try` statement. If `handler` is `null` then `finalizer` must be a `BlockStatement`.
 
-###### CatchClause<sup>![ES5/ES2009][icon-es5]</sup>
+###### CatchClause<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface CatchClause <: Node {
@@ -368,9 +421,9 @@ interface CatchClause <: Node {
 
 A `catch` clause following a `try` block.
 
-#### Loops<sup>![ES5/ES2009][icon-es5]</sup>
+#### Loops<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
-##### WhileStatement<sup>![ES5/ES2009][icon-es5]</sup>
+##### WhileStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface WhileStatement <: Statement {
@@ -382,7 +435,7 @@ interface WhileStatement <: Statement {
 
 A `while` statement.
 
-##### DoWhileStatement<sup>![ES5/ES2009][icon-es5]</sup>
+##### DoWhileStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface DoWhileStatement <: Statement {
@@ -394,7 +447,7 @@ interface DoWhileStatement <: Statement {
 
 A `do`/`while` statement.
 
-##### ForStatement<sup>![ES5/ES2009][icon-es5]</sup>
+##### ForStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface ForStatement <: Statement {
@@ -408,7 +461,7 @@ interface ForStatement <: Statement {
 
 A `for` statement.
 
-##### ForInStatement<sup>![ES5/ES2009][icon-es5]</sup>
+##### ForInStatement<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface ForInStatement <: Statement {
@@ -421,7 +474,7 @@ interface ForInStatement <: Statement {
 
 A `for`/`in` statement.
 
-### Declarations<sup>![ES5/ES2009][icon-es5]</sup>
+### Declarations<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface Declaration <: Statement { }
@@ -429,7 +482,7 @@ interface Declaration <: Statement { }
 
 Any declaration node. Note that declarations are considered statements; this is because declarations can appear in any statement context.
 
-#### FunctionDeclaration<sup>![ES5/ES2009][icon-es5]</sup>
+#### FunctionDeclaration<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface FunctionDeclaration <: Function, Declaration {
@@ -440,7 +493,7 @@ interface FunctionDeclaration <: Function, Declaration {
 
 A function declaration. Note that unlike in the parent interface `Function`, the `id` cannot be `null`.
 
-#### VariableDeclaration<sup>![ES5/ES2009][icon-es5]</sup>
+#### VariableDeclaration<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface VariableDeclaration <: Declaration {
@@ -452,7 +505,7 @@ interface VariableDeclaration <: Declaration {
 
 A variable declaration.
 
-##### VariableDeclarator<sup>![ES5/ES2009][icon-es5]</sup>
+##### VariableDeclarator<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface VariableDeclarator <: Node {
@@ -464,7 +517,7 @@ interface VariableDeclarator <: Node {
 
 A variable declarator.
 
-### Expressions<sup>![ES5/ES2009][icon-es5]</sup>
+### Expressions<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface Expression <: Node { }
@@ -472,7 +525,7 @@ interface Expression <: Node { }
 
 Any expression node. Since the left-hand side of an assignment may be any expression in general, an expression can also be a pattern.
 
-#### ThisExpression<sup>![ES5/ES2009][icon-es5]</sup>
+#### ThisExpression<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface ThisExpression <: Expression {
@@ -482,7 +535,7 @@ interface ThisExpression <: Expression {
 
 A `this` expression.
 
-#### ArrayExpression<sup>![ES5/ES2009][icon-es5]</sup>
+#### ArrayExpression<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface ArrayExpression <: Expression {
@@ -493,7 +546,7 @@ interface ArrayExpression <: Expression {
 
 An array expression.
 
-#### ObjectExpression<sup>![ES5/ES2009][icon-es5]</sup>
+#### ObjectExpression<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface ObjectExpression <: Expression {
@@ -504,7 +557,7 @@ interface ObjectExpression <: Expression {
 
 An object expression.
 
-##### Property<sup>![ES5/ES2009][icon-es5]</sup>
+##### Property<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface Property <: Node {
@@ -517,7 +570,7 @@ interface Property <: Node {
 
 A literal property in an object expression can have either a string or number as its `value`. Ordinary property initializers have a `kind` value `"init"`; getters and setters have the kind values `"get"` and `"set"`, respectively.
 
-#### FunctionExpression<sup>![ES5/ES2009][icon-es5]</sup>
+#### FunctionExpression<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface FunctionExpression <: Function, Expression {
@@ -527,9 +580,9 @@ interface FunctionExpression <: Function, Expression {
 
 A `function` expression.
 
-#### Unary operations<sup>![ES5/ES2009][icon-es5]</sup>
+#### Unary operations<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
-##### UnaryExpression<sup>![ES5/ES2009][icon-es5]</sup>
+##### UnaryExpression<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface UnaryExpression <: Expression {
@@ -542,7 +595,7 @@ interface UnaryExpression <: Expression {
 
 A unary operator expression.
 
-###### UnaryOperator<sup>![ES5/ES2009][icon-es5]</sup>
+###### UnaryOperator<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 enum UnaryOperator {
@@ -552,7 +605,7 @@ enum UnaryOperator {
 
 A unary operator token.
 
-##### UpdateExpression<sup>![ES5/ES2009][icon-es5]</sup>
+##### UpdateExpression<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface UpdateExpression <: Expression {
@@ -565,7 +618,7 @@ interface UpdateExpression <: Expression {
 
 An update (increment or decrement) operator expression.
 
-###### UpdateOperator<sup>![ES5/ES2009][icon-es5]</sup>
+###### UpdateOperator<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 enum UpdateOperator {
@@ -575,9 +628,9 @@ enum UpdateOperator {
 
 An update (increment or decrement) operator token.
 
-#### Binary operations<sup>![ES5/ES2009][icon-es5]</sup>
+#### Binary operations<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
-##### BinaryExpression<sup>![ES5/ES2009][icon-es5]</sup>
+##### BinaryExpression<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface BinaryExpression <: Expression {
@@ -590,7 +643,7 @@ interface BinaryExpression <: Expression {
 
 A binary operator expression.
 
-###### BinaryOperator<sup>![ES5/ES2009][icon-es5]</sup>
+###### BinaryOperator<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 enum BinaryOperator {
@@ -605,7 +658,7 @@ enum BinaryOperator {
 
 A binary operator token.
 
-##### AssignmentExpression<sup>![ES5/ES2009][icon-es5]</sup>
+##### AssignmentExpression<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface AssignmentExpression <: Expression {
@@ -618,7 +671,7 @@ interface AssignmentExpression <: Expression {
 
 An assignment operator expression.
 
-###### AssignmentOperator<sup>![ES5/ES2009][icon-es5]</sup>
+###### AssignmentOperator<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 enum AssignmentOperator {
@@ -630,7 +683,7 @@ enum AssignmentOperator {
 
 An assignment operator token.
 
-##### LogicalExpression<sup>![ES5/ES2009][icon-es5]</sup>
+##### LogicalExpression<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface LogicalExpression <: Expression {
@@ -643,7 +696,7 @@ interface LogicalExpression <: Expression {
 
 A logical operator expression.
 
-###### LogicalOperator<sup>![ES5/ES2009][icon-es5]</sup>
+###### LogicalOperator<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 enum LogicalOperator {
@@ -653,7 +706,7 @@ enum LogicalOperator {
 
 A logical operator token.
 
-##### MemberExpression<sup>![ES5/ES2009][icon-es5]</sup>
+##### MemberExpression<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface MemberExpression <: Expression, Pattern {
@@ -666,7 +719,7 @@ interface MemberExpression <: Expression, Pattern {
 
 A member expression. If `computed` is `true`, the node corresponds to a computed (`a[b]`) member expression and `property` is an `Expression`. If `computed` is `false`, the node corresponds to a static (`a.b`) member expression and `property` is an `Identifier`.
 
-#### ConditionalExpression<sup>![ES5/ES2009][icon-es5]</sup>
+#### ConditionalExpression<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface ConditionalExpression <: Expression {
@@ -679,7 +732,7 @@ interface ConditionalExpression <: Expression {
 
 A conditional expression, i.e., a ternary `?`/`:` expression.
 
-#### CallExpression<sup>![ES5/ES2009][icon-es5]</sup>
+#### CallExpression<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface CallExpression <: Expression {
@@ -691,7 +744,7 @@ interface CallExpression <: Expression {
 
 A function or method call expression.
 
-#### NewExpression<sup>![ES5/ES2009][icon-es5]</sup>
+#### NewExpression<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface NewExpression <: Expression {
@@ -703,7 +756,7 @@ interface NewExpression <: Expression {
 
 A `new` expression.
 
-#### SequenceExpression<sup>![ES5/ES2009][icon-es5]</sup>
+#### SequenceExpression<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 ```js
 interface SequenceExpression <: Expression {
@@ -714,7 +767,7 @@ interface SequenceExpression <: Expression {
 
 A sequence expression, i.e., a comma-separated sequence of expressions.
 
-### Patterns<sup>![ES5/ES2009][icon-es5]</sup>
+### Patterns<sup><img alt="ES5/ES2009" src="./icon-es5-es2009-40.png" height="40" width="40"></sup>
 
 Destructuring binding and assignment are not part of ES5, but all binding positions accept `Pattern` to allow for destructuring in ES6. Nevertheless, for ES5, the only `Pattern` subtype is [`Identifier`](#identifier).
 
@@ -723,52 +776,10 @@ interface Pattern <: Node { }
 ```
 
 
-## ES6 / ES2015
-<!-- toc -->
+## ES6 / ES2015 AST node types
 
-- [Programs](#programs)
-- [Functions](#functions)
-- [Statements](#statements)
-  * [ForOfStatement](#forofstatement)
-- [Declarations](#declarations)
-  * [VariableDeclaration](#variabledeclaration)
-- [Expressions](#expressions)
-  * [ArrowFunctionExpression](#arrowfunctionexpression)
-  * [YieldExpression](#yieldexpression)
-- [Template Literals](#template-literals)
-  * [TemplateLiteral](#templateliteral)
-  * [TaggedTemplateExpression](#taggedtemplateexpression)
-  * [TemplateElement](#templateelement)
-- [Patterns](#patterns)
-  * [ObjectPattern](#objectpattern)
-  * [ArrayPattern](#arraypattern)
-  * [RestElement](#restelement)
-  * [AssignmentPattern](#assignmentpattern)
-- [Classes](#classes)
-  * [ClassBody](#classbody)
-  * [MethodDefinition](#methoddefinition)
-  * [ClassDeclaration](#classdeclaration)
-  * [ClassExpression](#classexpression)
-  * [MetaProperty](#metaproperty)
-- [Modules](#modules)
-  * [ModuleDeclaration](#moduledeclaration)
-  * [ModuleSpecifier](#modulespecifier)
-  * [Imports](#imports)
-    + [ImportDeclaration](#importdeclaration)
-    + [ImportSpecifier](#importspecifier)
-    + [ImportDefaultSpecifier](#importdefaultspecifier)
-    + [ImportNamespaceSpecifier](#importnamespacespecifier)
-  * [Exports](#exports)
-    + [ExportNamedDeclaration](#exportnameddeclaration)
-    + [ExportSpecifier](#exportspecifier)
-    + [ExportDefaultDeclaration](#exportdefaultdeclaration)
-    + [ExportAllDeclaration](#exportalldeclaration)
 
-<!-- tocstop -->
-
-<!-- tocend -->
-
-### Programs<sup>![ES5/ES2009][icon-es6]</sup>
+### Programs<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 extend interface Program {
@@ -779,7 +790,7 @@ extend interface Program {
 
 Parsers must specify `sourceType` as `"module"` if the source has been parsed as an ES6 module. Otherwise, `sourceType` must be `"script"`.
 
-### Functions<sup>![ES5/ES2009][icon-es6]</sup>
+### Functions<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 extend interface Function {
@@ -787,9 +798,9 @@ extend interface Function {
 }
 ```
 
-### Statements<sup>![ES5/ES2009][icon-es6]</sup>
+### Statements<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
-#### ForOfStatement<sup>![ES5/ES2009][icon-es6]</sup>
+#### ForOfStatement<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ForOfStatement <: ForInStatement {
@@ -797,9 +808,9 @@ interface ForOfStatement <: ForInStatement {
 }
 ```
 
-### Declarations<sup>![ES5/ES2009][icon-es6]</sup>
+### Declarations<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
-#### VariableDeclaration<sup>![ES5/ES2009][icon-es6]</sup>
+#### VariableDeclaration<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 extend interface VariableDeclaration {
@@ -807,7 +818,7 @@ extend interface VariableDeclaration {
 }
 ```
 
-### Expressions<sup>![ES5/ES2009][icon-es6]</sup>
+### Expressions<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface Super <: Node {
@@ -861,7 +872,7 @@ extend interface Property {
 }
 ```
 
-#### ArrowFunctionExpression<sup>![ES5/ES2009][icon-es6]</sup>
+#### ArrowFunctionExpression<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ArrowFunctionExpression <: Function, Expression {
@@ -873,7 +884,7 @@ interface ArrowFunctionExpression <: Function, Expression {
 
 A fat arrow function expression, e.g., `let foo = (bar) => { /* body */ }`.
 
-#### YieldExpression<sup>![ES5/ES2009][icon-es6]</sup>
+#### YieldExpression<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface YieldExpression <: Expression {
@@ -885,9 +896,9 @@ interface YieldExpression <: Expression {
 
 A `yield` expression.
 
-### Template Literals<sup>![ES5/ES2009][icon-es6]</sup>
+### Template Literals<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
-#### TemplateLiteral<sup>![ES5/ES2009][icon-es6]</sup>
+#### TemplateLiteral<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface TemplateLiteral <: Expression {
@@ -897,7 +908,7 @@ interface TemplateLiteral <: Expression {
 }
 ```
 
-#### TaggedTemplateExpression<sup>![ES5/ES2009][icon-es6]</sup>
+#### TaggedTemplateExpression<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface TaggedTemplateExpression <: Expression {
@@ -907,7 +918,7 @@ interface TaggedTemplateExpression <: Expression {
 }
 ```
 
-#### TemplateElement<sup>![ES5/ES2009][icon-es6]</sup>
+#### TemplateElement<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface TemplateElement <: Node {
@@ -920,9 +931,9 @@ interface TemplateElement <: Node {
 }
 ```
 
-### Patterns<sup>![ES5/ES2009][icon-es6]</sup>
+### Patterns<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
-#### ObjectPattern<sup>![ES5/ES2009][icon-es6]</sup>
+#### ObjectPattern<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface AssignmentProperty <: Property {
@@ -938,7 +949,7 @@ interface ObjectPattern <: Pattern {
 }
 ```
 
-#### ArrayPattern<sup>![ES5/ES2009][icon-es6]</sup>
+#### ArrayPattern<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ArrayPattern <: Pattern {
@@ -947,7 +958,7 @@ interface ArrayPattern <: Pattern {
 }
 ```
 
-#### RestElement<sup>![ES5/ES2009][icon-es6]</sup>
+#### RestElement<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface RestElement <: Pattern {
@@ -956,7 +967,7 @@ interface RestElement <: Pattern {
 }
 ```
 
-#### AssignmentPattern<sup>![ES5/ES2009][icon-es6]</sup>
+#### AssignmentPattern<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface AssignmentPattern <: Pattern {
@@ -966,7 +977,7 @@ interface AssignmentPattern <: Pattern {
 }
 ```
 
-### Classes<sup>![ES5/ES2009][icon-es6]</sup>
+### Classes<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface Class <: Node {
@@ -976,7 +987,7 @@ interface Class <: Node {
 }
 ```
 
-#### ClassBody<sup>![ES5/ES2009][icon-es6]</sup>
+#### ClassBody<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ClassBody <: Node {
@@ -985,7 +996,7 @@ interface ClassBody <: Node {
 }
 ```
 
-#### MethodDefinition<sup>![ES5/ES2009][icon-es6]</sup>
+#### MethodDefinition<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface MethodDefinition <: Node {
@@ -998,7 +1009,7 @@ interface MethodDefinition <: Node {
 }
 ```
 
-#### ClassDeclaration<sup>![ES5/ES2009][icon-es6]</sup>
+#### ClassDeclaration<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ClassDeclaration <: Class, Declaration {
@@ -1007,7 +1018,7 @@ interface ClassDeclaration <: Class, Declaration {
 }
 ```
 
-#### ClassExpression<sup>![ES5/ES2009][icon-es6]</sup>
+#### ClassExpression<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ClassExpression <: Class, Expression {
@@ -1015,7 +1026,7 @@ interface ClassExpression <: Class, Expression {
 }
 ```
 
-#### MetaProperty<sup>![ES5/ES2009][icon-es6]</sup>
+#### MetaProperty<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface MetaProperty <: Expression {
@@ -1025,9 +1036,9 @@ interface MetaProperty <: Expression {
 }
 ```
 
-### Modules<sup>![ES5/ES2009][icon-es6]</sup>
+### Modules<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
-#### ModuleDeclaration<sup>![ES5/ES2009][icon-es6]</sup>
+#### ModuleDeclaration<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ModuleDeclaration <: Node { }
@@ -1035,7 +1046,7 @@ interface ModuleDeclaration <: Node { }
 
 A module `import` or `export` declaration.
 
-#### ModuleSpecifier<sup>![ES5/ES2009][icon-es6]</sup>
+#### ModuleSpecifier<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ModuleSpecifier <: Node {
@@ -1045,9 +1056,9 @@ interface ModuleSpecifier <: Node {
 
 A specifier in an import or export declaration.
 
-#### Imports<sup>![ES5/ES2009][icon-es6]</sup>
+#### Imports<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
-##### ImportDeclaration<sup>![ES5/ES2009][icon-es6]</sup>
+##### ImportDeclaration<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ImportDeclaration <: ModuleDeclaration {
@@ -1059,7 +1070,7 @@ interface ImportDeclaration <: ModuleDeclaration {
 
 An import declaration, e.g., `import foo from "mod";`.
 
-##### ImportSpecifier<sup>![ES5/ES2009][icon-es6]</sup>
+##### ImportSpecifier<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ImportSpecifier <: ModuleSpecifier {
@@ -1070,7 +1081,7 @@ interface ImportSpecifier <: ModuleSpecifier {
 
 An imported variable binding, e.g., `{foo}` in `import {foo} from "mod"` or `{foo as bar}` in `import {foo as bar} from "mod"`. The `imported` field refers to the name of the export imported from the module. The `local` field refers to the binding imported into the local module scope. If it is a basic named import, such as in `import {foo} from "mod"`, both `imported` and `local` are equivalent `Identifier` nodes; in this case an `Identifier` node representing `foo`. If it is an aliased import, such as in `import {foo as bar} from "mod"`, the `imported` field is an `Identifier` node representing `foo`, and the `local` field is an `Identifier` node representing `bar`.
 
-##### ImportDefaultSpecifier<sup>![ES5/ES2009][icon-es6]</sup>
+##### ImportDefaultSpecifier<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ImportDefaultSpecifier <: ModuleSpecifier {
@@ -1080,7 +1091,7 @@ interface ImportDefaultSpecifier <: ModuleSpecifier {
 
 A default import specifier, e.g., `foo` in `import foo from "mod.js"`.
 
-##### ImportNamespaceSpecifier<sup>![ES5/ES2009][icon-es6]</sup>
+##### ImportNamespaceSpecifier<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ImportNamespaceSpecifier <: ModuleSpecifier {
@@ -1090,9 +1101,9 @@ interface ImportNamespaceSpecifier <: ModuleSpecifier {
 
 A namespace import specifier, e.g., `* as foo` in `import * as foo from "mod.js"`.
 
-#### Exports<sup>![ES5/ES2009][icon-es6]</sup>
+#### Exports<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
-##### ExportNamedDeclaration<sup>![ES5/ES2009][icon-es6]</sup>
+##### ExportNamedDeclaration<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ExportNamedDeclaration <: ModuleDeclaration {
@@ -1107,7 +1118,7 @@ An export named declaration, e.g., `export {foo, bar};`, `export {foo} from "mod
 
 _Note: Having `declaration` populated with non-empty `specifiers` or non-null `source` results in an invalid state._
 
-##### ExportSpecifier<sup>![ES5/ES2009][icon-es6]</sup>
+##### ExportSpecifier<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ExportSpecifier <: ModuleSpecifier {
@@ -1118,7 +1129,7 @@ interface ExportSpecifier <: ModuleSpecifier {
 
 An exported variable binding, e.g., `{foo}` in `export {foo}` or `{bar as foo}` in `export {bar as foo}`. The `exported` field refers to the name exported in the module. The `local` field refers to the binding into the local module scope. If it is a basic named export, such as in `export {foo}`, both `exported` and `local` are equivalent `Identifier` nodes; in this case an `Identifier` node representing `foo`. If it is an aliased export, such as in `export {bar as foo}`, the `exported` field is an `Identifier` node representing `foo`, and the `local` field is an `Identifier` node representing `bar`.
 
-##### ExportDefaultDeclaration<sup>![ES5/ES2009][icon-es6]</sup>
+##### ExportDefaultDeclaration<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ExportDefaultDeclaration <: ModuleDeclaration {
@@ -1129,7 +1140,7 @@ interface ExportDefaultDeclaration <: ModuleDeclaration {
 
 An export default declaration, e.g., `export default function () {};` or `export default 1;`.
 
-##### ExportAllDeclaration<sup>![ES5/ES2009][icon-es6]</sup>
+##### ExportAllDeclaration<sup><img alt="ES6/2015" src="icon-es6-es2015-40.png" height="40" width="40"></sup>
 
 ```js
 interface ExportAllDeclaration <: ModuleDeclaration {
@@ -1140,49 +1151,28 @@ interface ExportAllDeclaration <: ModuleDeclaration {
 
 An export batch declaration, e.g., `export * from "mod";`.
 
-## ES7 / ES2016
+## ES7 / ES2016 node types
 
-This document specifies the extensions to the core ESTree AST types to support the ES2016 grammar.
 
-<!-- toc -->
 
-- [BinaryOperator](#binaryoperatores7es2016icon-es7)
-- [AssignmentOperator](#assignmentoperatores7es2016icon-es7)
-
-<!-- tocstop -->
-
-<!-- tocend -->
-
-### BinaryOperator<sup>![ES7/ES2016][icon-es7]</sup>
+### BinaryOperator<sup><img alt="ES7/ES2016" src="./icon-es7-es2016-40.png" height="40" width="40"></sup>
 ```js
 extend enum BinaryOperator {
     "**"
 }
 ```
 
-### AssignmentOperator<sup>![ES7/ES2016][icon-es7]</sup>
+### AssignmentOperator<sup><img alt="ES7/ES2016" src="./icon-es7-es2016-40.png" height="40" width="40"></sup>
 ```js
 extend enum AssignmentOperator {
     "**="
 }
 ```
 
-## ES8 / ES2017
+## ES8 / ES2017 AST node types
 
 
-
-<!-- toc -->
-
-- [Function](#function)
-- [AwaitExpression](#awaitexpression)
-
-<!-- tocstop -->
-
-<!-- tocend -->
-
-This document specifies the extensions to the core ESTree AST types to support the ES2017 grammar.
-
-### Function<sup>![ES8/ES2017][icon-es8]</sup>
+### Function<sup><img alt="ES8/ES2017" src="./icon-es8-es2017-40.png" height="40" width="40"></sup>
 
 ```js
 extend interface Function {
@@ -1190,7 +1180,7 @@ extend interface Function {
 }
 ```
 
-### AwaitExpression<sup>![ES8/ES2017][icon-es8]</sup>
+### AwaitExpression<sup><img alt="ES8/ES2017" src="./icon-es8-es2017-40.png" height="40" width="40"></sup>
 
 ```js
 interface AwaitExpression <: Expression {
