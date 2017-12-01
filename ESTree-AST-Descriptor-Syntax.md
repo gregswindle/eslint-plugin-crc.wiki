@@ -1,6 +1,4 @@
-## ES5 <img alt="ES5 / ES2009" src="./icon-es5-es2009-40.png" aligh="right">
-
-### Table of contents
+## ES5 table of contents
 
 <!-- toc -->
 
