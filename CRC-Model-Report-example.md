@@ -53,15 +53,18 @@ console.log(`${shape.name} has
 
 ```js
 /**
- * A plane figure with four equal straight sides and four right angles.
+ * A plane figure with four equal straight sides and four right 
+ * angles.
  *
  * @property {number} area - The extent of a two-dimensional figure
  * or shape, or planar lamina, in the plane.
  * @property {string=Square} name - The geometric `object`'s name.
  * @example
  * let shape = new Square(5)
- * console.log(`${shape.name} is ${shape.height} high and ${shape.width}
- * wide with an area of ${shape.area}.`)
+ * console.log(`${shape.name} has 
+ *   a height ${shape.height} and 
+ *   a width of ${shape.width}, 
+ *   for an area of ${shape.area}.`)
  * @extends Polygon
  */
 class Square extends Polygon {
