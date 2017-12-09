@@ -35,8 +35,15 @@
 
 ```js
 let shape = new Square(5)
-console.log(`${shape.name} has a height ${shape.height} and a width of ${shape.width}, for an area of ${shape.area}.`)
-# => Square has a height 5 and a width of 5, for an area of 25.
+console.log(`${shape.name} has 
+  a height ${shape.height} and 
+  a width of ${shape.width}, 
+  for an area of ${shape.area}.`)
+// => 
+// Square has 
+//  a height 5 and 
+//  a width of 5, 
+//  for an area of 25.
 ```
 
 </blockquote>
