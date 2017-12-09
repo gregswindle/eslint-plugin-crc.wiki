@@ -30,15 +30,13 @@
         <details>
           <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle" align="top"> Details...</summary>
             <dl>
-            <dt><strong>References</strong></dt>
-            <dd><blockquote>TODO: add references.</blockquote></dd>
             <dt><strong>Example</dt>
             <dd><blockquote>
 
 ```js
-const square = new Square(2)
-console.log(square.area)
-// => 4
+let shape = new Square(5)
+console.log(`${shape.name} has a height ${shape.height} and a width of ${shape.width}, for an area of ${shape.area}.`)
+# => Square has a height 5 and a width of 5, for an area of 25.
 ```
 
 </blockquote>
@@ -53,16 +51,20 @@ console.log(square.area)
  * @property {number} area - The extent of a two-dimensional figure or shape,
  * or planar lamina, in the plane.
  * @property {string=Square} name - The geometric `object`'s name.
+ * @example
+ * let shape = new Square(5)
+ * console.log(`${shape.name} is ${shape.height} high and ${shape.width}
+ * wide with an area of ${shape.area}.`)
  * @extends Polygon
  */
 class Square extends Polygon {
   /**
     * Call the parent class's constructor with lengths
     * provided for the Polygon's width and height.
-    * @param {number} length - The length of all sides.
+    * @param {!number=0} length - The length of all sides.
     * @constructor
     */
-  constructor(length) {
+  constructor(length = 0) {
     super(length, length)
     this.name = 'Square'
   }
@@ -73,12 +75,21 @@ class Square extends Polygon {
 
   set area(value) {
     this.height = this.width = Math.sqrt(value)
-    this.area = value
   }
 }
+
+module.exports = Square
 ```
 
 </blockquote></dd>
+            <dt><strong>References</strong></dt>
+            <dd>
+              <blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+            <ol>
+              <li>TODO: reference one.</li>
+              <li>TODO: reference two.</li>
+              <li>TODO: reference one.</li>
+           </ol></blockquote></dd>
             </dl>
         </details>
       </td>
