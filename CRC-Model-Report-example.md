@@ -9,7 +9,7 @@
     <tr valign="top" align="left">
       <th colspan="2"><h3><tt>
           class Square extends Polygon
-        </tt></h3>
+        </tt></h3><blockquote>A plane figure with four equal straight sides and four right angles.</blockquote>
        </th>
     </tr>
     <tr valign="top" align="left">
@@ -21,7 +21,7 @@
     <tr valign="top" align="left" width="100%">
       <td bgcolor="#fcfcfc" colspan="2">
         <details>
-          <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle" align="top"> Toggle here for details.</summary>
+          <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle" align="top"> View details...</summary>
             <dl>
             <dt><strong>Description</strong></dt>
             <blockquote>
