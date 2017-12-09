@@ -30,17 +30,55 @@
         <details>
           <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle" align="top"> Details...</summary>
             <dl>
-            <dt><strong>Description</strong></dt>
-            <blockquote>
-            <dd><dfn>Represents a plane figure with four equal straight sides and four right angles.</dfn>
-            </blockquote>
-            </dd>
             <dt><strong>References</strong></dt>
-            <blockquote>
-            <dd>TODO: add references.</dd>
-            </blockquote>
-            <dt><strong>Source code</dt>
-            <dd><pre><code language="javascript">Square.prototype = new Polygon()</code></pre></dd>
+            <dd><blockquote>TODO: add references.</blockquote></dd>
+            <dt><strong>Example</dt>
+            <dd><blockquote>
+
+```js
+const square = new Square(2)
+console.log(square.area)
+// => 4
+```
+
+</blockquote>
+</dd>
+            <dt><strong>Source code</strong></dt>
+            <dd><blockquote>
+
+```js
+/**
+ * A plane figure with four equal straight sides and four right angles.
+ *
+ * @property {number} area - The extent of a two-dimensional figure or shape,
+ * or planar lamina, in the plane.
+ * @property {string=Square} name - The geometric `object`'s name.
+ * @extends Polygon
+ */
+class Square extends Polygon {
+  /**
+    * Call the parent class's constructor with lengths
+    * provided for the Polygon's width and height.
+    * @param {number} length - The length of all sides.
+    * @constructor
+    */
+  constructor(length) {
+    super(length, length)
+    this.name = 'Square'
+  }
+
+  get area() {
+    return this.height * this.width
+  }
+
+  set area(value) {
+    this.height = this.width = Math.sqrt(value)
+    this.area = value
+  }
+}
+```
+
+</blockquote></dd>
             </dl>
         </details>
       </td>
