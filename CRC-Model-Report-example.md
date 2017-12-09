@@ -8,7 +8,7 @@
   <thead>
     <tr valign="top" align="left">
       <th colspan="2"><h3><tt>
-          class Square extends Polygon
+          class Square<sup>:<a href="Polygon">Polygon</a></sup>
         </tt></h3><blockquote>A plane figure with four equal straight sides and four right angles.</blockquote>
        </th>
     </tr>
