@@ -55,8 +55,8 @@ console.log(`${shape.name} has
 /**
  * A plane figure with four equal straight sides and four right angles.
  *
- * @property {number} area - The extent of a two-dimensional figure or shape,
- * or planar lamina, in the plane.
+ * @property {number} area - The extent of a two-dimensional figure
+ * or shape, or planar lamina, in the plane.
  * @property {string=Square} name - The geometric `object`'s name.
  * @example
  * let shape = new Square(5)
