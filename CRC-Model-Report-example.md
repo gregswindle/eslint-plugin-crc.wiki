@@ -1,5 +1,5 @@
 # CRC Model results
-> 0 problems</span> - Generated on Thu Nov 23 2017 00:14:31 GMT-0600 (CST).
+> Object count: 1. Generated on 2017-12-09T05:53:29.137Z.
 
  <!-- 0 problems -->
 
@@ -8,7 +8,7 @@
   <thead>
     <tr valign="top" align="left">
       <th colspan="2"><h3><tt>
-          Square extends Polygon
+          class Square extends Polygon
         </tt></h3>
        </th>
     </tr>
