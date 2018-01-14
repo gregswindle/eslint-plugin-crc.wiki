@@ -100,6 +100,12 @@ module.exports = Square
               <li>TODO: reference two.</li>
               <li>TODO: reference one.</li>
            </ol></blockquote></dd>
+           <dt><strong>Path</strong></dt>
+           <dd>
+            <blockquote>
+              /path/to/eslint-plugin-crc/tests/fixtures/crc/class-declaration/polygon.js
+            </blockquote>
+           </dd>
             </dl>
         </details>
       </td>
