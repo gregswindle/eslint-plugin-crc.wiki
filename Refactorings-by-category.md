@@ -4,117 +4,150 @@
 
 <!-- toc -->
 
-1. [GOF Patterns](#gof-patterns)
-    1. [Form Template Method](#form-template-method)
-    1. [Replace Type Code with State/Strategy](#replace-type-code-with-statestrategy)
-1. [Associations](#associations)
-    1. [Change Bidirectional Association to Unidirectional](#change-bidirectional-association-to-unidirectional)
-    1. [Change Reference to Value](#change-reference-to-value)
-    1. [Change Unidirectional Association to Bidirectional](#change-unidirectional-association-to-bidirectional)
-    1. [Change Value to Reference](#change-value-to-reference)
-    1. [Duplicate Observed Data](#duplicate-observed-data)
-    1. [Extract Class](#extract-class)
-    1. [Inline Class](#inline-class)
-    1. [Replace Delegation With Hierarchy](#replace-delegation-with-hierarchy)
-    1. [Replace Delegation with Inheritance](#replace-delegation-with-inheritance)
-    1. [Replace Inheritance with Delegation](#replace-inheritance-with-delegation)
-    1. [Replace Method with Method Object](#replace-method-with-method-object)
-1. [Class extraction](#class-extraction)
-    1. [Extract Class](#extract-class-1)
-    1. [Extract Interface](#extract-interface)
-    1. [Extract Module](#extract-module)
-    1. [Extract Subclass](#extract-subclass)
-    1. [Extract Superclass](#extract-superclass)
-    1. [Introduce Parameter Object](#introduce-parameter-object)
-1. [Composing methods](#composing-methods)
-    1. [Extract Method](#extract-method)
-    1. [Extract Surrounding Method](#extract-surrounding-method)
-    1. [Inline Method](#inline-method)
-    1. [Move Eval from Runtime to Parse Time](#move-eval-from-runtime-to-parse-time)
-    1. [Replace Loop with Collection Closure Method](#replace-loop-with-collection-closure-method)
-    1. [Substitute Algorithm](#substitute-algorithm)
-1. [Conditionals](#conditionals)
-    1. [Consolidate Conditional Expression](#consolidate-conditional-expression)
-    1. [Decompose Conditional](#decompose-conditional)
-    1. [Consolidate Duplicate Conditional Fragments](#consolidate-duplicate-conditional-fragments)
-    1. [Introduce Assertion](#introduce-assertion)
-    1. [Recompose Conditional](#recompose-conditional)
-    1. [Replace Nested Conditional with Guard Clauses](#replace-nested-conditional-with-guard-clauses)
-1. [Defining methods](#defining-methods)
-    1. [Dynamic Method Definition](#dynamic-method-definition)
-    1. [Introduce Class Annotation](#introduce-class-annotation)
-    1. [Isolate Dynamic Receptor](#isolate-dynamic-receptor)
-    1. [Remove Unused Default Parameter](#remove-unused-default-parameter)
-    1. [Replace Dynamic Receptor with Dynamic Method Definition](#replace-dynamic-receptor-with-dynamic-method-definition)
-1. [Encapsulation](#encapsulation)
-    1. [Encapsulate Collection](#encapsulate-collection)
-    1. [Encapsulate Field](#encapsulate-field)
-    1. [Self Encapsulate Field](#self-encapsulate-field)
-    1. [Encapsulate Downcast](#encapsulate-downcast)
-    1. [Hide Delegate](#hide-delegate)
-    1. [Hide Method](#hide-method)
-    1. [Preserve Whole Object](#preserve-whole-object)
-    1. [Remove Setting Method](#remove-setting-method)
-1. [Errors](#errors)
-    1. [Replace Error Code with Exception](#replace-error-code-with-exception)
-    1. [Replace Exception with Test](#replace-exception-with-test)
-1. [Generic types](#generic-types)
-    1. [Replace Array with Object](#replace-array-with-object)
-    1. [Replace Data Value with Object](#replace-data-value-with-object)
-    1. [Replace Hash with Object](#replace-hash-with-object)
-    1. [Replace Magic Number with Symbolic Constant](#replace-magic-number-with-symbolic-constant)
-    1. [Replace Record with Data Class](#replace-record-with-data-class)
-1. [Inheritance](#inheritance)
-    1. [Collapse Hierarchy](#collapse-hierarchy)
-    1. [Pull Up Constructor Body](#pull-up-constructor-body)
-    1. [Pull Up Field](#pull-up-field)
-    1. [Pull Up Method](#pull-up-method)
-    1. [Push Down Field](#push-down-field)
-    1. [Push Down Method](#push-down-method)
-    1. [Replace Abstract Superclass with Module](#replace-abstract-superclass-with-module)
-    1. [Introduce Null Object](#introduce-null-object)
-    1. [Replace Conditional with Polymorphism](#replace-conditional-with-polymorphism)
-1. [Interfaces](#interfaces)
-    1. [Extract Interface](#extract-interface-1)
-    1. [Replace Constructor with Factory Method](#replace-constructor-with-factory-method)
-1. [Local variables](#local-variables)
-    1. [Extract Variable](#extract-variable)
-    1. [Inline Temp](#inline-temp)
-    1. [Remove Assignments to Parameters](#remove-assignments-to-parameters)
-    1. [Replace Method with Method Object](#replace-method-with-method-object-1)
-    1. [Replace Temp with Chain](#replace-temp-with-chain)
-    1. [Replace Temp with Query](#replace-temp-with-query)
-    1. [Split Temporary Variable](#split-temporary-variable)
-1. [Method calls](#method-calls)
-    1. [Add Parameter](#add-parameter)
-    1. [Introduce Expression Builder](#introduce-expression-builder)
-    1. [Introduce Named Parameter](#introduce-named-parameter)
-    1. [Parameterize Method](#parameterize-method)
-    1. [Remove Control Flag](#remove-control-flag)
-    1. [Remove Named Parameter](#remove-named-parameter)
-    1. [Remove Parameter](#remove-parameter)
-    1. [Rename Method](#rename-method)
-    1. [Replace Parameter with Explicit Methods](#replace-parameter-with-explicit-methods)
-    1. [Replace Parameter with Method](#replace-parameter-with-method)
-    1. [Separate Query from Modifier](#separate-query-from-modifier)
-1. [Moving features](#moving-features)
-    1. [Inline Module](#inline-module)
-    1. [Move Field](#move-field)
-    1. [Move Method](#move-method)
-    1. [Remove Middle Man](#remove-middle-man)
-1. [Organizing data](#organizing-data)
-    1. [Eagerly Initialized Attribute](#eagerly-initialized-attribute)
-    1. [Lazily Initialized Attribute](#lazily-initialized-attribute)
-    1. [Replace Subclass with Fields](#replace-subclass-with-fields)
-1. [Type codes](#type-codes)
-    1. [Replace Type Code with Class](#replace-type-code-with-class)
-    1. [Replace Type Code with Module Extension](#replace-type-code-with-module-extension)
-    1. [Replace Type Code With Polymorphism](#replace-type-code-with-polymorphism)
-    1. [Replace Type Code with Subclasses](#replace-type-code-with-subclasses)
-1. [Vendor libraries](#vendor-libraries)
-    1. [Introduce Foreign Method](#introduce-foreign-method)
-    1. [Introduce Local Extension](#introduce-local-extension)
-    1. [Introduce Gateway](#introduce-gateway)
+[**GOF Patterns**](#gof-patterns)
+
+  1. [Form Template Method](#form-template-method)
+  1. [Replace Type Code with State/Strategy](#replace-type-code-with-statestrategy)
+
+[**Associations**](#associations)
+
+  1. [Change Bidirectional Association to Unidirectional](#change-bidirectional-association-to-unidirectional)
+  1. [Change Reference to Value](#change-reference-to-value)
+  1. [Change Unidirectional Association to Bidirectional](#change-unidirectional-association-to-bidirectional)
+  1. [Change Value to Reference](#change-value-to-reference)
+  1. [Duplicate Observed Data](#duplicate-observed-data)
+  1. [Extract Class](#extract-class)
+  1. [Inline Class](#inline-class)
+  1. [Replace Delegation With Hierarchy](#replace-delegation-with-hierarchy)
+  1. [Replace Delegation with Inheritance](#replace-delegation-with-inheritance)
+  1. [Replace Inheritance with Delegation](#replace-inheritance-with-delegation)
+  1. [Replace Method with Method Object](#replace-method-with-method-object)
+
+[**Class extraction**](#class-extraction)
+
+  1. [Extract Class](#extract-class-1)
+  1. [Extract Interface](#extract-interface)
+  1. [Extract Module](#extract-module)
+  1. [Extract Subclass](#extract-subclass)
+  1. [Extract Superclass](#extract-superclass)
+  1. [Introduce Parameter Object](#introduce-parameter-object)
+
+[**Composing methods**](#composing-methods)
+
+  1. [Extract Method](#extract-method)
+  1. [Extract Surrounding Method](#extract-surrounding-method)
+  1. [Inline Method](#inline-method)
+  1. [Move Eval from Runtime to Parse Time](#move-eval-from-runtime-to-parse-time)
+  1. [Replace Loop with Collection Closure Method](#replace-loop-with-collection-closure-method)
+  1. [Substitute Algorithm](#substitute-algorithm)
+
+[**Conditionals**](#conditionals)
+
+  1. [Consolidate Conditional Expression](#consolidate-conditional-expression)
+  1. [Decompose Conditional](#decompose-conditional)
+  1. [Consolidate Duplicate Conditional Fragments](#consolidate-duplicate-conditional-fragments)
+  1. [Introduce Assertion](#introduce-assertion)
+  1. [Recompose Conditional](#recompose-conditional)
+  1. [Replace Nested Conditional with Guard Clauses](#replace-nested-conditional-with-guard-clauses)
+
+[**Defining methods**](#defining-methods)
+
+  1. [Dynamic Method Definition](#dynamic-method-definition)
+  1. [Introduce Class Annotation](#introduce-class-annotation)
+  1. [Isolate Dynamic Receptor](#isolate-dynamic-receptor)
+  1. [Remove Unused Default Parameter](#remove-unused-default-parameter)
+  1. [Replace Dynamic Receptor with Dynamic Method Definition](#replace-dynamic-receptor-with-dynamic-method-definition)
+
+[**Encapsulation**](#encapsulation)
+
+  1. [Encapsulate Collection](#encapsulate-collection)
+  1. [Encapsulate Field](#encapsulate-field)
+  1. [Self Encapsulate Field](#self-encapsulate-field)
+  1. [Encapsulate Downcast](#encapsulate-downcast)
+  1. [Hide Delegate](#hide-delegate)
+  1. [Hide Method](#hide-method)
+  1. [Preserve Whole Object](#preserve-whole-object)
+  1. [Remove Setting Method](#remove-setting-method)
+
+[**Errors**](#errors)
+
+  1. [Replace Error Code with Exception](#replace-error-code-with-exception)
+  1. [Replace Exception with Test](#replace-exception-with-test)
+
+[**Generic types**](#generic-types)
+
+  1. [Replace Array with Object](#replace-array-with-object)
+  1. [Replace Data Value with Object](#replace-data-value-with-object)
+  1. [Replace Hash with Object](#replace-hash-with-object)
+  1. [Replace Magic Number with Symbolic Constant](#replace-magic-number-with-symbolic-constant)
+  1. [Replace Record with Data Class](#replace-record-with-data-class)
+
+[**Inheritance**](#inheritance)
+
+  1. [Collapse Hierarchy](#collapse-hierarchy)
+  1. [Pull Up Constructor Body](#pull-up-constructor-body)
+  1. [Pull Up Field](#pull-up-field)
+  1. [Pull Up Method](#pull-up-method)
+  1. [Push Down Field](#push-down-field)
+  1. [Push Down Method](#push-down-method)
+  1. [Replace Abstract Superclass with Module](#replace-abstract-superclass-with-module)
+  1. [Introduce Null Object](#introduce-null-object)
+  1. [Replace Conditional with Polymorphism](#replace-conditional-with-polymorphism)
+
+[**Interfaces**](#interfaces)
+
+  1. [Extract Interface](#extract-interface-1)
+  1. [Replace Constructor with Factory Method](#replace-constructor-with-factory-method)
+
+[**Local variables**](#local-variables)
+
+  1. [Extract Variable](#extract-variable)
+  1. [Inline Temp](#inline-temp)
+  1. [Remove Assignments to Parameters](#remove-assignments-to-parameters)
+  1. [Replace Method with Method Object](#replace-method-with-method-object-1)
+  1. [Replace Temp with Chain](#replace-temp-with-chain)
+  1. [Replace Temp with Query](#replace-temp-with-query)
+  1. [Split Temporary Variable](#split-temporary-variable)
+
+[**Method calls**](#method-calls)
+
+  1. [Add Parameter](#add-parameter)
+  1. [Introduce Expression Builder](#introduce-expression-builder)
+  1. [Introduce Named Parameter](#introduce-named-parameter)
+  1. [Parameterize Method](#parameterize-method)
+  1. [Remove Control Flag](#remove-control-flag)
+  1. [Remove Named Parameter](#remove-named-parameter)
+  1. [Remove Parameter](#remove-parameter)
+  1. [Rename Method](#rename-method)
+  1. [Replace Parameter with Explicit Methods](#replace-parameter-with-explicit-methods)
+  1. [Replace Parameter with Method](#replace-parameter-with-method)
+  1. [Separate Query from Modifier](#separate-query-from-modifier)
+
+[**Moving features**](#moving-features)
+
+  1. [Inline Module](#inline-module)
+  1. [Move Field](#move-field)
+  1. [Move Method](#move-method)
+  1. [Remove Middle Man](#remove-middle-man)
+
+[**Organizing data**](#organizing-data)
+
+  1. [Eagerly Initialized Attribute](#eagerly-initialized-attribute)
+  1. [Lazily Initialized Attribute](#lazily-initialized-attribute)
+  1. [Replace Subclass with Fields](#replace-subclass-with-fields)
+
+[**Type codes**](#type-codes)
+
+  1. [Replace Type Code with Class](#replace-type-code-with-class)
+  1. [Replace Type Code with Module Extension](#replace-type-code-with-module-extension)
+  1. [Replace Type Code With Polymorphism](#replace-type-code-with-polymorphism)
+  1. [Replace Type Code with Subclasses](#replace-type-code-with-subclasses)
+
+[**Vendor libraries**](#vendor-libraries)
+
+  1. [Introduce Foreign Method](#introduce-foreign-method)
+  1. [Introduce Local Extension](#introduce-local-extension)
+  1. [Introduce Gateway](#introduce-gateway)
 
 <!-- tocstop -->
 
@@ -123,6 +156,7 @@
 ---
 
 ## GOF Patterns
+
 ### Form Template Method
 
 *Categories:*
@@ -165,7 +199,8 @@ Replace the type code with a state object.
 
 ---
 
-## associations
+## Associations
+
 ### Change Bidirectional Association to Unidirectional
 
 *Categories:*
@@ -375,14 +410,11 @@ Turn the method into its own object so that all the local variables become field
 
 ---
 
-
 [**:arrow_up_small: Table of contents**][toc]
 
 ---
 
-
-
-## class extraction
+## Class extraction
 
 ### Extract Class
 
@@ -503,7 +535,8 @@ Replace them with an object.
 
 
 
-## composing methods
+## Composing methods
+
 ### Extract Method
 
 *Categories:*
@@ -627,7 +660,8 @@ Replace the body of the method with the new algorithm.
 
 
 
-## conditionals
+## Conditionals
+
 ### Consolidate Conditional Expression
 
 *Categories:*
@@ -747,9 +781,8 @@ Use Guard Clauses for all the special cases
 
 ---
 
+## Defining methods
 
-
-## defining methods
 ### Dynamic Method Definition
 
 *Categories:*
@@ -852,9 +885,8 @@ Use dynamic method definition to define the necessary methods.
 
 ---
 
+## Encapsulation
 
-
-## encapsulation
 ### Encapsulate Collection
 
 *Categories:*
@@ -1009,9 +1041,7 @@ Remove any setting method for that field.
 
 ---
 
-
-
-## errors
+## Errors
 
 ### Replace Error Code with Exception
 
@@ -1053,9 +1083,8 @@ Change the caller to make the test first.
 
 ---
 
+## Generic types
 
-
-## generic types
 ### Replace Array with Object
 
 *Categories:*
@@ -1157,9 +1186,8 @@ Make a dumb data object for the record.
 
 ---
 
+## Inheritance
 
-
-## inheritance
 ### Collapse Hierarchy
 
 *Categories:*
@@ -1336,9 +1364,8 @@ Move each leg of the conditional to an overriding method in a subclass. Make the
 
 ---
 
+## Interfaces
 
-
-## interfaces
 ### Extract Interface
 
 *Categories:*
@@ -1380,9 +1407,8 @@ Replace the constructor with a factory method.
 
 ---
 
+## Local variables
 
-
-## local variables
 ### Extract Variable
 
 *Categories:*
@@ -1517,9 +1543,8 @@ Make a separate temporary variable for each assignment.
 
 ---
 
+## Method calls
 
-
-## method calls
 ### Add Parameter
 
 *Categories:*
@@ -1738,9 +1763,8 @@ the modification.
 
 ---
 
+## Moving features
 
-
-## moving features
 ### Inline Module
 
 *Categories:*
@@ -1823,9 +1847,8 @@ Get the client to call the delegate directly.
 
 ---
 
+## Organizing data
 
-
-## organizing data
 ### Eagerly Initialized Attribute
 
 *Categories:*
@@ -1888,9 +1911,8 @@ the subclasses.
 
 ---
 
+## Type codes
 
-
-## type codes
 ### Replace Type Code with Class
 
 *Categories:*
@@ -1966,14 +1988,12 @@ Replace the type code with subclasses.
 
 ---
 
-
 [**:arrow_up_small: Table of contents**][toc]
 
 ---
 
+## Vendor libraries
 
-
-## vendor libraries
 ### Introduce Foreign Method
 
 *Categories:*
