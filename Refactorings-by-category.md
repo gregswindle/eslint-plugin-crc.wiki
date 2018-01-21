@@ -1,4 +1,4 @@
-> <dl><strong>Refactoring defined</strong>
+> <dl><h2>Refactoring defined</h2>
 > <dt>:book: noun</dt>
 > <dd>a change made to the internal structure of software to make it easier to understand and cheaper to modify without changing its observable behavior</dd>
 >
