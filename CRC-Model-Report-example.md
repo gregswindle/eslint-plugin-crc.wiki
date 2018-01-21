@@ -1,5 +1,5 @@
 # CRC Model results
-> Object count: 1. Generated on 2017-12-09T05:53:29.137Z.
+> CRC model count: 1. Generated on 2017-12-09T05:53:29.137Z.
 
  <!-- 0 problems -->
 
@@ -9,10 +9,10 @@
     <tr valign="top" align="left">
       <th colspan="2">
         <h3>
-          <tt><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes">class</a></tt>
-            <strong>Square</strong>
-            <tt>extends 
-            <a href="Polygon">Polygon</a></tt>
+          <samp><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes">class</a>
+            <code>Square</code>
+            extends
+            <a href="Polygon"><code>Polygon</code></a></samp>
        </h3>
        <blockquote>
          A plane figure with four equal straight sides and four right angles.
@@ -28,21 +28,21 @@
     <tr valign="top" align="left" width="100%">
       <td bgcolor="#fcfcfc" colspan="2">
         <details>
-          <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle" align="top"> Details...</summary>
+          <summary><img src="icon-es6-es2015-40.png" alt="Select to toggle" align="top"><strong><code>Square</code></strong> details...</summary>
             <dl>
             <dt><strong>Example</dt>
             <dd><blockquote>
 
 ```js
 let shape = new Square(5)
-console.log(`${shape.name} has 
-  a height ${shape.height} and 
-  a width of ${shape.width}, 
+console.log(`${shape.name} has
+  a height ${shape.height} and
+  a width of ${shape.width},
   for an area of ${shape.area}.`)
-// => 
-// Square has 
-//  a height 5 and 
-//  a width of 5, 
+// =>
+// Square has
+//  a height 5 and
+//  a width of 5,
 //  for an area of 25.
 ```
 
@@ -52,18 +52,20 @@ console.log(`${shape.name} has
             <dd><blockquote>
 
 ```js
+const Polygon = require('./polygon')
+
 /**
- * A plane figure with four equal straight sides and four right 
+ * A plane figure with four equal straight sides and four right
  * angles.
  *
  * @property {number} area - The extent of a two-dimensional figure
  * or shape, or planar lamina, in the plane.
- * @property {string=Square} name - The geometric `object`'s name.
+ * @property {string=Square} name - The geometric object's name.
  * @example
  * let shape = new Square(5)
- * console.log(`${shape.name} has 
- *   a height ${shape.height} and 
- *   a width of ${shape.width}, 
+ * console.log(`${shape.name} has
+ *   a height ${shape.height} and
+ *   a width of ${shape.width},
  *   for an area of ${shape.area}.`)
  * @extends Polygon
  */
@@ -94,17 +96,15 @@ module.exports = Square
 </blockquote></dd>
             <dt><strong>References</strong></dt>
             <dd>
-              <blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+              <blockquote><strong>Square is referenced <em>1</em> time in <em>1</em> file.</strong><br><br>
             <ol>
-              <li>TODO: reference one.</li>
-              <li>TODO: reference two.</li>
-              <li>TODO: reference one.</li>
+              <li><samp>square.js</samp></li>
            </ol></blockquote></dd>
            <dt><strong>Path</strong></dt>
            <dd>
-            <blockquote>
-              /path/to/eslint-plugin-crc/tests/fixtures/crc/class-declaration/polygon.js
-            </blockquote>
+            <blockquote><samp>
+              /path/to/eslint-plugin-crc/tests/fixtures/crc/class-declaration/square.js
+            </samp></blockquote>
            </dd>
             </dl>
         </details>
@@ -115,8 +115,12 @@ module.exports = Square
     <tr valign="top" align="left">
       <td width="50%">
         <ol>
-            <li>Get the number of unit squares equal in measure to the surface.</li>
-            <li>Set the number of unit squares equal in measure to the surface.</li></ol>
+            <li><dfn><code>area</code></dfn>
+            <br>The extent of a two-dimensional figure
+            or shape, or planar lamina, in the plane.
+            </li>
+            <li><dfn><code>name</code></dfn>
+            <br>The geometric object's name.</li></ol>
       </td>
       <td width="50%">
         <ol>
@@ -128,27 +132,6 @@ module.exports = Square
 </table>
 
 <!--/crc-model-template:html,markdown -->
-
-## Notes
-
-### Responsibilities
-
-Derived from:
-
- 1. JSDoc comments or
- 2. Method names
-
-### Collaborators
-
-Derived from `objects` invoked within the `class`.
-
-### Description
-
- 1. MVP1: Derived from JSDoc comments; otherwise, `undefined`.
- 2. MVP3: Include commit message NLP analysis?
-
----
-
 
 
 [classes-mdn-url]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
