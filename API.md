@@ -19,11 +19,14 @@
   * [CrcContext.create(result, descriptorFactory) ⇒ [CrcContext](#CrcContext)](#crccontextcreateresult-descriptorfactory-%E2%87%92-crccontext%23crccontext)
 - [CrcModel](#crcmodel)
   * [new CrcModel(params)](#new-crcmodelparams)
+- [CrcReporter](#crcreporter)
+  * [crcReporter.report(results) ⇒ [array.&lt;CrcClass&gt;](#CrcClass)](#crcreporterreportresults-%E2%87%92-arrayltcrcclassgt%23crcclass)
 - [CrcResponsibility](#crcresponsibility)
   * [CrcResponsibility.create(node, context) ⇒ [CrcResponsibility](#CrcResponsibility)](#crcresponsibilitycreatenode-context-%E2%87%92-crcresponsibility%23crcresponsibility)
 - [ClassMatcherCrcClass ⇐ [CrcClass](#CrcClass)](#classmatchercrcclass-%E2%87%90-crcclass%23crcclass)
   * [ClassMatcherCrcClass.descriptor ⇒ string](#classmatchercrcclassdescriptor-%E2%87%92-string)
   * [ClassMatcherCrcClass.factory(context) ⇒ [CrcClass](#CrcClass)](#classmatchercrcclassfactorycontext-%E2%87%92-crcclass%23crcclass)
+- [astConfig : object](#astconfig--object)
 
 <!-- tocstop -->
 
@@ -219,6 +222,24 @@ const crcModel = new CrcModel({
   collaborators
 });
 ```
+<a name="CrcReporter"></a>
+
+## CrcReporter
+Generates an array of `CrcClasses`.
+
+**Kind**: global class  
+<a name="CrcReporter+report"></a>
+
+### crcReporter.report(results) ⇒ <code>[array.&lt;CrcClass&gt;](#CrcClass)</code>
+Create a report from all ECMAScript resources.
+
+**Kind**: instance method of <code>[CrcReporter](#CrcReporter)</code>  
+**Returns**: <code>[array.&lt;CrcClass&gt;](#CrcClass)</code> - A list of CrcClasses.  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| results | <code>array.&lt;Result&gt;</code> | A list of result objects. |
+
 <a name="CrcResponsibility"></a>
 
 ## CrcResponsibility
@@ -275,3 +296,26 @@ Create a `CrcClass` from ESTree `Nodes` and ESLint Rule `Contexts`.
 ```js
 const crcClass = ClassMatcherCrcClass.factory(result, params);
 ```
+<a name="astConfig"></a>
+
+## astConfig : <code>object</code>
+`eslint-plugin-crc`'s default Espree AST parsing options.
+
+**Kind**: global constant  
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| attachComment | <code>boolean</code> | Attach comments to the closest relevant  node as leadingComments and trailingComments. |
+| comment | <code>boolean</code> | Create a top-level comments array containing  all comments. |
+| ecmaFeatures | <code>object</code> |  |
+| ecmaFeatures.experimentalObjectRestSpread | <code>boolean</code> | Allow  experimental object rest/spread. |
+| ecmaFeatures.globalReturn | <code>boolean</code> | Enable return in global  scope. |
+| ecmaFeatures.impliedStrict | <code>boolean</code> | Enable implied strict mode  (if ecmaVersion >= 5). |
+| ecmaFeatures.jsx | <code>boolean</code> | Enable JSX parsing. |
+| ecmaVersion | <code>number</code> | Specify the version of ECMAScript syntax  you want to use. Valid versions are: * 3 * 5 (default) * 6 (2015) * 7 (2016) * 8 (2017) * 9 You can also set to 2015 (same as 6), 2016 (same as 7), or 2017 (same as 8) to use the year-based naming. |
+| loc | <code>boolean</code> | Attach line/column location information to each  node. |
+| range | <code>boolean</code> | Attach range information to each node. |
+| sourceType | <code>enum</code> | Specify which type of script you're parsing  (script or module, default is script). |
+| tokens | <code>boolean</code> | Create a top-level tokens array containing  all tokens. `tokens` must be set to `true` in order for CRC models to  maintain a list of "references", i.e., where they themselves are referenced. |
+
