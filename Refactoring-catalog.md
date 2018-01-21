@@ -5,6 +5,7 @@
 > <dt>:book: verb</dt>
 > <dd>to restructure software by applying a series of refactorings without changing its observable behavior </dd>
 > </dl>
+> 
 > Fowler, M. (2013, December 10). Catalog of Refactorings. Retrieved November 18, 2017, from https://refactoring.com/catalog/
 
 ## Table of contents
