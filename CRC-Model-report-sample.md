@@ -1,6 +1,6 @@
 # CRC Model Report
 
-> Object count: 11. _Generated on 2018-01-22T08:18:09.440Z_.
+> Object count: 11. _Generated on 2018-01-22T08:41:16.607Z_.
 
 ## Table of contents
 
@@ -29,8 +29,9 @@
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const"
       title="The source for this interactive example is stored in a GitHub repository. If you'd like to contribute to the interactive examples project, please clone https://github.com/mdn/interactive-examples and send us a pull request.">const</a>
             <code>astConfig</code>
-            extends
-            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code></samp>
+            <!-- extends
+            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code> -->
+          </samp>
        </h3>
        <blockquote>`eslint-plugin-crc`&#39;s default Espree AST parsing options.</blockquote>
        </th>
@@ -165,10 +166,11 @@ module.exports = astConfig;
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
       title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a>
             <code>CrcClass</code>
-            extends
-            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code></samp>
+            <!-- extends
+            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code> -->
+          </samp>
        </h3>
-       <blockquote></blockquote>
+       <blockquote>Represents as prototypal summary object used for reporting.</blockquote>
        </th>
     </tr>
     <tr valign="top" align="left">
@@ -186,11 +188,6 @@ module.exports = astConfig;
             <dd><blockquote>
 
 ```js
-/**
- * @fileoverview Create a `class` summary object for CrcModels.
- * @author Greg Swindle (https://github.com/gregswindle)
- */
-
 const doctrine = require("doctrine");
 const SourceCodeFactory = require("./source-code-factory.js");
 const {
@@ -201,6 +198,75 @@ const {
   get,
   isEmpty
 } = require("lodash");
+
+/**
+ * Represents as prototypal summary object used for reporting.
+ *
+ * @property {string} description - The purpose or intent of the `class`.
+ * @property {string} name - The name of the `class`.
+ * @property {SourceCode} code - The ESLint
+ * {@link http://bit.ly/2kfR79f `SourceCode`} object.
+ * @property {CrcClass} superClass - The `prototype` of the object being
+ * modeled. Defaults to `null`.
+ */
+
+class CrcClass {
+  /**
+   * Create a `class` representation for use in a CrcClass
+   * (Class-Responsibility-Collaboration model).
+   *
+   * @param {Object} [params] - A parameter object that sets all of
+   * the CrcClass's properties.
+   * @param {SourceCode} [params.code] - The ESLint
+   * {@link http://bit.ly/2kfR79f `SourceCode`} object.
+   * @param {string} [params.description] - A summary of the
+   * object's purpose.
+   * @param {string} [params.filePath] - The physcical path the source code
+   *  file.
+   * @param {object} [params.meta] - Information about the bo
+   * @param {string} [params.name] - The source code identifier of the class or
+   * object to be modeled.
+   * @param {array<ASTNode>} [params.references] - ASTNodes with locations.
+   * @param {CrcClass} [params.superClass] - The `prototype` of the object being
+   * modeled. Defaults to `null`.
+   * @example
+   * const crcClass = new CrcClass({
+   *   code: sourceCode,
+   *   meta: {
+   *     context,
+   *     description,
+   *     filePath,
+   *     references
+   *   },
+   *   name: "Bravo",
+   *   superClass: Alpha
+   * });
+   */
+  // eslint-disable-next-line node/no-unsupported-features
+  constructor (params = defaultConstructorParams) {
+    this.code = params.code;
+    this.meta = params.meta;
+    this.name = params.name;
+    this.superClass = params.superClass;
+    setDescription(this);
+  }
+
+  /**
+   * Create a `CrcClass` from ESTree `Nodes` and ESLint Rule `Contexts`.
+   *
+   * @param {CrcContext} context - A summary object with information to derive
+   * a CrcModel.
+   * @example
+   * const crcClass = CrcClass.factory(context);
+   * @returns {CrcClass} A summary representation of a prototypable object.
+   */
+
+  static factory (context) {
+    const params = crcClassParamsFactory.create(context);
+
+    return new CrcClass(params);
+  }
+}
 
 const findNode = (name, astNodes) => astNodes.filter((node) => find(node.declarations, {
   "id": {
@@ -295,76 +361,6 @@ const getReferences = (name, sourceCode) => {
     .value();
 };
 
-/**
- * Represents `class` "summary" `Object` used for reporting.
- *
- * @property {string} description - The purpose or intent of the `class`.
- * @property {string} name - The name of the `class`.
- * @property {SourceCode} code - The ESLint
- * {@link http://bit.ly/2kfR79f `SourceCode`} object.
- * @property {CrcClass} superClass - The `prototype` of the object being
- * modeled. Defaults to `null`.
- */
-
-class CrcClass {
-  /**
-   * @classdesc Create a `class` representation for use in a CrcClass
-   * (Class-Responsibility-Collaboration model).
-   * @class
-   * @public
-   * @param {Object} [params] - A parameter object that sets all of
-   * the CrcClass's properties.
-   * @param {SourceCode} [params.code] - The ESLint
-   * {@link http://bit.ly/2kfR79f `SourceCode`} object.
-   * @param {string} [params.description] - A summary of the
-   * object's purpose.
-   * @param {string} [params.filePath] - The physcical path the source code
-   *  file.
-   * @param {object} [params.meta] - Information about the bo
-   * @param {string} [params.name] - The source code identifier of the class or
-   * object to be modeled.
-   * @param {array<ASTNode>} [params.references] - ASTNodes with locations.
-   * @param {CrcClass} [params.superClass] - The `prototype` of the object being
-   * modeled. Defaults to `null`.
-   * @example
-   * const crcClass = new CrcClass({
-   *   code: sourceCode,
-   *   meta: {
-   *     context,
-   *     description,
-   *     filePath,
-   *     references
-   *   },
-   *   name: "Bravo",
-   *   superClass: Alpha
-   * });
-   */
-  // eslint-disable-next-line node/no-unsupported-features
-  constructor (params = defaultConstructorParams) {
-    this.code = params.code;
-    this.meta = params.meta;
-    this.name = params.name;
-    this.superClass = params.superClass;
-    setDescription(this);
-  }
-
-  /**
-   * Create a `CrcClass` from ESTree `Nodes` and ESLint Rule `Contexts`.
-   *
-   * @param {CrcContext} context - A summary object with information to derive
-   * a CrcModel.
-   * @example
-   * const crcClass = CrcClass.factory(context);
-   * @returns {CrcClass} A summary representation of a prototypable object.
-   */
-
-  static factory (context) {
-    const params = crcClassParamsFactory.create(context);
-
-    return new CrcClass(params);
-  }
-}
-
 module.exports = CrcClass;
 
 ```
@@ -412,8 +408,9 @@ module.exports = CrcClass;
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
       title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a>
             <code>CrcContextCodebase</code>
-            extends
-            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code></samp>
+            <!-- extends
+            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code> -->
+          </samp>
        </h3>
        <blockquote>Tracks contextual data for a collection of source code files.</blockquote>
        </th>
@@ -538,8 +535,9 @@ module.exports = CrcContextCodebase;
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
       title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a>
             <code>CrcContext</code>
-            extends
-            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code></samp>
+            <!-- extends
+            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code> -->
+          </samp>
        </h3>
        <blockquote>Provides contextual information about source code.</blockquote>
        </th>
@@ -654,10 +652,11 @@ module.exports = CrcContext;
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
       title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a>
             <code>CrcModel</code>
-            extends
-            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code></samp>
+            <!-- extends
+            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code> -->
+          </samp>
        </h3>
-       <blockquote>Default parameters for a CrcModel NullObject.</blockquote>
+       <blockquote>Represents a **Class-Responsibility-Collaboration model**, which expresses the scope of an object&#39;s behaviors (**_responsibilities_**) and the objects it depends on to fulfill its responsibilities (**_collaborators_**).</blockquote>
        </th>
     </tr>
     <tr valign="top" align="left">
@@ -675,18 +674,6 @@ module.exports = CrcContext;
             <dd><blockquote>
 
 ```js
-/**
- * Default parameters for a CrcModel NullObject.
- *
- * @private
- */
-
-const defaultParams = {
-  "class": null,
-  "collaborators": [],
-  "responsibilities": []
-};
-
 /**
  * Represents a **Class-Responsibility-Collaboration model**, which expresses
  * the scope of an object's behaviors (**_responsibilities_**) and the objects
@@ -722,6 +709,18 @@ class CrcModel {
     this.responsibilities = params.responsibilities;
   }
 }
+
+/**
+ * Default parameters for a CrcModel NullObject.
+ *
+ * @private
+ */
+
+const defaultParams = {
+  "class": null,
+  "collaborators": [],
+  "responsibilities": []
+};
 
 module.exports = CrcModel;
 
@@ -770,8 +769,9 @@ module.exports = CrcModel;
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
       title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a>
             <code>CrcReporter</code>
-            extends
-            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code></samp>
+            <!-- extends
+            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code> -->
+          </samp>
        </h3>
        <blockquote>Generates an array of `CrcClasses`.</blockquote>
        </th>
@@ -878,10 +878,11 @@ module.exports = CrcReporter;
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
       title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a>
             <code>CrcResponsibility</code>
-            extends
-            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code></samp>
+            <!-- extends
+            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code> -->
+          </samp>
        </h3>
-       <blockquote></blockquote>
+       <blockquote>Evaluates objects for declarations of intent, i.e., responsibility.</blockquote>
        </th>
     </tr>
     <tr valign="top" align="left">
@@ -902,6 +903,37 @@ module.exports = CrcReporter;
 const doctrine = require("doctrine");
 const bunyan = require("bunyan");
 const {find, get} = require("lodash");
+
+/**
+ * Evaluates objects for declarations of intent, i.e., responsibility.
+ *
+ */
+
+class CrcResponsibility {
+  /**
+   * A factory method that generates a
+   * {@link https://github.com/eslint/doctrine doctrine} AST and
+   * responsibility string (if found).
+   *
+   * @param {ASTNode} node - An ESLint representation of ECMAScript programming
+   * elements.
+   * @param {Context} context - A summary object with `SourceCode` and file info.
+   * @returns {CrcResponsibility} An object with a `doctrine` AST and the
+   * stated responsibility for the `node`.
+   */
+
+  static create (node, context) {
+    const ast = doctrine.parse(unwrapComments(node, context), {
+      "recoverable": true,
+      "sloppy": true
+    });
+    const responsibility = getResponsibility(ast);
+    return {
+      ast,
+      responsibility
+    };
+  }
+}
 
 /**
  * @private
@@ -971,37 +1003,6 @@ const getResponsibility = (ast) => {
   );
 };
 
-/**
- * Evaluates objects for declarations of intent, i.e., responsibility.
- *
- */
-
-class CrcResponsibility {
-  /**
-   * A factory method that generates a
-   * {@link https://github.com/eslint/doctrine doctrine} AST and
-   * responsibility string (if found).
-   *
-   * @param {ASTNode} node - An ESLint representation of ECMAScript programming
-   * elements.
-   * @param {Context} context - A summary object with `SourceCode` and file info.
-   * @returns {CrcResponsibility} An object with a `doctrine` AST and the
-   * stated responsibility for the `node`.
-   */
-
-  static create (node, context) {
-    const ast = doctrine.parse(unwrapComments(node, context), {
-      "recoverable": true,
-      "sloppy": true
-    });
-    const responsibility = getResponsibility(ast);
-    return {
-      ast,
-      responsibility
-    };
-  }
-}
-
 module.exports = CrcResponsibility;
 
 ```
@@ -1049,8 +1050,9 @@ module.exports = CrcResponsibility;
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const"
       title="The source for this interactive example is stored in a GitHub repository. If you'd like to contribute to the interactive examples project, please clone https://github.com/mdn/interactive-examples and send us a pull request.">const</a>
             <code>CrcModel</code>
-            extends
-            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code></samp>
+            <!-- extends
+            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code> -->
+          </samp>
        </h3>
        <blockquote>`crc` module.</blockquote>
        </th>
@@ -1094,6 +1096,7 @@ const CrcModel = require("./crc-model");
 /**
  * Create class-responsibilities-collaborators
  * reporting model objects.
+ * @module
  */
 
 module.exports = {
@@ -1161,8 +1164,9 @@ module.exports = {
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
       title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a>
             <code>NodeManager</code>
-            extends
-            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code></samp>
+            <!-- extends
+            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code> -->
+          </samp>
        </h3>
        <blockquote>A utility object that manages ASTNode identity and parsing.</blockquote>
        </th>
@@ -1309,8 +1313,9 @@ module.exports = NodeManager;
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
       title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a>
             <code>NullSourceCode</code>
-            extends
-            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code></samp>
+            <!-- extends
+            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code> -->
+          </samp>
        </h3>
        <blockquote></blockquote>
        </th>
@@ -1390,10 +1395,11 @@ module.exports = NullSourceCode;
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
       title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a>
             <code>SourceCodeFactory</code>
-            extends
-            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code></samp>
+            <!-- extends
+            <code><a rel="noopener" href="https://is.gd/ZZBLcn" target="mdn">Object</a></code> -->
+          </samp>
        </h3>
-       <blockquote>eslint-disable-next-line security/detect-non-literal-fs-filename</blockquote>
+       <blockquote>A helper object that generates eslint SourceCode objects.</blockquote>
        </th>
     </tr>
     <tr valign="top" align="left">
@@ -1417,6 +1423,10 @@ const espree = require("espree");
 const fs = require("fs");
 const path = require("path");
 const {SourceCode} = require("eslint");
+
+/**
+ * A helper object that generates eslint SourceCode objects.
+ */
 
 class SourceCodeFactory {
   static create (src, ast) {
@@ -1482,3 +1492,4 @@ module.exports = SourceCodeFactory;
 </table>
 
 <!--/crc-model-template:html,markdown -->
+
