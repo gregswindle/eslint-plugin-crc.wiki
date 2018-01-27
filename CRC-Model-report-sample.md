@@ -1,30 +1,28 @@
 # CRC Model Report
 
-> Object count: 11. _Generated on 2018-01-24T11:34:35.014Z_.
+> Object count: 12. _Generated on 2018-01-27T12:26:45.158Z_.
 
 ## Table of contents
 
-<!-- toc -->
-
-- [const astConfig](#const-astconfig)
-- [class CrcClass](#class-crcclass)
-- [class CrcContextCodebase](#class-crccontextcodebase)
-- [class CrcContext](#class-crccontext)
-- [class CrcModel](#class-crcmodel)
-- [class CrcReporter](#class-crcreporter)
-- [class CrcResponsibility](#class-crcresponsibility)
-- [class __dirname](#class-__dirname)
-- [class NodeManager](#class-nodemanager)
-- [class NullSourceCode](#class-nullsourcecode)
-- [class SourceCodeFactory](#class-sourcecodefactory)
-
-<!-- tocend -->
+- [const-astConfig](#const-astconfig)
+- [class-CrcClass](#class-crcclass)
+- [class-CrcContextCodebase](#class-crccontextcodebase)
+- [class-CrcContext](#class-crccontext)
+- [class-CrcModel](#class-crcmodel)
+- [class-CrcReporter](#class-crcreporter)
+- [class-CrcResponsibility](#class-crcresponsibility)
+- [class-__dirname](#class-__dirname)
+- [class-NodeManager](#class-nodemanager)
+- [class-NullSourceCode](#class-nullsourcecode)
+- [const-isReachable](#const-isreachable)
+- [class-SourceCodeFactory](#class-sourcecodefactory)
 
 ## CRC Models
 
-<table width="100%"> <thead> <tr valign="top" align="left"> <th colspan="2"> <h3> <samp><a rel="noopener"
+<a name="const-astconfig"></a>
+<table width="100%"><thead><tr valign="top" align="left"><th colspan="2"><h3><samp><a rel="noopener"
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const"
-      title="This declaration creates a constant whose scope can be either global or local to the block in which it is declared. Global constants do not become properties of the window object, unlike var variables. An initializer for a constant is required; that is, you must specify its value in the same statement in which it's declared (which makes sense, given that it can't be changed later).">const</a> <code>astConfig</code> </samp> </h3> <blockquote> `eslint-plugin-crc`&#39;s default Espree AST parsing options. </blockquote> </th> </tr><tr valign="top" align="left"> <th>Responsibilities</th> <th>Collaborators</th> </tr></thead> <tbody> <tr valign="top" align="left"> <td width="50%"> None found.  </td><td width="50%">  None found.  </td></tr></tbody> <tfoot valign="top" align="left"> <tr valign="top" align="left" width="100%"> <td bgcolor="#fcfcfc" colspan="2"> <details> <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>astConfig</code> details...</summary> <dl> <dt><p><strong>Source code</strong></dt> <dd><blockquote>
+      title="This declaration creates a constant whose scope can be either global or local to the block in which it is declared. Global constants do not become properties of the window object, unlike var variables. An initializer for a constant is required; that is, you must specify its value in the same statement in which it's declared (which makes sense, given that it can't be changed later).">const</a><code>astConfig</code></samp></h3><blockquote>`eslint-plugin-crc`&#39;s default Espree AST parsing options.</blockquote></th></tr><tr valign="top" align="left"><th>Responsibilities</th><th>Collaborators</th></tr></thead><tbody><tr valign="top" align="left"><td width="50%">None found. </td><td width="50%"> None found. </td></tr></tbody><tfoot valign="top" align="left"><tr valign="top" align="left" width="100%"><td bgcolor="#fcfcfc" colspan="2"><details><summary><img src="img/icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>astConfig</code> details...</summary><dl><dt><p><strong>Source code</strong></dt><dd><blockquote>
 
 ```js
 /**
@@ -99,14 +97,16 @@ module.exports = astConfig;
 
 ```
 
-</blockquote> </dd> <dt><p><strong>References</strong></dt> <dd> <blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol> <li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol> </blockquote> </dd> <dt><p><strong>Path</strong></dt> <dd> <blockquote> /eslint-plugin-crc/lib/crc/ast-config.js </blockquote> </dd> </dl> </details> </td></tr></tfoot></table>
-<table width="100%"> <thead> <tr valign="top" align="left"> <th colspan="2"> <h3> <samp><a rel="noopener"
+</blockquote></dd><dt><p><strong>References</strong></dt><dd><blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol><li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol></blockquote></dd><dt><p><strong>Path</strong></dt><dd><blockquote>/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/ast-config.js</blockquote></dd></dl></details></td></tr></tfoot></table>
+,<a name="class-crcclass"></a>
+<table width="100%"><thead><tr valign="top" align="left"><th colspan="2"><h3><samp><a rel="noopener"
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
-      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a> <code>CrcClass</code> </samp> </h3> <blockquote> Represents as prototypal summary object used for reporting. </blockquote> </th> </tr><tr valign="top" align="left"> <th>Responsibilities</th> <th>Collaborators</th> </tr></thead> <tbody> <tr valign="top" align="left"> <td width="50%"> None found.  </td><td width="50%">  None found.  </td></tr></tbody> <tfoot valign="top" align="left"> <tr valign="top" align="left" width="100%"> <td bgcolor="#fcfcfc" colspan="2"> <details> <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>CrcClass</code> details...</summary> <dl> <dt><p><strong>Source code</strong></dt> <dd><blockquote>
+      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>CrcClass</code></samp></h3><blockquote>Represents as prototypal summary object used for reporting.</blockquote></th></tr><tr valign="top" align="left"><th>Responsibilities</th><th>Collaborators</th></tr></thead><tbody><tr valign="top" align="left"><td width="50%">None found. </td><td width="50%"> None found. </td></tr></tbody><tfoot valign="top" align="left"><tr valign="top" align="left" width="100%"><td bgcolor="#fcfcfc" colspan="2"><details><summary><img src="img/icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>CrcClass</code> details...</summary><dl><dt><p><strong>Source code</strong></dt><dd><blockquote>
 
 ```js
 const CrcResponsibility = require("./crc-responsibility");
 const SourceCodeFactory = require("./source-code-factory");
+const prototypableFinder = require("./prototypable-finder");
 const {
   chain,
   find,
@@ -256,10 +256,11 @@ module.exports = CrcClass;
 
 ```
 
-</blockquote> </dd> <dt><p><strong>References</strong></dt> <dd> <blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol> <li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol> </blockquote> </dd> <dt><p><strong>Path</strong></dt> <dd> <blockquote> /eslint-plugin-crc/lib/crc/crc-class.js </blockquote> </dd> </dl> </details> </td></tr></tfoot></table>
-<table width="100%"> <thead> <tr valign="top" align="left"> <th colspan="2"> <h3> <samp><a rel="noopener"
+</blockquote></dd><dt><p><strong>References</strong></dt><dd><blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol><li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol></blockquote></dd><dt><p><strong>Path</strong></dt><dd><blockquote>/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/crc-class.js</blockquote></dd></dl></details></td></tr></tfoot></table>
+,<a name="class-crccontextcodebase"></a>
+<table width="100%"><thead><tr valign="top" align="left"><th colspan="2"><h3><samp><a rel="noopener"
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
-      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a> <code>CrcContextCodebase</code> </samp> </h3> <blockquote> Tracks contextual data for a collection of source code files. </blockquote> </th> </tr><tr valign="top" align="left"> <th>Responsibilities</th> <th>Collaborators</th> </tr></thead> <tbody> <tr valign="top" align="left"> <td width="50%"> None found.  </td><td width="50%">  None found.  </td></tr></tbody> <tfoot valign="top" align="left"> <tr valign="top" align="left" width="100%"> <td bgcolor="#fcfcfc" colspan="2"> <details> <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>CrcContextCodebase</code> details...</summary> <dl> <dt><p><strong>Source code</strong></dt> <dd><blockquote>
+      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>CrcContextCodebase</code></samp></h3><blockquote>Tracks contextual data for a collection of source code files.</blockquote></th></tr><tr valign="top" align="left"><th>Responsibilities</th><th>Collaborators</th></tr></thead><tbody><tr valign="top" align="left"><td width="50%">None found. </td><td width="50%"> None found. </td></tr></tbody><tfoot valign="top" align="left"><tr valign="top" align="left" width="100%"><td bgcolor="#fcfcfc" colspan="2"><details><summary><img src="img/icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>CrcContextCodebase</code> details...</summary><dl><dt><p><strong>Source code</strong></dt><dd><blockquote>
 
 ```js
 const CrcContext = require("./crc-context");
@@ -324,10 +325,11 @@ module.exports = CrcContextCodebase;
 
 ```
 
-</blockquote> </dd> <dt><p><strong>References</strong></dt> <dd> <blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol> <li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol> </blockquote> </dd> <dt><p><strong>Path</strong></dt> <dd> <blockquote> /eslint-plugin-crc/lib/crc/crc-context-codebase.js </blockquote> </dd> </dl> </details> </td></tr></tfoot></table>
-<table width="100%"> <thead> <tr valign="top" align="left"> <th colspan="2"> <h3> <samp><a rel="noopener"
+</blockquote></dd><dt><p><strong>References</strong></dt><dd><blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol><li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol></blockquote></dd><dt><p><strong>Path</strong></dt><dd><blockquote>/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/crc-context-codebase.js</blockquote></dd></dl></details></td></tr></tfoot></table>
+,<a name="class-crccontext"></a>
+<table width="100%"><thead><tr valign="top" align="left"><th colspan="2"><h3><samp><a rel="noopener"
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
-      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a> <code>CrcContext</code> </samp> </h3> <blockquote> Provides contextual information about source code. </blockquote> </th> </tr><tr valign="top" align="left"> <th>Responsibilities</th> <th>Collaborators</th> </tr></thead> <tbody> <tr valign="top" align="left"> <td width="50%"> None found.  </td><td width="50%">  None found.  </td></tr></tbody> <tfoot valign="top" align="left"> <tr valign="top" align="left" width="100%"> <td bgcolor="#fcfcfc" colspan="2"> <details> <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>CrcContext</code> details...</summary> <dl> <dt><p><strong>Source code</strong></dt> <dd><blockquote>
+      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>CrcContext</code></samp></h3><blockquote>Provides contextual information about source code.</blockquote></th></tr><tr valign="top" align="left"><th>Responsibilities</th><th>Collaborators</th></tr></thead><tbody><tr valign="top" align="left"><td width="50%">None found. </td><td width="50%"> None found. </td></tr></tbody><tfoot valign="top" align="left"><tr valign="top" align="left" width="100%"><td bgcolor="#fcfcfc" colspan="2"><details><summary><img src="img/icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>CrcContext</code> details...</summary><dl><dt><p><strong>Source code</strong></dt><dd><blockquote>
 
 ```js
 const NodeManager = require("./node-manager");
@@ -382,10 +384,11 @@ module.exports = CrcContext;
 
 ```
 
-</blockquote> </dd> <dt><p><strong>References</strong></dt> <dd> <blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol> <li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol> </blockquote> </dd> <dt><p><strong>Path</strong></dt> <dd> <blockquote> /eslint-plugin-crc/lib/crc/crc-context.js </blockquote> </dd> </dl> </details> </td></tr></tfoot></table>
-<table width="100%"> <thead> <tr valign="top" align="left"> <th colspan="2"> <h3> <samp><a rel="noopener"
+</blockquote></dd><dt><p><strong>References</strong></dt><dd><blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol><li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol></blockquote></dd><dt><p><strong>Path</strong></dt><dd><blockquote>/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/crc-context.js</blockquote></dd></dl></details></td></tr></tfoot></table>
+,<a name="class-crcmodel"></a>
+<table width="100%"><thead><tr valign="top" align="left"><th colspan="2"><h3><samp><a rel="noopener"
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
-      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a> <code>CrcModel</code> </samp> </h3> <blockquote> Represents a **Class-Responsibility-Collaboration model**, which expresses the scope of an object&#39;s behaviors (**_responsibilities_**) and the objects it depends on to fulfill its responsibilities (**_collaborators_**). </blockquote> </th> </tr><tr valign="top" align="left"> <th>Responsibilities</th> <th>Collaborators</th> </tr></thead> <tbody> <tr valign="top" align="left"> <td width="50%"> None found.  </td><td width="50%">  None found.  </td></tr></tbody> <tfoot valign="top" align="left"> <tr valign="top" align="left" width="100%"> <td bgcolor="#fcfcfc" colspan="2"> <details> <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>CrcModel</code> details...</summary> <dl> <dt><p><strong>Source code</strong></dt> <dd><blockquote>
+      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>CrcModel</code></samp></h3><blockquote>Represents a **Class-Responsibility-Collaboration model**, which expresses the scope of an object&#39;s behaviors (**_responsibilities_**) and the objects it depends on to fulfill its responsibilities (**_collaborators_**).</blockquote></th></tr><tr valign="top" align="left"><th>Responsibilities</th><th>Collaborators</th></tr></thead><tbody><tr valign="top" align="left"><td width="50%">None found. </td><td width="50%"> None found. </td></tr></tbody><tfoot valign="top" align="left"><tr valign="top" align="left" width="100%"><td bgcolor="#fcfcfc" colspan="2"><details><summary><img src="img/icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>CrcModel</code> details...</summary><dl><dt><p><strong>Source code</strong></dt><dd><blockquote>
 
 ```js
 /**
@@ -398,6 +401,7 @@ module.exports = CrcContext;
  */
 
 const CrcResponsibility = require("./crc-responsibility");
+const {defaults} = require("lodash");
 
 class CrcModel {
   /**
@@ -409,6 +413,8 @@ class CrcModel {
    * @param {CrcClass} [params.class] - A `class` representation.
    * @param {array<CrcClass>} [params.collaborators] - A collection of zero or
    * more CrcClasses that this object depends on.
+   * @param {object} [params.meta] - An object with meta data necessary for
+   *  visually rendering the CrcModel.
    * @param {array<CrcResponsibility>} [params.responsibilities] - A list of
    * data this object must maintain and/or operations it must perform.
    * @example
@@ -419,10 +425,13 @@ class CrcModel {
    * });
    */
   // eslint-disable-next-line node/no-unsupported-features
-  constructor (params = defaultParams) {
-    this.class = params.class;
-    this.collaborators = params.collaborators;
-    this.responsibilities = CrcResponsibility.assign(params.class);
+  constructor (params) {
+    const parameters = defaults({
+    }, params, defaultParams);
+    this.class = parameters.class;
+    this.collaborators = parameters.collaborators;
+    this.meta = parameters.meta;
+    this.responsibilities = CrcResponsibility.assign(parameters.class);
   }
 }
 
@@ -435,6 +444,12 @@ class CrcModel {
 const defaultParams = {
   "class": null,
   "collaborators": [],
+  "meta": {
+    "toc": {
+      "anchor": null,
+      "link": null
+    }
+  },
   "responsibilities": []
 };
 
@@ -442,10 +457,11 @@ module.exports = CrcModel;
 
 ```
 
-</blockquote> </dd> <dt><p><strong>References</strong></dt> <dd> <blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol> <li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol> </blockquote> </dd> <dt><p><strong>Path</strong></dt> <dd> <blockquote> /eslint-plugin-crc/lib/crc/crc-model.js </blockquote> </dd> </dl> </details> </td></tr></tfoot></table>
-<table width="100%"> <thead> <tr valign="top" align="left"> <th colspan="2"> <h3> <samp><a rel="noopener"
+</blockquote></dd><dt><p><strong>References</strong></dt><dd><blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol><li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol></blockquote></dd><dt><p><strong>Path</strong></dt><dd><blockquote>/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/crc-model.js</blockquote></dd></dl></details></td></tr></tfoot></table>
+,<a name="class-crcreporter"></a>
+<table width="100%"><thead><tr valign="top" align="left"><th colspan="2"><h3><samp><a rel="noopener"
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
-      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a> <code>CrcReporter</code> </samp> </h3> <blockquote> Generates an array of `CrcClasses`. </blockquote> </th> </tr><tr valign="top" align="left"> <th>Responsibilities</th> <th>Collaborators</th> </tr></thead> <tbody> <tr valign="top" align="left"> <td width="50%"> None found.  </td><td width="50%">  None found.  </td></tr></tbody> <tfoot valign="top" align="left"> <tr valign="top" align="left" width="100%"> <td bgcolor="#fcfcfc" colspan="2"> <details> <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>CrcReporter</code> details...</summary> <dl> <dt><p><strong>Source code</strong></dt> <dd><blockquote>
+      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>CrcReporter</code></samp></h3><blockquote>Generates an array of `CrcClasses`.</blockquote></th></tr><tr valign="top" align="left"><th>Responsibilities</th><th>Collaborators</th></tr></thead><tbody><tr valign="top" align="left"><td width="50%">None found. </td><td width="50%"> None found. </td></tr></tbody><tfoot valign="top" align="left"><tr valign="top" align="left" width="100%"><td bgcolor="#fcfcfc" colspan="2"><details><summary><img src="img/icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>CrcReporter</code> details...</summary><dl><dt><p><strong>Source code</strong></dt><dd><blockquote>
 
 ```js
 const CrcClass = require("./crc-class");
@@ -459,6 +475,7 @@ const CrcModel = require("./crc-model");
 class CrcReporter {
   constructor () {
     this.crcModels = [];
+    this.codebase = null;
   }
 
   /**
@@ -470,10 +487,10 @@ class CrcReporter {
    */
 
   report (results) {
-    const codebase = new CrcContextCodebase(results);
+    this.codebase = new CrcContextCodebase(results);
 
     const crcClasses = [];
-    codebase.contexts.forEach((context) => {
+    this.codebase.contexts.forEach((context) => {
       const crcClass = CrcClass.factory(context);
       crcClasses.push(crcClass);
     });
@@ -492,10 +509,11 @@ module.exports = CrcReporter;
 
 ```
 
-</blockquote> </dd> <dt><p><strong>References</strong></dt> <dd> <blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol> <li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol> </blockquote> </dd> <dt><p><strong>Path</strong></dt> <dd> <blockquote> /eslint-plugin-crc/lib/crc/crc-reporter.js </blockquote> </dd> </dl> </details> </td></tr></tfoot></table>
-<table width="100%"> <thead> <tr valign="top" align="left"> <th colspan="2"> <h3> <samp><a rel="noopener"
+</blockquote></dd><dt><p><strong>References</strong></dt><dd><blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol><li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol></blockquote></dd><dt><p><strong>Path</strong></dt><dd><blockquote>/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/crc-reporter.js</blockquote></dd></dl></details></td></tr></tfoot></table>
+,<a name="class-crcresponsibility"></a>
+<table width="100%"><thead><tr valign="top" align="left"><th colspan="2"><h3><samp><a rel="noopener"
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
-      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a> <code>CrcResponsibility</code> </samp> </h3> <blockquote> eslint-disable-next-line node/no-unpublished-require </blockquote> </th> </tr><tr valign="top" align="left"> <th>Responsibilities</th> <th>Collaborators</th> </tr></thead> <tbody> <tr valign="top" align="left"> <td width="50%"> None found.  </td><td width="50%">  None found.  </td></tr></tbody> <tfoot valign="top" align="left"> <tr valign="top" align="left" width="100%"> <td bgcolor="#fcfcfc" colspan="2"> <details> <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>CrcResponsibility</code> details...</summary> <dl> <dt><p><strong>Source code</strong></dt> <dd><blockquote>
+      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>CrcResponsibility</code></samp></h3><blockquote>eslint-disable-next-line node/no-unpublished-require</blockquote></th></tr><tr valign="top" align="left"><th>Responsibilities</th><th>Collaborators</th></tr></thead><tbody><tr valign="top" align="left"><td width="50%">None found. </td><td width="50%"> None found. </td></tr></tbody><tfoot valign="top" align="left"><tr valign="top" align="left" width="100%"><td bgcolor="#fcfcfc" colspan="2"><details><summary><img src="img/icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>CrcResponsibility</code> details...</summary><dl><dt><p><strong>Source code</strong></dt><dd><blockquote>
 
 ```js
 // eslint-disable-next-line node/no-unpublished-require
@@ -577,10 +595,11 @@ module.exports = CrcResponsibility;
 
 ```
 
-</blockquote> </dd> <dt><p><strong>References</strong></dt> <dd> <blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol> <li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol> </blockquote> </dd> <dt><p><strong>Path</strong></dt> <dd> <blockquote> /eslint-plugin-crc/lib/crc/crc-responsibility.js </blockquote> </dd> </dl> </details> </td></tr></tfoot></table>
-<table width="100%"> <thead> <tr valign="top" align="left"> <th colspan="2"> <h3> <samp><a rel="noopener"
+</blockquote></dd><dt><p><strong>References</strong></dt><dd><blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol><li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol></blockquote></dd><dt><p><strong>Path</strong></dt><dd><blockquote>/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/crc-responsibility.js</blockquote></dd></dl></details></td></tr></tfoot></table>
+,<a name="class-__dirname"></a>
+<table width="100%"><thead><tr valign="top" align="left"><th colspan="2"><h3><samp><a rel="noopener"
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
-      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a> <code>__dirname</code> </samp> </h3> <blockquote> `crc` module. </blockquote> </th> </tr><tr valign="top" align="left"> <th>Responsibilities</th> <th>Collaborators</th> </tr></thead> <tbody> <tr valign="top" align="left"> <td width="50%"> None found.  </td><td width="50%">  None found.  </td></tr></tbody> <tfoot valign="top" align="left"> <tr valign="top" align="left" width="100%"> <td bgcolor="#fcfcfc" colspan="2"> <details> <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>__dirname</code> details...</summary> <dl> <dt><p><strong>Source code</strong></dt> <dd><blockquote>
+      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>__dirname</code></samp></h3><blockquote>`crc` module.</blockquote></th></tr><tr valign="top" align="left"><th>Responsibilities</th><th>Collaborators</th></tr></thead><tbody><tr valign="top" align="left"><td width="50%">None found. </td><td width="50%"> None found. </td></tr></tbody><tfoot valign="top" align="left"><tr valign="top" align="left" width="100%"><td bgcolor="#fcfcfc" colspan="2"><details><summary><img src="img/icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>__dirname</code> details...</summary><dl><dt><p><strong>Source code</strong></dt><dd><blockquote>
 
 ```js
 /**
@@ -613,10 +632,11 @@ module.exports = requireIndex(__dirname);
 
 ```
 
-</blockquote> </dd> <dt><p><strong>References</strong></dt> <dd> <blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol> <li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol> </blockquote> </dd> <dt><p><strong>Path</strong></dt> <dd> <blockquote> /eslint-plugin-crc/lib/crc/index.js </blockquote> </dd> </dl> </details> </td></tr></tfoot></table>
-<table width="100%"> <thead> <tr valign="top" align="left"> <th colspan="2"> <h3> <samp><a rel="noopener"
+</blockquote></dd><dt><p><strong>References</strong></dt><dd><blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol><li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol></blockquote></dd><dt><p><strong>Path</strong></dt><dd><blockquote>/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/index.js</blockquote></dd></dl></details></td></tr></tfoot></table>
+,<a name="class-nodemanager"></a>
+<table width="100%"><thead><tr valign="top" align="left"><th colspan="2"><h3><samp><a rel="noopener"
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
-      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a> <code>NodeManager</code> </samp> </h3> <blockquote> A utility object that manages ASTNode identity and parsing. </blockquote> </th> </tr><tr valign="top" align="left"> <th>Responsibilities</th> <th>Collaborators</th> </tr></thead> <tbody> <tr valign="top" align="left"> <td width="50%"> None found.  </td><td width="50%">  None found.  </td></tr></tbody> <tfoot valign="top" align="left"> <tr valign="top" align="left" width="100%"> <td bgcolor="#fcfcfc" colspan="2"> <details> <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>NodeManager</code> details...</summary> <dl> <dt><p><strong>Source code</strong></dt> <dd><blockquote>
+      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>NodeManager</code></samp></h3><blockquote>A utility object that manages ASTNode identity and parsing.</blockquote></th></tr><tr valign="top" align="left"><th>Responsibilities</th><th>Collaborators</th></tr></thead><tbody><tr valign="top" align="left"><td width="50%">None found. </td><td width="50%"> None found. </td></tr></tbody><tfoot valign="top" align="left"><tr valign="top" align="left" width="100%"><td bgcolor="#fcfcfc" colspan="2"><details><summary><img src="img/icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>NodeManager</code> details...</summary><dl><dt><p><strong>Source code</strong></dt><dd><blockquote>
 
 ```js
 const SourceCodeFactory = require("./source-code-factory");
@@ -703,10 +723,11 @@ module.exports = NodeManager;
 
 ```
 
-</blockquote> </dd> <dt><p><strong>References</strong></dt> <dd> <blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol> <li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol> </blockquote> </dd> <dt><p><strong>Path</strong></dt> <dd> <blockquote> /eslint-plugin-crc/lib/crc/node-manager.js </blockquote> </dd> </dl> </details> </td></tr></tfoot></table>
-<table width="100%"> <thead> <tr valign="top" align="left"> <th colspan="2"> <h3> <samp><a rel="noopener"
+</blockquote></dd><dt><p><strong>References</strong></dt><dd><blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol><li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol></blockquote></dd><dt><p><strong>Path</strong></dt><dd><blockquote>/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/node-manager.js</blockquote></dd></dl></details></td></tr></tfoot></table>
+,<a name="class-nullsourcecode"></a>
+<table width="100%"><thead><tr valign="top" align="left"><th colspan="2"><h3><samp><a rel="noopener"
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
-      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a> <code>NullSourceCode</code> </samp> </h3> <blockquote>  </blockquote> </th> </tr><tr valign="top" align="left"> <th>Responsibilities</th> <th>Collaborators</th> </tr></thead> <tbody> <tr valign="top" align="left"> <td width="50%"> None found.  </td><td width="50%">  None found.  </td></tr></tbody> <tfoot valign="top" align="left"> <tr valign="top" align="left" width="100%"> <td bgcolor="#fcfcfc" colspan="2"> <details> <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>NullSourceCode</code> details...</summary> <dl> <dt><p><strong>Source code</strong></dt> <dd><blockquote>
+      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>NullSourceCode</code></samp></h3><blockquote></blockquote></th></tr><tr valign="top" align="left"><th>Responsibilities</th><th>Collaborators</th></tr></thead><tbody><tr valign="top" align="left"><td width="50%">None found. </td><td width="50%"> None found. </td></tr></tbody><tfoot valign="top" align="left"><tr valign="top" align="left" width="100%"><td bgcolor="#fcfcfc" colspan="2"><details><summary><img src="img/icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>NullSourceCode</code> details...</summary><dl><dt><p><strong>Source code</strong></dt><dd><blockquote>
 
 ```js
 const nullAst = require("./null-ast.json");
@@ -726,10 +747,101 @@ module.exports = NullSourceCode;
 
 ```
 
-</blockquote> </dd> <dt><p><strong>References</strong></dt> <dd> <blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol> <li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol> </blockquote> </dd> <dt><p><strong>Path</strong></dt> <dd> <blockquote> /eslint-plugin-crc/lib/crc/null-source-code.js </blockquote> </dd> </dl> </details> </td></tr></tfoot></table>
-<table width="100%"> <thead> <tr valign="top" align="left"> <th colspan="2"> <h3> <samp><a rel="noopener"
+</blockquote></dd><dt><p><strong>References</strong></dt><dd><blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol><li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol></blockquote></dd><dt><p><strong>Path</strong></dt><dd><blockquote>/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/null-source-code.js</blockquote></dd></dl></details></td></tr></tfoot></table>
+,<a name="const-isreachable"></a>
+<table width="100%"><thead><tr valign="top" align="left"><th colspan="2"><h3><samp><a rel="noopener"
+      href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const"
+      title="This declaration creates a constant whose scope can be either global or local to the block in which it is declared. Global constants do not become properties of the window object, unlike var variables. An initializer for a constant is required; that is, you must specify its value in the same statement in which it's declared (which makes sense, given that it can't be changed later).">const</a><code>isReachable</code></samp></h3><blockquote>----------- Private -----------</blockquote></th></tr><tr valign="top" align="left"><th>Responsibilities</th><th>Collaborators</th></tr></thead><tbody><tr valign="top" align="left"><td width="50%">None found. </td><td width="50%"> None found. </td></tr></tbody><tfoot valign="top" align="left"><tr valign="top" align="left" width="100%"><td bgcolor="#fcfcfc" colspan="2"><details><summary><img src="img/icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>isReachable</code> details...</summary><dl><dt><p><strong>Source code</strong></dt><dd><blockquote>
+
+```js
+const constructorSuper = require("eslint/lib/rules/constructor-super");
+const {last} = require("lodash");
+
+/*
+ *-----------
+ * Private
+ *-----------
+ */
+
+/**
+ * Checks whether a given code path segment is reachable or not.
+ *
+ * @param {CodePathSegment} segment - A code path segment to check.
+ * @returns {boolean} `true` if the segment is reachable.
+ */
+
+const isReachable = (segment) => segment.reachable;
+
+/**
+ * Checks whether or not a given node is a constructor.
+ *
+ * @param {ASTNode} node - A node to check. This node type is one of
+ *   `Program`, `FunctionDeclaratikon`, `FunctionExpression`, and
+ *   `ArrowFunctionExpression`.
+ * @returns {boolean} `true` if the node is a constructor.
+ */
+
+const isConstructorFunction = (node) => (node.type === "FunctionExpression" && node.parent.type === "MethodDefinition" && node.parent.kind === "constructor");
+
+/**
+ * Checks whether a given node can be a constructor or not.
+ *
+ * @param {ASTNode} node - A node to check.
+ * @returns {boolean} `true` if the node can be a constructor.
+ */
+
+const isPossibleConstructor = (node) => {
+  if (!node) {
+    return false;
+  }
+
+  switch (node.type) {
+          case "CallExpression":
+          case "ClassExpression":
+          case "FunctionExpression":
+          case "MemberExpression":
+          case "MetaProperty":
+          case "NewExpression":
+          case "TaggedTemplateExpression":
+          case "ThisExpression":
+          case "YieldExpression":
+            return true;
+
+          case "AssignmentExpression":
+            return isPossibleConstructor(node.right);
+
+          case "ConditionalExpression":
+            return (isPossibleConstructor(node.alternate) || isPossibleConstructor(node.consequent));
+
+          case "Identifier":
+            return node.name !== "undefined";
+
+          case "LogicalExpression":
+            return (isPossibleConstructor(node.left) || isPossibleConstructor(node.right));
+
+          case "SequenceExpression":
+            return isPossibleConstructor(last(node.expressions));
+
+          default:
+            return false;
+  }
+};
+
+
+module.exports = {
+  constructorSuper,
+  isConstructorFunction,
+  isPossibleConstructor,
+  isReachable
+};
+
+```
+
+</blockquote></dd><dt><p><strong>References</strong></dt><dd><blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol><li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol></blockquote></dd><dt><p><strong>Path</strong></dt><dd><blockquote>/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/prototypable-finder.js</blockquote></dd></dl></details></td></tr></tfoot></table>
+,<a name="class-sourcecodefactory"></a>
+<table width="100%"><thead><tr valign="top" align="left"><th colspan="2"><h3><samp><a rel="noopener"
       href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
-      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a> <code>SourceCodeFactory</code> </samp> </h3> <blockquote> A helper object that generates eslint SourceCode objects. </blockquote> </th> </tr><tr valign="top" align="left"> <th>Responsibilities</th> <th>Collaborators</th> </tr></thead> <tbody> <tr valign="top" align="left"> <td width="50%"> None found.  </td><td width="50%">  None found.  </td></tr></tbody> <tfoot valign="top" align="left"> <tr valign="top" align="left" width="100%"> <td bgcolor="#fcfcfc" colspan="2"> <details> <summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>SourceCodeFactory</code> details...</summary> <dl> <dt><p><strong>Source code</strong></dt> <dd><blockquote>
+      title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>SourceCodeFactory</code></samp></h3><blockquote>A helper object that generates eslint SourceCode objects.</blockquote></th></tr><tr valign="top" align="left"><th>Responsibilities</th><th>Collaborators</th></tr></thead><tbody><tr valign="top" align="left"><td width="50%">None found. </td><td width="50%"> None found. </td></tr></tbody><tfoot valign="top" align="left"><tr valign="top" align="left" width="100%"><td bgcolor="#fcfcfc" colspan="2"><details><summary><img src="img/icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>SourceCodeFactory</code> details...</summary><dl><dt><p><strong>Source code</strong></dt><dd><blockquote>
 
 ```js
 const NullSourceCode = require("./null-source-code.js");
@@ -775,4 +887,5 @@ module.exports = SourceCodeFactory;
 
 ```
 
-</blockquote> </dd> <dt><p><strong>References</strong></dt> <dd> <blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol> <li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol> </blockquote> </dd> <dt><p><strong>Path</strong></dt> <dd> <blockquote> /eslint-plugin-crc/lib/crc/source-code-factory.js </blockquote> </dd> </dl> </details> </td></tr></tfoot></table>
+</blockquote></dd><dt><p><strong>References</strong></dt><dd><blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br><ol><li>TODO: reference one.</li><li>TODO: reference two.</li><li>TODO: reference one.</li></ol></blockquote></dd><dt><p><strong>Path</strong></dt><dd><blockquote>/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/source-code-factory.js</blockquote></dd></dl></details></td></tr></tfoot></table>
+
