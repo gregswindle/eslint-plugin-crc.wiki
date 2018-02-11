@@ -1,7 +1,3 @@
-# Common Vocabulary
-
-> Generated on Fri Feb 09 2018.
-
 ## Index of terms
 
  1. [**feat**](#feat) <sup>conventional-commit-type</sup>
