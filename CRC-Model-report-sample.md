@@ -1,6 +1,6 @@
 # CRC Model Report
 
-> Object count: 16. _Generated on 2018-02-13T06:38:26.779Z_.
+> Object count: 16. _Generated on 2018-02-13T14:38:38.827Z_.
 
 ## Table of contents
 
@@ -31,6 +31,8 @@
 <h3><samp><a rel="noopener"
             href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object"
             title="The Object constructor creates an object wrapper.">Object</a><code>astConfig</code></samp>
+
+extends <code>astConfig</code>
 
 </h3>
 <blockquote>
@@ -187,12 +189,16 @@ module.exports = Object.freeze(astConfig);
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>astConfig</code> is referenced <em>2</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [1569 : 1578]</li>
+
+  <li>File name: [1905 : 1914]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -253,8 +259,6 @@ const NullSourceCode = require("./null-source-code");
 const prototypable = require("./prototypable");
 const {
   chain,
-  find,
-  first,
   get,
   invoke
 } = require("lodash");
@@ -280,7 +284,6 @@ const createParamsFromCrcContext = (context) => {
   const code = get(context, "code");
   const nodes = get(context, "nodes");
   const firstNode = get(invoke(nodes, "values().next()"), "value");
-  const body = get(context, "code.ast.body");
   const proto = prototypable.getPrototypeOf(context);
   const name = get(firstNode, "name") || proto.name;
 
@@ -374,12 +377,22 @@ module.exports = CrcClass;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>CrcClass</code> is referenced <em>5</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [1296 : 1304]</li>
+
+  <li>File name: [2965 : 2973]</li>
+
+  <li>File name: [3000 : 3008]</li>
+
+  <li>File name: [3086 : 3094]</li>
+
+  <li>File name: [3177 : 3185]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -486,12 +499,16 @@ module.exports = CrcCodebase;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>CrcCodebase</code> is referenced <em>2</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [287 : 298]</li>
+
+  <li>File name: [935 : 946]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -602,12 +619,18 @@ module.exports = CrcContext;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>CrcContext</code> is referenced <em>3</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [298 : 308]</li>
+
+  <li>File name: [995 : 1005]</li>
+
+  <li>File name: [1080 : 1090]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -710,12 +733,18 @@ module.exports = CrcMeta;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>CrcMeta</code> is referenced <em>3</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [228 : 235]</li>
+
+  <li>File name: [1043 : 1050]</li>
+
+  <li>File name: [1132 : 1139]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -787,6 +816,7 @@ data this object must maintain and/or operations it must perform."</li>
 ```js
 const CrcClass = require("./crc-class");
 const CrcResponsibility = require("./crc-responsibility");
+const {get} = require("lodash");
 
 /**
  * Default parameters for a CrcModel NullObject.
@@ -853,15 +883,13 @@ class CrcModel {
     this.collaborators = params.collaborators;
     this.meta = params.meta;
     this.responsibilities =
-      CrcResponsibility.create(params.class).all;
+      get(CrcResponsibility.create(params.class), "all") || [];
     CrcResponsibility.assign(this.class);
-
-    // Console.log(this.responsibilities);
   }
 
   static get nullObject () {
     class NullCrcModel extends CrcModel {}
-    return new NullCrcModel(defaultConstructorParams);
+    return new NullCrcModel();
   }
 }
 
@@ -872,12 +900,18 @@ module.exports = CrcModel;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>CrcModel</code> is referenced <em>3</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [1408 : 1416]</li>
+
+  <li>File name: [2452 : 2460]</li>
+
+  <li>File name: [2519 : 2527]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -981,12 +1015,16 @@ module.exports = CrcReporter;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>CrcReporter</code> is referenced <em>2</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [184 : 195]</li>
+
+  <li>File name: [910 : 921]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -1146,12 +1184,18 @@ module.exports = CrcResponsibility;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>CrcResponsibility</code> is referenced <em>3</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [664 : 681]</li>
+
+  <li>File name: [1311 : 1328]</li>
+
+  <li>File name: [2284 : 2301]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -1173,6 +1217,8 @@ module.exports = CrcResponsibility;
 <h3><samp><a rel="noopener"
             href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object"
             title="The Object constructor creates an object wrapper.">Object</a><code>crc</code></samp>
+
+extends <code>requireIndex</code>
 
 </h3>
 <blockquote>
@@ -1215,15 +1261,19 @@ None found.
  * @exports eslint-plugin-crc/crc
  */
 
-//---------------------------------------------------------------------------
-// Requirements
-//---------------------------------------------------------------------------
+/*
+ *---------------------------------------------------------------------------
+ * Requirements
+ *---------------------------------------------------------------------------
+ */
 
 const requireIndex = require("requireindex");
 
-//----------------------------------------------------------------------------
-// Plugin Definition
-//----------------------------------------------------------------------------
+/*
+ *----------------------------------------------------------------------------
+ * Plugin Definition
+ *----------------------------------------------------------------------------
+ */
 
 const crc = requireIndex(__dirname);
 
@@ -1234,12 +1284,16 @@ module.exports = crc;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>crc</code> is referenced <em>2</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [541 : 544]</li>
+
+  <li>File name: [590 : 593]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -1295,7 +1349,6 @@ None found.
 <blockquote>
 
 ```js
-const SourceCodeFactory = require("./source-code-factory");
 const estraverse = require("estraverse");
 const prototypable = require("./prototypable");
 const {get} = require("lodash");
@@ -1336,12 +1389,15 @@ class NodeManager {
    * @param {string} filePath - The path to the file with source code.
    * @param {ASTNode} node    - The ASTNode within a source code file.
    *
-   * @returns {string} The source code file path followed by #Identifier.name
+   * @returns {string|null} The source code file path followed by #Identifier.name
    *  (if applicable).
    */
 
   static getNamespace (filePath, node) {
-    return `${filePath}${NodeManager.getNodeName(node)}`;
+    if (filePath) {
+      return `${filePath}${NodeManager.getNodeName(node)}`;
+    }
+    return null;
   }
 
   /**
@@ -1359,21 +1415,6 @@ class NodeManager {
     }
     return "";
   }
-
-  /**
-   * @static parse - Extracts all nodes from a single eslint Result object.
-   *
-   * @param {Result} result - The eslint Result object with ASTNodes.
-   *
-   * @returns {Map.<string, ASTNode>} A Map of all nodes withing multiple
-   *  source code files, referencable by source file.
-   */
-
-  static parse (result) {
-    const code = SourceCodeFactory.parse(result);
-    const namespace = NodeManager.getNamespace(result.filePath);
-    return NodeManager.getAllNodes(namespace, code);
-  }
 }
 
 Object.assign(NodeManager, prototypable);
@@ -1385,12 +1426,22 @@ module.exports = NodeManager;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>NodeManager</code> is referenced <em>5</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [202 : 213]</li>
+
+  <li>File name: [770 : 781]</li>
+
+  <li>File name: [1332 : 1343]</li>
+
+  <li>File name: [1774 : 1785]</li>
+
+  <li>File name: [1820 : 1831]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -1454,6 +1505,7 @@ const CrcClass = require("./crc-class");
  * A CrcClass NullObject.
  * @class
  */
+
 class NullCrcClass extends CrcClass {
 }
 
@@ -1464,12 +1516,16 @@ module.exports = NullCrcClass;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>NullCrcClass</code> is referenced <em>2</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [93 : 105]</li>
+
+  <li>File name: [145 : 157]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -1544,12 +1600,16 @@ module.exports = NullCrcMeta;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>NullCrcMeta</code> is referenced <em>2</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [93 : 104]</li>
+
+  <li>File name: [142 : 153]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -1613,6 +1673,7 @@ const CrcModel = require("./crc-model");
  * A CrcModel NullObject.
  * @class
  */
+
 class NullCrcModel extends CrcModel {
 
 }
@@ -1624,12 +1685,16 @@ module.exports = NullCrcModel;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>NullCrcModel</code> is referenced <em>2</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [93 : 105]</li>
+
+  <li>File name: [146 : 158]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -1710,10 +1775,6 @@ class NullSourceCode extends SourceCode {
   constructor () {
     super(emptyCode, nullAst);
   }
-
-  static create () {
-    return new NullSourceCode();
-  }
 }
 
 module.exports = NullSourceCode;
@@ -1723,12 +1784,16 @@ module.exports = NullSourceCode;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>NullSourceCode</code> is referenced <em>2</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [381 : 395]</li>
+
+  <li>File name: [491 : 505]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -1750,6 +1815,8 @@ module.exports = NullSourceCode;
 <h3><samp><a rel="noopener"
             href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object"
             title="The Object constructor creates an object wrapper.">Object</a><code>prototypable</code></samp>
+
+extends <code>esquery</code>
 
 </h3>
 <blockquote>
@@ -1784,7 +1851,6 @@ None found.
 <blockquote>
 
 ```js
-
 
 const esquery = require("esquery");
 const {
@@ -1834,8 +1900,8 @@ const visitNewExpression = (context) => {
 
 const getSuperClass = (context, node) => {
   const superClassName = get(
-    first(get(node, "right.arguments")),
-    "object.name"
+    first(get(node, "declarations")),
+    "id.name"
   );
   return first(esquery.match(
     context.code.ast,
@@ -1855,7 +1921,7 @@ const visitObjectExpression = (context) => {
     "meta": {
       "kind": "Object"
     },
-    "name": get(node, "left.object.name"),
+    "name": get(context.nodes.get(context.filePath), "name"),
     superClass
   };
 };
@@ -1876,21 +1942,22 @@ const visitPrototypeConstructor = (context) => {
 const getPrototypeOf = (node) => {
   let index = 0;
   const ONE = 1;
+  let proto = nullResult;
   const fns = [
     visitClass,
     visitNewExpression,
-    visitObjectExpression,
-    visitPrototypeConstructor
+    visitPrototypeConstructor,
+    visitObjectExpression
   ];
 
   for (; index < fns.length; index += ONE) {
-    const proto = fns[index](node);
+    proto = fns[index](node);
     if (isString(proto.name)) {
-      return proto;
+      break;
     }
   }
-  nullResult.name = get(node.nodes.get(node.filePath), "name");
-  return nullResult;
+
+  return proto;
 };
 
 /**
@@ -1899,6 +1966,7 @@ const getPrototypeOf = (node) => {
  * @exports eslint-plugin-crc/crc/prototypable
  * @constant
  */
+
 const prototypable = {
   /**
    * Returns a prototype ASTNode.
@@ -1910,7 +1978,7 @@ const prototypable = {
    */
 
   getPrototypeOf
-}
+};
 
 module.exports = prototypable;
 
@@ -1919,12 +1987,16 @@ module.exports = prototypable;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>prototypable</code> is referenced <em>2</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [2658 : 2670]</li>
+
+  <li>File name: [2984 : 2996]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
@@ -2034,12 +2106,22 @@ module.exports = SourceCodeFactory;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong>Square is referenced <em>n</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>SourceCodeFactory</code> is referenced <em>5</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
 <ol>
-<li>TODO: reference one.</li>
-<li>TODO: reference two.</li>
-<li>TODO: reference one.</li>
+
+  <li>File name: [357 : 374]</li>
+
+  <li>File name: [947 : 964]</li>
+
+  <li>File name: [1014 : 1031]</li>
+
+  <li>File name: [1056 : 1073]</li>
+
+  <li>File name: [1293 : 1310]</li>
+
 </ol>
+
 </blockquote>
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
