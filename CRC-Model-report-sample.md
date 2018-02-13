@@ -1,10 +1,10 @@
 # CRC Model Report
 
-> Object count: 16. _Generated on 2018-02-11T23:25:30.162Z_.
+> Object count: 16. _Generated on 2018-02-13T06:34:58.931Z_.
 
 ## Table of contents
 
-- [class astConfig](#class-astconfig)
+- [Object astConfig](#object-astconfig)
 - [class CrcClass](#class-crcclass)
 - [class CrcCodebase](#class-crccodebase)
 - [class CrcContext](#class-crccontext)
@@ -12,25 +12,25 @@
 - [class CrcModel](#class-crcmodel)
 - [class CrcReporter](#class-crcreporter)
 - [class CrcResponsibility](#class-crcresponsibility)
-- [class __dirname](#class-__dirname)
+- [Object crc](#object-crc)
 - [class NodeManager](#class-nodemanager)
 - [class NullCrcClass](#class-nullcrcclass)
 - [class NullCrcMeta](#class-nullcrcmeta)
 - [class NullCrcModel](#class-nullcrcmodel)
 - [class NullSourceCode](#class-nullsourcecode)
-- [class getPrototypeOf](#class-getprototypeof)
+- [Object prototypable](#object-prototypable)
 - [class SourceCodeFactory](#class-sourcecodefactory)
 
 ## CRC Models
 
-<a name="class-astconfig"></a>
+<a name="object-astconfig"></a>
 <table width="100%">
 <thead>
 <tr valign="top" align="left">
 <th colspan="2">
 <h3><samp><a rel="noopener"
-            href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
-            title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>astConfig</code></samp>
+            href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object"
+            title="The Object constructor creates an object wrapper.">Object</a><code>astConfig</code></samp>
 
 </h3>
 <blockquote>
@@ -197,7 +197,7 @@ module.exports = Object.freeze(astConfig);
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/ast-config.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/ast-config.js
 </blockquote>
 </dd>
 </dl>
@@ -217,7 +217,7 @@ module.exports = Object.freeze(astConfig);
 
 </h3>
 <blockquote>
-eslint-disable-next-line max-len
+Create CrcClass.prototype.constructor parameters.
 </blockquote>
 </th>
 </tr>
@@ -266,13 +266,6 @@ const defaultConstructorParams = {
   "superClass": null
 };
 
-// eslint-disable-next-line max-len
-const findNode = (name, astNodes) => astNodes.filter((node) => find(node.declarations, {
-  "id": {
-    name
-  }
-}));
-
 /**
  * Create CrcClass.prototype.constructor parameters.
  *
@@ -287,20 +280,19 @@ const createParamsFromCrcContext = (context) => {
   const code = get(context, "code");
   const nodes = get(context, "nodes");
   const firstNode = get(invoke(nodes, "values().next()"), "value");
-  const name = get(firstNode, "name");
-  const body = get(code, "ast.body") || [];
-  const srcNode = findNode(name, body);
+  const body = get(context, "code.ast.body");
   const proto = prototypable.getPrototypeOf(context);
+  const name = get(firstNode, "name") || proto.name;
 
   return {
     code,
     "meta": {
       context,
       "filePath": get(context, "filePath"),
-      "kind": get(first(srcNode), "kind") || "class",
+      "kind": proto.meta.kind,
       "references": getReferences(name, code)
     },
-    "name": name || proto.name,
+    name,
     "superClass": proto.superClass
   };
 };
@@ -361,9 +353,12 @@ class CrcClass {
    * @returns {CrcClass} A summary representation of a prototypable object.
    */
 
-  static create (context) {
-    const params = createParamsFromCrcContext(context);
-    return new CrcClass(params);
+  static create (context = null) {
+    if (context) {
+      const params = createParamsFromCrcContext(context);
+      return new CrcClass(params);
+    }
+    return CrcClass.nullObject;
   }
 
   static get nullObject () {
@@ -389,7 +384,7 @@ module.exports = CrcClass;
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/crc-class.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/crc-class.js
 </blockquote>
 </dd>
 </dl>
@@ -482,20 +477,6 @@ class CrcCodebase {
     });
     this.filePaths = sortedUniq(this.filePaths);
   }
-
-  /**
-   * Factory method for generating a CrcCodebase object.
-   *
-   * @static
-   * @param {array.<Result>} results - An ESLint Rule Result array.
-   * @example
-   * const codeBaseContext = CrcCodebase.create(results);
-   * @returns {CrcCodebase} A CrcCodebase object.
-   */
-
-  static parse (results) {
-    return new CrcCodebase(results);
-  }
 }
 
 module.exports = CrcCodebase;
@@ -515,7 +496,7 @@ module.exports = CrcCodebase;
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/crc-codebase.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/crc-codebase.js
 </blockquote>
 </dd>
 </dl>
@@ -631,7 +612,7 @@ module.exports = CrcContext;
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/crc-context.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/crc-context.js
 </blockquote>
 </dd>
 </dl>
@@ -739,7 +720,7 @@ module.exports = CrcMeta;
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/crc-meta.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/crc-meta.js
 </blockquote>
 </dd>
 </dl>
@@ -901,7 +882,7 @@ module.exports = CrcModel;
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/crc-model.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/crc-model.js
 </blockquote>
 </dd>
 </dl>
@@ -1010,7 +991,7 @@ module.exports = CrcReporter;
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/crc-reporter.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/crc-reporter.js
 </blockquote>
 </dd>
 </dl>
@@ -1175,7 +1156,7 @@ module.exports = CrcResponsibility;
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/crc-responsibility.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/crc-responsibility.js
 </blockquote>
 </dd>
 </dl>
@@ -1184,14 +1165,14 @@ module.exports = CrcResponsibility;
 </tr>
 </tfoot>
 </table>
-<a name="class-__dirname"></a>
+<a name="object-crc"></a>
 <table width="100%">
 <thead>
 <tr valign="top" align="left">
 <th colspan="2">
 <h3><samp><a rel="noopener"
-            href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
-            title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>__dirname</code></samp>
+            href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object"
+            title="The Object constructor creates an object wrapper.">Object</a><code>crc</code></samp>
 
 </h3>
 <blockquote>
@@ -1221,7 +1202,7 @@ None found.
 <tr valign="top" align="left" width="100%">
 <td bgcolor="#fcfcfc" colspan="2">
 <details>
-<summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>__dirname</code> details...</summary>
+<summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>crc</code> details...</summary>
 <dl><dt><p><strong>Source code</strong></dt>
 <dd>
 <blockquote>
@@ -1231,24 +1212,22 @@ None found.
  * Create class-responsibilities-collaborators
  * reporting model objects.
  *
- * @module eslint-plugin-crc/crc
+ * @exports eslint-plugin-crc/crc
  */
 
-/*
- * ----------------------------------------------------------------------------
- * Requirements
- * ----------------------------------------------------------------------------
- */
+//---------------------------------------------------------------------------
+// Requirements
+//---------------------------------------------------------------------------
 
 const requireIndex = require("requireindex");
 
-/*
- * ----------------------------------------------------------------------------
- * Plugin Definition
- * ----------------------------------------------------------------------------
- */
+//----------------------------------------------------------------------------
+// Plugin Definition
+//----------------------------------------------------------------------------
 
-module.exports = requireIndex(__dirname);
+const crc = requireIndex(__dirname);
+
+module.exports = crc;
 
 ```
 
@@ -1265,7 +1244,7 @@ module.exports = requireIndex(__dirname);
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/index.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/index.js
 </blockquote>
 </dd>
 </dl>
@@ -1416,7 +1395,7 @@ module.exports = NodeManager;
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/node-manager.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/node-manager.js
 </blockquote>
 </dd>
 </dl>
@@ -1534,7 +1513,7 @@ module.exports = NullCrcClass;
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/null-crc-class.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/null-crc-class.js
 </blockquote>
 </dd>
 </dl>
@@ -1552,9 +1531,11 @@ module.exports = NullCrcClass;
             href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
             title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>NullCrcMeta</code></samp>
 
+extends <code>CrcMeta</code>
+
 </h3>
 <blockquote>
-Represents as prototypal summary object used for reporting.
+A CrcMeta NullObject.
 </blockquote>
 </th>
 </tr>
@@ -1585,40 +1566,15 @@ None found.
 <blockquote>
 
 ```js
-const defaultConstructorParams = {
-  "context": null,
-  "description": "",
-  "filePath": null,
-  "kind": "class",
-  "references": []
-};
+const CrcMeta = require("./crc-meta");
 
 /**
- * Represents as prototypal summary object used for reporting.
+ * A CrcMeta NullObject.
  *
  * @class
  */
 
-class NullCrcMeta {
-  /**
-   * Create a `CrcClass` from ESTree `Nodes` and ESLint Rule `Contexts`.
-   *
-   * @param {Object} [params] - All possible parameters.
-   * @param {Context} [params.context] - The ESLint Context object.
-   * @param {string} [params.description] - A summary of the object's purpose.
-   * @param {string} [params.filePath] - The full path to the source code file.
-   * @param {string} [params.kind] - The ASTNode type.
-   * @param {array<ASTNode>} [params.references] - A list of dependents.
-   */
-
-  constructor (params = defaultConstructorParams) {
-    this.context = params.context;
-    this.description = params.description;
-    this.filePath = params.filePath;
-    this.kind = params.kind;
-    this.references = params.references;
-  }
-}
+class NullCrcMeta extends CrcMeta {}
 
 module.exports = NullCrcMeta;
 
@@ -1637,7 +1593,7 @@ module.exports = NullCrcMeta;
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/null-crc-meta.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/null-crc-meta.js
 </blockquote>
 </dd>
 </dl>
@@ -1655,11 +1611,11 @@ module.exports = NullCrcMeta;
             href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
             title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>NullCrcModel</code></samp>
 
-<sub>extends <code>CrcClass</code></sub>
+extends <code>CrcModel</code>
 
 </h3>
 <blockquote>
-
+A CrcModel NullObject.
 </blockquote>
 </th>
 </tr>
@@ -1690,9 +1646,13 @@ None found.
 <blockquote>
 
 ```js
-const CrcClass = require("./crc-class");
+const CrcModel = require("./crc-model");
 
-class NullCrcModel extends CrcClass {
+/**
+ * A CrcModel NullObject.
+ * @class
+ */
+class NullCrcModel extends CrcModel {
 
 }
 
@@ -1713,7 +1673,7 @@ module.exports = NullCrcModel;
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/null-crc-model.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/null-crc-model.js
 </blockquote>
 </dd>
 </dl>
@@ -1731,7 +1691,7 @@ module.exports = NullCrcModel;
             href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
             title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>NullSourceCode</code></samp>
 
-<sub>extends <code>SourceCode</code></sub>
+extends <code>SourceCode</code>
 
 </h3>
 <blockquote>
@@ -1812,7 +1772,7 @@ module.exports = NullSourceCode;
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/null-source-code.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/null-source-code.js
 </blockquote>
 </dd>
 </dl>
@@ -1821,14 +1781,14 @@ module.exports = NullSourceCode;
 </tr>
 </tfoot>
 </table>
-<a name="class-getprototypeof"></a>
+<a name="object-prototypable"></a>
 <table width="100%">
 <thead>
 <tr valign="top" align="left">
 <th colspan="2">
 <h3><samp><a rel="noopener"
-            href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
-            title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>getPrototypeOf</code></samp>
+            href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object"
+            title="The Object constructor creates an object wrapper.">Object</a><code>prototypable</code></samp>
 
 </h3>
 <blockquote>
@@ -1857,17 +1817,12 @@ None found.
 <tr valign="top" align="left" width="100%">
 <td bgcolor="#fcfcfc" colspan="2">
 <details>
-<summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>getPrototypeOf</code> details...</summary>
+<summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>prototypable</code> details...</summary>
 <dl><dt><p><strong>Source code</strong></dt>
 <dd>
 <blockquote>
 
 ```js
-/**
- * Detect the prototype of an ASTNode.
- *
- * @exports eslint-plugin-crc/crc/prototypable
- */
 
 
 const esquery = require("esquery");
@@ -1878,6 +1833,9 @@ const {
 } = require("lodash");
 
 const nullResult = {
+  "meta": {
+    "kind": "Object"
+  },
   "name": null,
   "superClass": {
   }
@@ -1892,6 +1850,9 @@ const visitClass = (context) => {
   const descriptor = ":matches(ClassDeclaration, ClassExpression)";
   const node = queryContext(context, descriptor);
   return {
+    "meta": {
+      "kind": "class"
+    },
     "name": get(node, "id.name"),
     "superClass": get(node, "superClass")
   };
@@ -1902,6 +1863,9 @@ const visitNewExpression = (context) => {
     "[right.type=\"NewExpression\"]";
   const node = queryContext(context, descriptor);
   return {
+    "meta": {
+      "kind": "function"
+    },
     "name": get(node, "left.object.name"),
     "superClass": get(node, "right.callee")
   };
@@ -1927,6 +1891,9 @@ const visitObjectExpression = (context) => {
   const node = queryContext(context, descriptor);
   const superClass = getSuperClass(context, node);
   return {
+    "meta": {
+      "kind": "Object"
+    },
     "name": get(node, "left.object.name"),
     superClass
   };
@@ -1937,6 +1904,9 @@ const visitPrototypeConstructor = (context) => {
     "[left.property.name=\"constructor\"][right.type=\"Identifier\"]";
   const node = queryContext(context, descriptor);
   return {
+    "meta": {
+      "kind": "function"
+    },
     "name": get(node, "left.object.object.name"),
     "superClass": get(node, "right")
   };
@@ -1962,8 +1932,13 @@ const getPrototypeOf = (node) => {
   return nullResult;
 };
 
-
-module.exports = {
+/**
+ * Detect the prototype of an ASTNode.
+ *
+ * @exports eslint-plugin-crc/crc/prototypable
+ * @constant
+ */
+const prototypable = {
   /**
    * Returns a prototype ASTNode.
    *
@@ -1972,8 +1947,11 @@ module.exports = {
    *   `ArrowFunctionExpression`.
    * @returns {ASTNode} The node's prototype.
    */
+
   getPrototypeOf
-};
+}
+
+module.exports = prototypable;
 
 ```
 
@@ -1990,7 +1968,7 @@ module.exports = {
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/prototypable.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/prototypable.js
 </blockquote>
 </dd>
 </dl>
@@ -2105,7 +2083,7 @@ module.exports = SourceCodeFactory;
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/eslint-plugin-crc/lib/crc/source-code-factory.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/source-code-factory.js
 </blockquote>
 </dd>
 </dl>
