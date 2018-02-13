@@ -1,6 +1,6 @@
 # CRC Model Report
 
-> Object count: 16. _Generated on 2018-02-13T14:41:06.668Z_.
+> Object count: 16. _Generated on 2018-02-13T14:45:17.353Z_.
 
 ## Table of contents
 
@@ -32,7 +32,7 @@
             href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object"
             title="The Object constructor creates an object wrapper.">Object</a><code>astConfig</code></samp>
 
-extends <code>astConfig</code>
+<samp>extends</samp> <code>astConfig</code>
 
 </h3>
 <blockquote>
@@ -1218,7 +1218,7 @@ module.exports = CrcResponsibility;
             href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object"
             title="The Object constructor creates an object wrapper.">Object</a><code>crc</code></samp>
 
-extends <code>requireIndex</code>
+<samp>extends</samp> <code>requireIndex</code>
 
 </h3>
 <blockquote>
@@ -1464,7 +1464,7 @@ module.exports = NodeManager;
             href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
             title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>NullCrcClass</code></samp>
 
-extends <code>CrcClass</code>
+<samp>extends</samp> <code>CrcClass</code>
 
 </h3>
 <blockquote>
@@ -1548,7 +1548,7 @@ module.exports = NullCrcClass;
             href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
             title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>NullCrcMeta</code></samp>
 
-extends <code>CrcMeta</code>
+<samp>extends</samp> <code>CrcMeta</code>
 
 </h3>
 <blockquote>
@@ -1632,7 +1632,7 @@ module.exports = NullCrcMeta;
             href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
             title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>NullCrcModel</code></samp>
 
-extends <code>CrcModel</code>
+<samp>extends</samp> <code>CrcModel</code>
 
 </h3>
 <blockquote>
@@ -1717,7 +1717,7 @@ module.exports = NullCrcModel;
             href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
             title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>NullSourceCode</code></samp>
 
-extends <code>SourceCode</code>
+<samp>extends</samp> <code>SourceCode</code>
 
 </h3>
 <blockquote>
@@ -1816,7 +1816,7 @@ module.exports = NullSourceCode;
             href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object"
             title="The Object constructor creates an object wrapper.">Object</a><code>prototypable</code></samp>
 
-extends <code>esquery</code>
+<samp>extends</samp> <code>esquery</code>
 
 </h3>
 <blockquote>
