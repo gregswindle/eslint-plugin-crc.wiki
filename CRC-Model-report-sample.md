@@ -1,6 +1,6 @@
 # CRC Model Report
 
-> Object count: 16. _Generated on 2018-02-13T14:38:38.827Z_.
+> Object count: 16. _Generated on 2018-02-13T14:41:06.668Z_.
 
 ## Table of contents
 
@@ -193,9 +193,9 @@ module.exports = Object.freeze(astConfig);
 
 <ol>
 
-  <li>File name: [1569 : 1578]</li>
+  <li>File name: <samp>[1569 : 1578]</samp></li>
 
-  <li>File name: [1905 : 1914]</li>
+  <li>File name: <samp>[1905 : 1914]</samp></li>
 
 </ol>
 
@@ -381,15 +381,15 @@ module.exports = CrcClass;
 
 <ol>
 
-  <li>File name: [1296 : 1304]</li>
+  <li>File name: <samp>[1296 : 1304]</samp></li>
 
-  <li>File name: [2965 : 2973]</li>
+  <li>File name: <samp>[2965 : 2973]</samp></li>
 
-  <li>File name: [3000 : 3008]</li>
+  <li>File name: <samp>[3000 : 3008]</samp></li>
 
-  <li>File name: [3086 : 3094]</li>
+  <li>File name: <samp>[3086 : 3094]</samp></li>
 
-  <li>File name: [3177 : 3185]</li>
+  <li>File name: <samp>[3177 : 3185]</samp></li>
 
 </ol>
 
@@ -503,9 +503,9 @@ module.exports = CrcCodebase;
 
 <ol>
 
-  <li>File name: [287 : 298]</li>
+  <li>File name: <samp>[287 : 298]</samp></li>
 
-  <li>File name: [935 : 946]</li>
+  <li>File name: <samp>[935 : 946]</samp></li>
 
 </ol>
 
@@ -623,11 +623,11 @@ module.exports = CrcContext;
 
 <ol>
 
-  <li>File name: [298 : 308]</li>
+  <li>File name: <samp>[298 : 308]</samp></li>
 
-  <li>File name: [995 : 1005]</li>
+  <li>File name: <samp>[995 : 1005]</samp></li>
 
-  <li>File name: [1080 : 1090]</li>
+  <li>File name: <samp>[1080 : 1090]</samp></li>
 
 </ol>
 
@@ -737,11 +737,11 @@ module.exports = CrcMeta;
 
 <ol>
 
-  <li>File name: [228 : 235]</li>
+  <li>File name: <samp>[228 : 235]</samp></li>
 
-  <li>File name: [1043 : 1050]</li>
+  <li>File name: <samp>[1043 : 1050]</samp></li>
 
-  <li>File name: [1132 : 1139]</li>
+  <li>File name: <samp>[1132 : 1139]</samp></li>
 
 </ol>
 
@@ -904,11 +904,11 @@ module.exports = CrcModel;
 
 <ol>
 
-  <li>File name: [1408 : 1416]</li>
+  <li>File name: <samp>[1408 : 1416]</samp></li>
 
-  <li>File name: [2452 : 2460]</li>
+  <li>File name: <samp>[2452 : 2460]</samp></li>
 
-  <li>File name: [2519 : 2527]</li>
+  <li>File name: <samp>[2519 : 2527]</samp></li>
 
 </ol>
 
@@ -1019,9 +1019,9 @@ module.exports = CrcReporter;
 
 <ol>
 
-  <li>File name: [184 : 195]</li>
+  <li>File name: <samp>[184 : 195]</samp></li>
 
-  <li>File name: [910 : 921]</li>
+  <li>File name: <samp>[910 : 921]</samp></li>
 
 </ol>
 
@@ -1188,11 +1188,11 @@ module.exports = CrcResponsibility;
 
 <ol>
 
-  <li>File name: [664 : 681]</li>
+  <li>File name: <samp>[664 : 681]</samp></li>
 
-  <li>File name: [1311 : 1328]</li>
+  <li>File name: <samp>[1311 : 1328]</samp></li>
 
-  <li>File name: [2284 : 2301]</li>
+  <li>File name: <samp>[2284 : 2301]</samp></li>
 
 </ol>
 
@@ -1288,9 +1288,9 @@ module.exports = crc;
 
 <ol>
 
-  <li>File name: [541 : 544]</li>
+  <li>File name: <samp>[541 : 544]</samp></li>
 
-  <li>File name: [590 : 593]</li>
+  <li>File name: <samp>[590 : 593]</samp></li>
 
 </ol>
 
@@ -1430,15 +1430,15 @@ module.exports = NodeManager;
 
 <ol>
 
-  <li>File name: [202 : 213]</li>
+  <li>File name: <samp>[202 : 213]</samp></li>
 
-  <li>File name: [770 : 781]</li>
+  <li>File name: <samp>[770 : 781]</samp></li>
 
-  <li>File name: [1332 : 1343]</li>
+  <li>File name: <samp>[1332 : 1343]</samp></li>
 
-  <li>File name: [1774 : 1785]</li>
+  <li>File name: <samp>[1774 : 1785]</samp></li>
 
-  <li>File name: [1820 : 1831]</li>
+  <li>File name: <samp>[1820 : 1831]</samp></li>
 
 </ol>
 
@@ -1520,9 +1520,9 @@ module.exports = NullCrcClass;
 
 <ol>
 
-  <li>File name: [93 : 105]</li>
+  <li>File name: <samp>[93 : 105]</samp></li>
 
-  <li>File name: [145 : 157]</li>
+  <li>File name: <samp>[145 : 157]</samp></li>
 
 </ol>
 
@@ -1604,9 +1604,9 @@ module.exports = NullCrcMeta;
 
 <ol>
 
-  <li>File name: [93 : 104]</li>
+  <li>File name: <samp>[93 : 104]</samp></li>
 
-  <li>File name: [142 : 153]</li>
+  <li>File name: <samp>[142 : 153]</samp></li>
 
 </ol>
 
@@ -1689,9 +1689,9 @@ module.exports = NullCrcModel;
 
 <ol>
 
-  <li>File name: [93 : 105]</li>
+  <li>File name: <samp>[93 : 105]</samp></li>
 
-  <li>File name: [146 : 158]</li>
+  <li>File name: <samp>[146 : 158]</samp></li>
 
 </ol>
 
@@ -1788,9 +1788,9 @@ module.exports = NullSourceCode;
 
 <ol>
 
-  <li>File name: [381 : 395]</li>
+  <li>File name: <samp>[381 : 395]</samp></li>
 
-  <li>File name: [491 : 505]</li>
+  <li>File name: <samp>[491 : 505]</samp></li>
 
 </ol>
 
@@ -1991,9 +1991,9 @@ module.exports = prototypable;
 
 <ol>
 
-  <li>File name: [2658 : 2670]</li>
+  <li>File name: <samp>[2658 : 2670]</samp></li>
 
-  <li>File name: [2984 : 2996]</li>
+  <li>File name: <samp>[2984 : 2996]</samp></li>
 
 </ol>
 
@@ -2110,15 +2110,15 @@ module.exports = SourceCodeFactory;
 
 <ol>
 
-  <li>File name: [357 : 374]</li>
+  <li>File name: <samp>[357 : 374]</samp></li>
 
-  <li>File name: [947 : 964]</li>
+  <li>File name: <samp>[947 : 964]</samp></li>
 
-  <li>File name: [1014 : 1031]</li>
+  <li>File name: <samp>[1014 : 1031]</samp></li>
 
-  <li>File name: [1056 : 1073]</li>
+  <li>File name: <samp>[1056 : 1073]</samp></li>
 
-  <li>File name: [1293 : 1310]</li>
+  <li>File name: <samp>[1293 : 1310]</samp></li>
 
 </ol>
 
