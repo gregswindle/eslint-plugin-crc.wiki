@@ -59,3 +59,6 @@ reports
 # Sonar Scanner
 /.scannerwork
 .DS_Store
+
+# Visual Studio Code
+.vscode
