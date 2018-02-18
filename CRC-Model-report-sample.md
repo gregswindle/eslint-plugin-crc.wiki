@@ -1,6 +1,6 @@
 # CRC Model Report
 
-> Object count: 12. _Generated on 2018-02-18T17:46:41.182Z_.
+> Object count: 12. _Generated on 2018-02-18T18:05:30.811Z_.
 
 ## Table of contents
 
@@ -1015,6 +1015,7 @@ const CrcResponsibility = require("./crc-responsibility");
  * Default parameters for a CrcModel NullObject.
  *
  * @private
+ * @ignore
  */
 
 const defaultConstructorParams = {
@@ -1124,15 +1125,15 @@ module.exports = CrcModel;
 
   <li>File name: <samp>require [106 : 113]</samp></li>
 
-  <li>File name: <samp>defaultConstructorParams [219 : 243]</samp></li>
+  <li>File name: <samp>defaultConstructorParams [230 : 254]</samp></li>
 
-  <li>File name: <samp>CrcClass [263 : 271]</samp></li>
+  <li>File name: <samp>CrcClass [274 : 282]</samp></li>
 
-  <li>File name: <samp>CrcMeta [308 : 315]</samp></li>
+  <li>File name: <samp>CrcMeta [319 : 326]</samp></li>
 
-  <li>File name: <samp>module [2944 : 2950]</samp></li>
+  <li>File name: <samp>module [2955 : 2961]</samp></li>
 
-  <li>File name: <samp>CrcModel [2961 : 2969]</samp></li>
+  <li>File name: <samp>CrcModel [2972 : 2980]</samp></li>
 
 </ol>
 
@@ -1401,7 +1402,8 @@ const getDescription =
 
 const getAllDescriptions = (comments) => {
   const descriptions =
-    comments.filter((comment) => !isEmpty(get(comment, "description")))
+    comments
+      .filter((comment) => !isEmpty(get(comment, "description")))
       .map((comment) => get(comment, "description"))
       .filter((description) => !description.startsWith("eslint-disable"));
   const tagDescriptions = getDescriptionsFromTags(comments);
@@ -1511,9 +1513,9 @@ module.exports = CrcResponsibility;
 
   <li>File name: <samp>getAllDescriptions [1704 : 1722]</samp></li>
 
-  <li>File name: <samp>module [3577 : 3583]</samp></li>
+  <li>File name: <samp>module [3584 : 3590]</samp></li>
 
-  <li>File name: <samp>CrcResponsibility [3594 : 3611]</samp></li>
+  <li>File name: <samp>CrcResponsibility [3601 : 3618]</samp></li>
 
 </ol>
 
@@ -2354,3 +2356,4 @@ module.exports = SourceCodeFactory;
 </tr>
 </tfoot>
 </table>
+
