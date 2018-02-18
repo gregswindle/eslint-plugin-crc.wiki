@@ -169,6 +169,8 @@ Maybe look into:
 [label-tech-radar-tools-hold-img]: https://fakeimg.pl/80x40/86b782/FFF/?text=Hold&font_size=18
 ```
 
+<!--  ⛔️  PLEASE ALPHABETIZE: Hyperlink References  ⛔️ -->
+
 <!-- TechRadar -->
 <!-- QUADRANT 4: Languages and Frameworks -->
 
