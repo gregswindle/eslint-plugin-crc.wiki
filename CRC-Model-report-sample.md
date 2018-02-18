@@ -1,6 +1,6 @@
 # CRC Model Report
 
-> Object count: 12. _Generated on 2018-02-18T18:10:54.464Z_.
+> Object count: 12. _Generated on 2018-02-18T19:23:47.639Z_.
 
 ## Table of contents
 
@@ -207,11 +207,6 @@ Create CrcClass.prototype.constructor parameters.
 <li>Create a `class` representation for use in a CrcClass
 (Class-Responsibility-Collaboration model).</li>
 
-<li>Console.log(`Name: ${this.name}`);
-this.meta.references.forEach((ref) => {
-  console.log(ref.from.variableScope);
-});</li>
-
 <li>Create a `CrcClass` from ESTree `Nodes` and ESLint Rule `Contexts`.</li>
 
 <li>A CrcClass NullObject.
@@ -322,14 +317,6 @@ class CrcClass {
     this.meta = params.meta;
     this.name = params.name;
     this.superClass = params.superClass;
-
-    /*
-     *
-     * Console.log(`Name: ${this.name}`);
-     * this.meta.references.forEach((ref) => {
-     *   console.log(ref.from.variableScope);
-     * });
-     */
   }
 
   /**
@@ -422,9 +409,9 @@ module.exports = CrcClass;
 
   <li>File name: <samp>createParamsFromCrcContext [615 : 641]</samp></li>
 
-  <li>File name: <samp>module [3962 : 3968]</samp></li>
+  <li>File name: <samp>module [3793 : 3799]</samp></li>
 
-  <li>File name: <samp>CrcClass [3979 : 3987]</samp></li>
+  <li>File name: <samp>CrcClass [3810 : 3818]</samp></li>
 
 </ol>
 
@@ -1366,21 +1353,21 @@ const getPrimaryDescription =
     ""
   );
 
-const getDescriptionsFromTags = (comments) => {
+const pullAllTags = (comments) => {
   const comment = comments.find((cmt) => {
     const tags = get(cmt, "tags", []);
     return tags.find((tag) => doctrineOpts.descriptions.includes(tag.title));
   });
-  const tags = get(comment, "tags", []);
+  return get(comment, "tags", []);
+};
+
+const getDescriptionsFromTags = (comments) => {
+  const tags = pullAllTags(comments);
   return pull(tags.map((tag) => get(tag, "description", null)), null);
 };
 
 const getDescriptionFromTags = (comments) => {
-  const comment = comments.find((cmt) => {
-    const tags = get(cmt, "tags", []);
-    return tags.find((tag) => doctrineOpts.descriptions.includes(tag.title));
-  });
-  const tags = get(comment, "tags", []);
+  const tags = pullAllTags(comments);
   return get(first(tags), "description");
 };
 
@@ -1473,7 +1460,7 @@ module.exports = CrcResponsibility;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong><code>CrcResponsibility</code> is referenced <em>20</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>CrcResponsibility</code> is referenced <em>21</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
 
 <ol>
 
@@ -1503,19 +1490,21 @@ module.exports = CrcResponsibility;
 
   <li>File name: <samp>getPrimaryDescription [454 : 475]</samp></li>
 
-  <li>File name: <samp>getDescriptionsFromTags [608 : 631]</samp></li>
+  <li>File name: <samp>pullAllTags [608 : 619]</samp></li>
 
-  <li>File name: <samp>getDescriptionFromTags [938 : 960]</samp></li>
+  <li>File name: <samp>getDescriptionsFromTags [849 : 872]</samp></li>
 
-  <li>File name: <samp>descriptionFromContext [1238 : 1260]</samp></li>
+  <li>File name: <samp>getDescriptionFromTags [1010 : 1032]</samp></li>
 
-  <li>File name: <samp>getDescription [1606 : 1620]</samp></li>
+  <li>File name: <samp>descriptionFromContext [1141 : 1163]</samp></li>
 
-  <li>File name: <samp>getAllDescriptions [1704 : 1722]</samp></li>
+  <li>File name: <samp>getDescription [1509 : 1523]</samp></li>
 
-  <li>File name: <samp>module [3584 : 3590]</samp></li>
+  <li>File name: <samp>getAllDescriptions [1607 : 1625]</samp></li>
 
-  <li>File name: <samp>CrcResponsibility [3601 : 3618]</samp></li>
+  <li>File name: <samp>module [3487 : 3493]</samp></li>
+
+  <li>File name: <samp>CrcResponsibility [3504 : 3521]</samp></li>
 
 </ol>
 
@@ -2357,3 +2346,12 @@ module.exports = SourceCodeFactory;
 </tfoot>
 </table>
 
+
+---
+
+Thanks for using [`eslint-plugin-crc`](https://github.com/gregswindle/eslint-plugin-crc#eslint-plugin-crc)!
+
+[![PRs Welcome][makeapullrequest-image]][makeapullrequest-url]
+
+[makeapullrequest-image]: https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square
+[makeapullrequest-url]: http://makeapullrequest.com
