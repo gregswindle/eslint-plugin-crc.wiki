@@ -1,6 +1,6 @@
 # CRC Model Report
 
-> Object count: 12. _Generated on 2018-02-18T19:23:47.639Z_.
+> Object count: 12. _Generated on 2018-02-18T19:37:20.069Z_.
 
 ## Table of contents
 
@@ -288,14 +288,14 @@ class CrcClass {
    * @param {Object} [params] - A parameter object that sets all of
    * the CrcClass's properties.
    * @param {SourceCode} [params.code] - The ESLint
-   * {@link http://bit.ly/2kfR79f `SourceCode`} object.
+   * [`SourceCode`](http://bit.ly/2kfR79f) object.
    * @param {string} [params.filePath] - The physcical path the source code
    *  file.
    * @param {CrcMeta} [params.meta] - Information about the SourceCode.
    * @param {string} [params.name] - The source code identifier of the class or
    * object to be modeled.
    * @param {array<ASTNode>} [params.references] - ESTree
-   *  {@link https://goo.gl/yTwW1m#node-objects ASTNodes} with locations.
+   *  [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) with locations.
    * @param {CrcClass} [params.superClass] - The `prototype` of the object being
    * modeled. Defaults to `null`.
    * @example
@@ -409,9 +409,9 @@ module.exports = CrcClass;
 
   <li>File name: <samp>createParamsFromCrcContext [615 : 641]</samp></li>
 
-  <li>File name: <samp>module [3793 : 3799]</samp></li>
+  <li>File name: <samp>module [3785 : 3791]</samp></li>
 
-  <li>File name: <samp>CrcClass [3810 : 3818]</samp></li>
+  <li>File name: <samp>CrcClass [3802 : 3810]</samp></li>
 
 </ol>
 
@@ -782,7 +782,7 @@ A summary object used for reporting.
 <li>A summary object used for reporting.</li>
 
 <li>Collect metadata for CrcClasses, ESTree
-{@link https://goo.gl/yTwW1m#node-objects ASTNodes}, and ESLint Contexts.</li>
+[ASTNodes](https://goo.gl/yTwW1m#node-objects), and ESLint Contexts.</li>
 
 <li>A CrcMeta NullObject.
 
@@ -839,14 +839,14 @@ const defaultConstructorParams = {
 class CrcMeta {
   /**
    * Collect metadata for CrcClasses, ESTree
-   * {@link https://goo.gl/yTwW1m#node-objects ASTNodes}, and ESLint Contexts.
+   * [ASTNodes](https://goo.gl/yTwW1m#node-objects), and ESLint Contexts.
    *
    * @param {Object} [params] - All possible parameters.
    * @param {Context} [params.context] - The ESLint Context object.
    * @param {string} [params.description] - A summary of the object's purpose.
    * @param {string} [params.filePath] - The full path to the source code file.
    * @param {string} [params.kind] - The
-   * {@link https://goo.gl/yTwW1m#node-objects ASTNode} type.
+   *  [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) type.
    * @param {array.<ASTNode>} [params.references] - A list of dependents.
    * @param {object} [params.toc] - Table of content links for template
    *  rendering.
@@ -906,9 +906,9 @@ module.exports = CrcMeta;
 
   <li>File name: <samp>defaultConstructorParams [7 : 31]</samp></li>
 
-  <li>File name: <samp>module [2056 : 2062]</samp></li>
+  <li>File name: <samp>module [2050 : 2056]</samp></li>
 
-  <li>File name: <samp>CrcMeta [2073 : 2080]</samp></li>
+  <li>File name: <samp>CrcMeta [2067 : 2074]</samp></li>
 
 </ol>
 
@@ -1302,7 +1302,7 @@ Evaluates objects for declarations of intent, i.e., responsibility.
 <li>Get all responsibilities.</li>
 
 <li>A factory method that generates a
-{@link https://github.com/eslint/doctrine doctrine} AST and
+[`doctrine`](https://github.com/eslint/doctrine) AST and
 responsibility string (if found).</li>
 
 </ol>
@@ -1425,7 +1425,7 @@ class CrcResponsibility {
 
   /**
    * A factory method that generates a
-   * {@link https://github.com/eslint/doctrine doctrine} AST and
+   * [`doctrine`](https://github.com/eslint/doctrine) AST and
    * responsibility string (if found).
    *
    * @param {ASTNode} node - An ESLint representation of ECMAScript programming
@@ -1502,9 +1502,9 @@ module.exports = CrcResponsibility;
 
   <li>File name: <samp>getAllDescriptions [1607 : 1625]</samp></li>
 
-  <li>File name: <samp>module [3487 : 3493]</samp></li>
+  <li>File name: <samp>module [3484 : 3490]</samp></li>
 
-  <li>File name: <samp>CrcResponsibility [3504 : 3521]</samp></li>
+  <li>File name: <samp>CrcResponsibility [3501 : 3518]</samp></li>
 
 </ol>
 
@@ -1652,7 +1652,7 @@ module.exports = crc;
 
 </h3>
 <blockquote>
-A utility object that manages {@link https://goo.gl/yTwW1m#node-objects ASTNode} identity and parsing.
+A utility object that manages [`ASTNode`](https://goo.gl/yTwW1m#node-objects) identity and parsing.
 </blockquote>
 </th>
 </tr>
@@ -1667,7 +1667,7 @@ A utility object that manages {@link https://goo.gl/yTwW1m#node-objects ASTNode}
 
 <ol>
 
-<li>A utility object that manages {@link https://goo.gl/yTwW1m#node-objects ASTNode} identity and parsing.</li>
+<li>A utility object that manages [`ASTNode`](https://goo.gl/yTwW1m#node-objects) identity and parsing.</li>
 
 </ol>
 
@@ -1693,7 +1693,7 @@ const prototypable = require("./prototypable");
 const {get} = require("lodash");
 
 /**
- * A utility object that manages {@link https://goo.gl/yTwW1m#node-objects ASTNode} identity and parsing.
+ * A utility object that manages [`ASTNode`](https://goo.gl/yTwW1m#node-objects) identity and parsing.
  */
 
 class NodeManager {
@@ -1705,7 +1705,7 @@ class NodeManager {
    *  a hash (#) to identify specific objects.
    * @param {SourceCode} sourceCode An `eslint.SourceCode` object.
    *
-   * @returns {Map.<string, ASTNode>} A Map of all {@link https://goo.gl/yTwW1m#node-objects ASTNodes}, referencable by
+   * @returns {Map.<string, ASTNode>} A Map of all [`ASTNodes`](https://goo.gl/yTwW1m#node-objects), referencable by
    *  source file.
    */
 
@@ -1722,11 +1722,11 @@ class NodeManager {
   }
 
   /**
-   * @static getNamespace - Provides a unique key for {@link https://goo.gl/yTwW1m#node-objects ASTNodes} in source code
+   * @static getNamespace - Provides a unique key for [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) in source code
    *  files.
    *
    * @param {string} filePath - The path to the file with source code.
-   * @param {ASTNode} node    - The {@link https://goo.gl/yTwW1m#node-objects ASTNode} within a source code file.
+   * @param {ASTNode} node    - The [`ASTNode`](https://goo.gl/yTwW1m#node-objects) within a source code file.
    *
    * @returns {string|null} The source code file path followed by #Identifier.name
    *  (if applicable).
@@ -1740,11 +1740,11 @@ class NodeManager {
   }
 
   /**
-   * @static getNodeName - Provides the name of an {@link https://goo.gl/yTwW1m#node-objects ASTNode}.
+   * @static getNodeName - Provides the name of an [`ASTNode`](https://goo.gl/yTwW1m#node-objects).
    *
-   * @param {ASTNode} node - The {@link https://goo.gl/yTwW1m#node-objects ASTNode} within a source code file.
+   * @param {ASTNode} node - The [`ASTNode`](https://goo.gl/yTwW1m#node-objects) within a source code file.
    *
-   * @returns {string} The name of an {@link https://goo.gl/yTwW1m#node-objects ASTNode}, prepended by `/#`.
+   * @returns {string} The name of an [`ASTNode`](https://goo.gl/yTwW1m#node-objects), prepended by `/#`.
    */
 
   static getNodeName (node) {
@@ -1781,15 +1781,15 @@ module.exports = NodeManager;
 
   <li>File name: <samp>require [104 : 111]</samp></li>
 
-  <li>File name: <samp>Object [2064 : 2070]</samp></li>
+  <li>File name: <samp>Object [2043 : 2049]</samp></li>
 
-  <li>File name: <samp>NodeManager [2078 : 2089]</samp></li>
+  <li>File name: <samp>NodeManager [2057 : 2068]</samp></li>
 
-  <li>File name: <samp>prototypable [2091 : 2103]</samp></li>
+  <li>File name: <samp>prototypable [2070 : 2082]</samp></li>
 
-  <li>File name: <samp>module [2107 : 2113]</samp></li>
+  <li>File name: <samp>module [2086 : 2092]</samp></li>
 
-  <li>File name: <samp>NodeManager [2124 : 2135]</samp></li>
+  <li>File name: <samp>NodeManager [2103 : 2114]</samp></li>
 
 </ol>
 
@@ -1819,7 +1819,7 @@ module.exports = NodeManager;
 
 </h3>
 <blockquote>
-Detect the prototype of an object whenever possible. {@link https://goo.gl/yTwW1m#node-objects ASTNode}.
+Detect the prototype of an object whenever possible. [`ASTNode`](https://goo.gl/yTwW1m#node-objects).
 </blockquote>
 </th>
 </tr>
@@ -1836,11 +1836,11 @@ Detect the prototype of an object whenever possible. {@link https://goo.gl/yTwW1
 
 <li>Detect the prototype of an object whenever possible.
 
-{@link https://goo.gl/yTwW1m#node-objects ASTNode}.</li>
+[`ASTNode`](https://goo.gl/yTwW1m#node-objects).</li>
 
-<li>Returns a prototype {@link https://goo.gl/yTwW1m#node-objects ASTNode}.</li>
+<li>Returns a prototype [`ASTNode`](https://goo.gl/yTwW1m#node-objects).</li>
 
-<li>Returns the {@link https://goo.gl/AXjJ84#scope-interface Scope} for
+<li>Returns the [`Scope`](https://goo.gl/AXjJ84#scope-interface) for
 a given Context.</li>
 
 </ol>
@@ -2025,7 +2025,7 @@ const getScopeOf = (context) => {
 /**
  * Detect the prototype of an object whenever possible.
  *
- * {@link https://goo.gl/yTwW1m#node-objects ASTNode}.
+ * [`ASTNode`](https://goo.gl/yTwW1m#node-objects).
  *
  * @name prototypable
  * @exports eslint-plugin-crc/crc/prototypable
@@ -2034,7 +2034,7 @@ const getScopeOf = (context) => {
 
 const prototypable = {
   /**
-   * Returns a prototype {@link https://goo.gl/yTwW1m#node-objects ASTNode}.
+   * Returns a prototype [`ASTNode`](https://goo.gl/yTwW1m#node-objects).
    *
    * @param {ASTNode} node - A node to check. This node type is one of
    *   `Program`, `FunctionDeclaratikon`, `FunctionExpression`, and
@@ -2045,11 +2045,11 @@ const prototypable = {
   getPrototypeOf,
 
   /**
-   * Returns the {@link https://goo.gl/AXjJ84#scope-interface Scope} for
+   * Returns the [`Scope`](https://goo.gl/AXjJ84#scope-interface) for
    * a given Context.
    *
    * @param {CrcContext} context - A CrcContext instance.
-   * @returns {@link https://goo.gl/AXjJ84#scope-interface Scope} The scope.
+   * @returns [`Scope`](https://goo.gl/AXjJ84#scope-interface) The scope.
    */
 
   getScopeOf
@@ -2100,15 +2100,15 @@ module.exports = prototypable;
 
   <li>File name: <samp>getScopeOf [2896 : 2906]</samp></li>
 
-  <li>File name: <samp>prototypable [3253 : 3265]</samp></li>
+  <li>File name: <samp>prototypable [3250 : 3262]</samp></li>
 
-  <li>File name: <samp>getPrototypeOf [3586 : 3600]</samp></li>
+  <li>File name: <samp>getPrototypeOf [3580 : 3594]</samp></li>
 
-  <li>File name: <samp>getScopeOf [3853 : 3863]</samp></li>
+  <li>File name: <samp>getScopeOf [3841 : 3851]</samp></li>
 
-  <li>File name: <samp>module [3868 : 3874]</samp></li>
+  <li>File name: <samp>module [3856 : 3862]</samp></li>
 
-  <li>File name: <samp>prototypable [3885 : 3897]</samp></li>
+  <li>File name: <samp>prototypable [3873 : 3885]</samp></li>
 
 </ol>
 
@@ -2152,14 +2152,14 @@ eslint-disable-next-line security/detect-non-literal-fs-filename
 <ol>
 
 <li>A helper object that generates ESLint
-{@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} objects.</li>
+[`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) objects.</li>
 
-<li>A {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} NullObject.
+<li>A [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) NullObject.
 
 🔒 **Note:** `NullSourceCode` instances can **only** be created
  using the static getter `SourceCode.nullObject`.</li>
 
-<li>An ESLint {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} NullObject.
+<li>An ESLint [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) NullObject.
 
 🔒 **Note:** `NullSourceCode` instances can **only** be created using the
  static getter `SourceCode.nullObject`.</li>
@@ -2201,7 +2201,7 @@ const toSourceString =
 
 /**
  * A helper object that generates ESLint
- * {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} objects.
+ * [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) objects.
  *
  * @hideconstructor
  * @static
@@ -2214,8 +2214,8 @@ class SourceCodeFactory {
    * @param {string} src - The raw source code.
    * @param {AST} ast - An Abstract Syntax Tree.
    *
-   * @returns {SourceCode} An ESLint {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode}
-   *  object.
+   * @returns {SourceCode} An ESLint
+   *  [SourceCode](https://goo.gl/Gp7Xjs#sourcecode) object.
    */
 
   static create (src, ast) {
@@ -2232,7 +2232,7 @@ class SourceCodeFactory {
   }
 
   /**
-   * A {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} NullObject.
+   * A [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) NullObject.
    *
    * 🔒 **Note:** `NullSourceCode` instances can **only** be created
    *  using the static getter `SourceCode.nullObject`.
@@ -2240,12 +2240,12 @@ class SourceCodeFactory {
    * @static
    * @type NullSourceCode
    * @returns {NullSourceCode} A
-   * {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} NullObject.
+   * [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) NullObject.
    */
 
   static get nullObject () {
     /**
-     * An ESLint {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} NullObject.
+     * An ESLint [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) NullObject.
      *
      * 🔒 **Note:** `NullSourceCode` instances can **only** be created using the
      *  static getter `SourceCode.nullObject`.
@@ -2255,7 +2255,7 @@ class SourceCodeFactory {
      * @inner
      * @example
      * const nullSourceCode = SourceCode.nullObject;
-     * @see {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode}
+     * @see [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode)
      */
 
     class NullSourceCode extends SourceCode {}
@@ -2268,7 +2268,7 @@ class SourceCodeFactory {
 
   /**
    * @static parse - Generate an ESLint
-   * {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} object from an ESLint
+   * [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) object from an ESLint
    * {@link  https://goo.gl/XMjsa1#the-result-object Result}
    * object's `filePath`.
    *
@@ -2276,7 +2276,7 @@ class SourceCodeFactory {
    * {@link  https://goo.gl/XMjsa1#the-result-object Result} object.
    *
    * @returns {SourceCode} An ESLint
-   * {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} object.
+   * [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) object.
    *
    * @see ESLint formatter
    * {@link  https://goo.gl/XMjsa1#the-result-object Result}
@@ -2326,9 +2326,9 @@ module.exports = SourceCodeFactory;
 
   <li>File name: <samp>toSourceString [262 : 276]</samp></li>
 
-  <li>File name: <samp>module [2887 : 2893]</samp></li>
+  <li>File name: <samp>module [2861 : 2867]</samp></li>
 
-  <li>File name: <samp>SourceCodeFactory [2904 : 2921]</samp></li>
+  <li>File name: <samp>SourceCodeFactory [2878 : 2895]</samp></li>
 
 </ol>
 
