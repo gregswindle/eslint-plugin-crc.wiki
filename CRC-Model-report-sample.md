@@ -1,6 +1,6 @@
 # CRC Model Report
 
-> Object count: 12. _Generated on 2018-02-18T19:37:20.069Z_.
+> Object count: 12. _Generated on 2018-02-18T20:57:52.198Z_.
 
 ## Table of contents
 
@@ -1297,8 +1297,6 @@ Evaluates objects for declarations of intent, i.e., responsibility.
 
 <li>Evaluates objects for declarations of intent, i.e., responsibility.</li>
 
-<li>CrcClass.meta.description = this.primary;</li>
-
 <li>Get all responsibilities.</li>
 
 <li>A factory method that generates a
@@ -1408,8 +1406,6 @@ class CrcResponsibility {
     this.comments = getComments(crcClass);
     this.descriptions = getAllDescriptions(this.comments);
     this.primary = getDescription(crcClass);
-
-    // CrcClass.meta.description = this.primary;
   }
 
   /**
@@ -1502,9 +1498,9 @@ module.exports = CrcResponsibility;
 
   <li>File name: <samp>getAllDescriptions [1607 : 1625]</samp></li>
 
-  <li>File name: <samp>module [3484 : 3490]</samp></li>
+  <li>File name: <samp>module [3434 : 3440]</samp></li>
 
-  <li>File name: <samp>CrcResponsibility [3501 : 3518]</samp></li>
+  <li>File name: <samp>CrcResponsibility [3451 : 3468]</samp></li>
 
 </ol>
 
@@ -2351,7 +2347,7 @@ module.exports = SourceCodeFactory;
 
 Thanks for using [`eslint-plugin-crc`](https://github.com/gregswindle/eslint-plugin-crc#eslint-plugin-crc)!
 
-[![PRs Welcome][makeapullrequest-image]][makeapullrequest-url]
+[![PRs Welcome][makeapullrequest-image]][makeapullrequest-url] We welcome contributors, issues, and pull requests.
 
 [makeapullrequest-image]: https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square
 [makeapullrequest-url]: http://makeapullrequest.com
