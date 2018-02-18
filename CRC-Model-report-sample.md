@@ -1,6 +1,6 @@
 # CRC Model Report
 
-> Object count: 12. _Generated on 2018-02-18T18:05:30.811Z_.
+> Object count: 12. _Generated on 2018-02-18T18:10:54.464Z_.
 
 ## Table of contents
 
@@ -469,7 +469,7 @@ Tracks contextual data for a collection of source code files.
 
 <li>Tracks contextual data for a collection of source code files.</li>
 
-<li>Adds.</li>
+<li>Loads/initializes a `CrcCodebase` from ESLint result objects.</li>
 
 </ol>
 
@@ -512,11 +512,11 @@ class CrcCodebase {
   }
 
   /**
-   * Adds.
+   * Loads/initializes a `CrcCodebase` from ESLint result objects.
    *
    * @param {array.<Result>} results - All
    *
-   * @returns {type} Description.
+   * @returns {void}
    */
 
   load (results) {
@@ -559,9 +559,9 @@ module.exports = CrcCodebase;
 
   <li>File name: <samp>Map [194 : 197]</samp></li>
 
-  <li>File name: <samp>module [918 : 924]</samp></li>
+  <li>File name: <samp>module [961 : 967]</samp></li>
 
-  <li>File name: <samp>CrcCodebase [935 : 946]</samp></li>
+  <li>File name: <samp>CrcCodebase [978 : 989]</samp></li>
 
 </ol>
 
