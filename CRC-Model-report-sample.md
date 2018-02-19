@@ -1,6 +1,6 @@
 # CRC Model Report
 
-> Object count: 13. _Generated on 2018-02-19T15:20:11.083Z_.
+> Object count: 13. _Generated on 2018-02-19T16:19:46.898Z_.
 
 ## Table of contents
 
@@ -108,7 +108,6 @@
  *  all tokens. `tokens` must be set to `true` in order for CRC models to
  *  maintain a list of "references", i.e., where they themselves are referenced.
  *
- * @memberOf module:eslint-plugin-crc/lib/crc
  */
 
 const astConfig = {
@@ -154,13 +153,13 @@ module.exports = Object.freeze(astConfig);
 
 <ol>
 
-  <li>File name: <samp>astConfig [1616 : 1625]</samp></li>
+  <li>File name: <samp>astConfig [1570 : 1579]</samp></li>
 
-  <li>File name: <samp>module [1950 : 1956]</samp></li>
+  <li>File name: <samp>module [1904 : 1910]</samp></li>
 
-  <li>File name: <samp>Object [1967 : 1973]</samp></li>
+  <li>File name: <samp>Object [1921 : 1927]</samp></li>
 
-  <li>File name: <samp>astConfig [1981 : 1990]</samp></li>
+  <li>File name: <samp>astConfig [1935 : 1944]</samp></li>
 
 </ol>
 
@@ -188,7 +187,7 @@ module.exports = Object.freeze(astConfig);
 
 </h3>
 <blockquote>
-JSON (JavaScript Object Notation) is a lightweight data-interchange format, based on a subset of the [JavaScript Programming Language](http://javascript.crockford.com/), [Standard ECMA-262 3rd Edition - December 1999](http://www.ecma-international.org/publications/files/ecma-st/ECMA-262.pdf). JSON is a text format that is completely language independent but uses conventions that are familiar to programmers of the C-family of languages, including C, C++, C#, Java, JavaScript, Perl, Python, and many others. These properties make JSON an ideal data-interchange language. JSON is built on two structures: - A collection of name/value pairs. In various languages, this is realized as an object, record, struct, dictionary, hash table, keyed list, or associative array. - An ordered list of values. In most languages, this is realized as an array, vector, list, or sequence.
+eslint-disable-next-line no-unused-vars
 </blockquote>
 </th>
 </tr>
@@ -202,21 +201,6 @@ JSON (JavaScript Object Notation) is a lightweight data-interchange format, base
 <td width="50%">
 
 <ol>
-
-<li>JSON (JavaScript Object Notation) is a lightweight data-interchange format,
-based on a subset of the
-[JavaScript Programming Language](http://javascript.crockford.com/),
-[Standard ECMA-262 3rd Edition - December 1999](http://www.ecma-international.org/publications/files/ecma-st/ECMA-262.pdf).
-JSON is a text format that is completely language independent but uses
-conventions that are familiar to programmers of the C-family of languages,
-including C, C++, C#, Java, JavaScript, Perl, Python, and many others.
-These properties make JSON an ideal data-interchange language.
-
-JSON is built on two structures:
-
-- A collection of name/value pairs. In various languages, this is realized as an object, record, struct, dictionary, hash table, keyed list, or associative array.
-
-- An ordered list of values. In most languages, this is realized as an array, vector, list, or sequence.</li>
 
 <li>Provides an interface for various ways of
 retrieving source code comments.</li>
@@ -245,34 +229,16 @@ retrieving source code comments.</li>
 
 ```js
 const SourceCodeFactory = require("./source-code-factory");
+// eslint-disable-next-line no-unused-vars
+const {JsonString} = require("../typedef");
 const {get} = require("lodash");
-
-/**
- * JSON (JavaScript Object Notation) is a lightweight data-interchange format,
- * based on a subset of the
- * [JavaScript Programming Language](http://javascript.crockford.com/),
- * [Standard ECMA-262 3rd Edition - December 1999](http://www.ecma-international.org/publications/files/ecma-st/ECMA-262.pdf).
- * JSON is a text format that is completely language independent but uses
- * conventions that are familiar to programmers of the C-family of languages,
- * including C, C++, C#, Java, JavaScript, Perl, Python, and many others.
- * These properties make JSON an ideal data-interchange language.
- *
- * JSON is built on two structures:
- *
- * - A collection of name/value pairs. In various languages, this is realized as an object, record, struct, dictionary, hash table, keyed list, or associative array.
- *
- * - An ordered list of values. In most languages, this is realized as an array, vector, list, or sequence.
- *
- * @typedef {string} JsonString
- * @see https://www.json.org/
- */
 
 /**
  * Provides an interface for various ways of
  * retrieving source code comments.
  *
  * @class CommentsStrategy
- * @abstract
+ *
  * @prop {array.<String>} [files=[]] - An array of source code file paths.
  *
  * @param {array.<String>} [files=[]] - An array of source code file paths.
@@ -286,6 +252,7 @@ class CommentsStrategy {
   /**
    * Provides tokenized JSDoc.
    *
+   * @abstract
    * @method parse
    * @memberof CommentsStrategy
    * @instance
@@ -303,6 +270,7 @@ class CommentsStrategy {
   /**
    * Serializes comments as JSON.
    *
+   * @abstract
    * @method toString
    * @memberof CommentsStrategy
    * @instance
@@ -322,7 +290,7 @@ module.exports = CommentsStrategy;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong><code>CommentsStrategy</code> is referenced <em>6</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>CommentsStrategy</code> is referenced <em>8</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
 
 <ol>
 
@@ -330,13 +298,17 @@ module.exports = CommentsStrategy;
 
   <li>File name: <samp>require [26 : 33]</samp></li>
 
-  <li>File name: <samp>get [67 : 70]</samp></li>
+  <li>File name: <samp>JsonString [110 : 120]</samp></li>
 
-  <li>File name: <samp>require [74 : 81]</samp></li>
+  <li>File name: <samp>require [124 : 131]</samp></li>
 
-  <li>File name: <samp>module [2110 : 2116]</samp></li>
+  <li>File name: <samp>get [154 : 157]</samp></li>
 
-  <li>File name: <samp>CommentsStrategy [2127 : 2143]</samp></li>
+  <li>File name: <samp>require [161 : 168]</samp></li>
+
+  <li>File name: <samp>module [1226 : 1232]</samp></li>
+
+  <li>File name: <samp>CommentsStrategy [1243 : 1259]</samp></li>
 
 </ol>
 
@@ -1946,7 +1918,7 @@ Plugin Definition
  * Create class-responsibilities-collaborators
  * reporting model objects.
  *
- * @module eslint-plugin-crc/lib/crc
+ * @module crc
  */
 
 /*
@@ -1975,10 +1947,6 @@ const crc = requireIndex(__dirname);
  *----------------------------------------------------------------------------
  */
 
-/**
- * @name eslint-plugin-crc/lib/crc
- */
-
 module.exports = crc;
 
 ```
@@ -1990,19 +1958,19 @@ module.exports = crc;
 
 <ol>
 
-  <li>File name: <samp>requireIndex [342 : 354]</samp></li>
+  <li>File name: <samp>requireIndex [320 : 332]</samp></li>
 
-  <li>File name: <samp>require [357 : 364]</samp></li>
+  <li>File name: <samp>require [335 : 342]</samp></li>
 
-  <li>File name: <samp>crc [421 : 424]</samp></li>
+  <li>File name: <samp>crc [399 : 402]</samp></li>
 
-  <li>File name: <samp>requireIndex [427 : 439]</samp></li>
+  <li>File name: <samp>requireIndex [405 : 417]</samp></li>
 
-  <li>File name: <samp>__dirname [440 : 449]</samp></li>
+  <li>File name: <samp>__dirname [418 : 427]</samp></li>
 
-  <li>File name: <samp>module [684 : 690]</samp></li>
+  <li>File name: <samp>module [618 : 624]</samp></li>
 
-  <li>File name: <samp>crc [701 : 704]</samp></li>
+  <li>File name: <samp>crc [635 : 638]</samp></li>
 
 </ol>
 
