@@ -34,14 +34,14 @@
 - [Refactoring catalog](Refactoring-catalog)
 - [Refactorings by category](Refactorings-by-category)
 
-**Report Examples**
+**:bar_chart: Report Examples**
 
 - [`eslint-plugin-crc` CRC Model report](CRC-Model-report-sample)
 
 **Resources**
 
-- [Notes](Notes)
-- [Glossary](Common-Vocabulary)
 - [ESTree AST Descriptor Syntax](ESTree-AST-Descriptor-Syntax)
+- [Glossary](Common-Vocabulary)
 - [Resources](Resources)
 - [Software's semantic intent](Software's-semantic-intent)
+- [TechRadar cheatsheet](TechRadar-cheatsheet)
