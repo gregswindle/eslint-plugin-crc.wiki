@@ -40,6 +40,7 @@
 
 **Resources**
 
+- [Notes](Notes)
 - [Glossary](Common-Vocabulary)
 - [ESTree AST Descriptor Syntax](ESTree-AST-Descriptor-Syntax)
 - [Resources](Resources)

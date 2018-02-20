@@ -1,10 +1,11 @@
 # CRC Model Report
 
-> Object count: 12. _Generated on 2018-02-14T15:40:06.104Z_.
+> Object count: 13. _Generated on 2018-02-19T16:19:46.898Z_.
 
 ## Table of contents
 
 - [Object astConfig](#object-astconfig)
+- [class CommentsStrategy](#class-commentsstrategy)
 - [class CrcClass](#class-crcclass)
 - [class CrcCodebase](#class-crccodebase)
 - [class CrcContext](#class-crccontext)
@@ -14,7 +15,7 @@
 - [class CrcResponsibility](#class-crcresponsibility)
 - [Object crc](#object-crc)
 - [class NodeManager](#class-nodemanager)
-- [Object prototypable](#object-prototypable)
+- [class PrototypeInspector](#class-prototypeinspector)
 - [class SourceCodeFactory](#class-sourcecodefactory)
 
 ## CRC Models
@@ -44,7 +45,12 @@
 <tbody>
 <tr valign="top" align="left">
 <td width="50%">
-None found.
+
+<ol>
+
+<li>`eslint-plugin-crc`'s default Espree AST parsing options.</li>
+
+</ol>
 
 </td>
 <td width="50%">
@@ -66,7 +72,7 @@ None found.
 /**
  * `eslint-plugin-crc`'s default Espree AST parsing options.
  *
- * @constant
+ * @static
  * @type {object}
  * @name astConfig
  * @property {boolean} attachComment - Attach comments to the closest relevant
@@ -102,7 +108,6 @@ None found.
  *  all tokens. `tokens` must be set to `true` in order for CRC models to
  *  maintain a list of "references", i.e., where they themselves are referenced.
  *
- * @see module:eslint-plugin-crc/crc
  */
 
 const astConfig = {
@@ -148,13 +153,13 @@ module.exports = Object.freeze(astConfig);
 
 <ol>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>astConfig [1570 : 1579]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>module [1904 : 1910]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>Object [1921 : 1927]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>astConfig [1935 : 1944]</samp></li>
 
 </ol>
 
@@ -163,6 +168,155 @@ module.exports = Object.freeze(astConfig);
 <dd>
 <blockquote>
 /Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/ast-config.js
+</blockquote>
+</dd>
+</dl>
+</details>
+</td>
+</tr>
+</tfoot>
+</table>
+<a name="class-commentsstrategy"></a>
+<table width="100%">
+<thead>
+<tr valign="top" align="left">
+<th colspan="2">
+<h3><samp><a rel="noopener"
+            href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
+            title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>CommentsStrategy</code></samp>
+
+</h3>
+<blockquote>
+eslint-disable-next-line no-unused-vars
+</blockquote>
+</th>
+</tr>
+<tr valign="top" align="left">
+<th>Responsibilities</th>
+<th>Collaborators</th>
+</tr>
+</thead>
+<tbody>
+<tr valign="top" align="left">
+<td width="50%">
+
+<ol>
+
+<li>Provides an interface for various ways of
+retrieving source code comments.</li>
+
+<li>Provides tokenized JSDoc.</li>
+
+<li>Serializes comments as JSON.</li>
+
+</ol>
+
+</td>
+<td width="50%">
+ None found.
+
+</td>
+</tr>
+</tbody>
+<tfoot valign="top" align="left">
+<tr valign="top" align="left" width="100%">
+<td bgcolor="#fcfcfc" colspan="2">
+<details>
+<summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>CommentsStrategy</code> details...</summary>
+<dl><dt><p><strong>Source code</strong></dt>
+<dd>
+<blockquote>
+
+```js
+const SourceCodeFactory = require("./source-code-factory");
+// eslint-disable-next-line no-unused-vars
+const {JsonString} = require("../typedef");
+const {get} = require("lodash");
+
+/**
+ * Provides an interface for various ways of
+ * retrieving source code comments.
+ *
+ * @class CommentsStrategy
+ *
+ * @prop {array.<String>} [files=[]] - An array of source code file paths.
+ *
+ * @param {array.<String>} [files=[]] - An array of source code file paths.
+ */
+
+class CommentsStrategy {
+  constructor (files = []) {
+    this.files = files;
+  }
+
+  /**
+   * Provides tokenized JSDoc.
+   *
+   * @abstract
+   * @method parse
+   * @memberof CommentsStrategy
+   * @instance
+   *
+   * @returns {array.<ESLint.SourceCode#ast#tokensAndComments>} The
+   *  ESLint.SourceCode#ast#tokensAndComments.
+   */
+
+  parse () {
+    return this.files
+      .map((file) => new SourceCodeFactory(file))
+      .map((source) => get(source, "code.tokensAndComments", []));
+  }
+
+  /**
+   * Serializes comments as JSON.
+   *
+   * @abstract
+   * @method toString
+   * @memberof CommentsStrategy
+   * @instance
+   *
+   * @returns {JsonString} A JSON string representation of the comments.
+   */
+
+  toString () {
+    return JSON.stringify(this.parse());
+  }
+}
+
+module.exports = CommentsStrategy;
+
+```
+
+</blockquote>
+</dd><dt><p><strong>References</strong></dt>
+<dd>
+<blockquote><strong><code>CommentsStrategy</code> is referenced <em>8</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
+<ol>
+
+  <li>File name: <samp>SourceCodeFactory [6 : 23]</samp></li>
+
+  <li>File name: <samp>require [26 : 33]</samp></li>
+
+  <li>File name: <samp>JsonString [110 : 120]</samp></li>
+
+  <li>File name: <samp>require [124 : 131]</samp></li>
+
+  <li>File name: <samp>get [154 : 157]</samp></li>
+
+  <li>File name: <samp>require [161 : 168]</samp></li>
+
+  <li>File name: <samp>module [1226 : 1232]</samp></li>
+
+  <li>File name: <samp>CommentsStrategy [1243 : 1259]</samp></li>
+
+</ol>
+
+</blockquote>
+</dd><dt><p><strong>Path</strong></dt>
+<dd>
+<blockquote>
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/comments-strategy.js
 </blockquote>
 </dd>
 </dl>
@@ -182,7 +336,7 @@ module.exports = Object.freeze(astConfig);
 
 </h3>
 <blockquote>
-Create CrcClass.prototype.constructor parameters.
+Default parameters for a CrcClass.
 </blockquote>
 </th>
 </tr>
@@ -194,7 +348,67 @@ Create CrcClass.prototype.constructor parameters.
 <tbody>
 <tr valign="top" align="left">
 <td width="50%">
-None found.
+
+<ol>
+
+<li>Default parameters for a CrcClass.</li>
+
+<li>Create CrcClass.prototype.constructor parameters.</li>
+
+<li>Create a `CrcClass` from ESTree `Nodes` and ESLint Rule `Contexts`.</li>
+
+<li>A CrcClass NullObject.
+
+🔒 **Note:** `NullCrcClass` instances can **only** be created using the
+ static getter `CrcClass.nullObject`.</li>
+
+<li>Creates a `class` representation for use in a CrcClass
+(Class-Responsibility-Collaboration model).</li>
+
+<li>A parameter object that sets all of
+the CrcClass's properties.</li>
+
+<li>The ESLint
+[`SourceCode`](http://bit.ly/2kfR79f) object.</li>
+
+<li>The physcical path the source code
+ file.</li>
+
+<li>Information about the SourceCode.</li>
+
+<li>The source code identifier of the class or
+object to be modeled.</li>
+
+<li>ESTree
+ [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) with locations.</li>
+
+<li>The `prototype` of the object being
+modeled. Defaults to `null`.</li>
+
+<li>const crcClass = new CrcClass({
+  code: sourceCode,
+  meta: {
+    context,
+    description,
+    filePath,
+    references
+  },
+  name: "Bravo",
+  superClass: Alpha
+});</li>
+
+<li>The ESLint
+[`SourceCode`](http://bit.ly/2kfR79f) object.</li>
+
+<li>A CrcMeta instance.</li>
+
+<li>The name of the "class", i.e.,
+ ECMAScript object that is a `prototype` of another constructor function.</li>
+
+<li>The function constructur that this
+ CrcClass isPrototypeOf.</li>
+
+</ol>
 
 </td>
 <td width="50%">
@@ -216,11 +430,18 @@ None found.
 const CrcMeta = require("./crc-meta");
 const CrcResponsibility = require("./crc-responsibility");
 const SourceCodeFactory = require("./source-code-factory");
-const prototypable = require("./prototypable");
+const PrototypeInspector = require("./prototype-inspector");
 const {
   get,
   invoke
 } = require("lodash");
+
+/**
+ * Default parameters for a CrcClass.
+ *
+ * @type {CrcClass~NullCrcClass}
+ * @private
+ */
 
 const defaultConstructorParams = {
   "code": SourceCodeFactory.nullObject,
@@ -243,7 +464,7 @@ const createParamsFromCrcContext = (context) => {
   const code = get(context, "code");
   const nodes = get(context, "nodes");
   const firstNode = get(invoke(nodes, "values().next()"), "value");
-  const proto = prototypable.getPrototypeOf(context);
+  const proto = PrototypeInspector.getPrototypeOf(context);
   const name = get(firstNode, "name") || proto.name;
 
   return {
@@ -253,31 +474,35 @@ const createParamsFromCrcContext = (context) => {
       "description": CrcResponsibility.descriptionFromContext(context),
       "filePath": get(context, "filePath"),
       "kind": proto.meta.kind,
-      "references": prototypable.getScopeOf(context).references
+      "references": PrototypeInspector.getScopeOf(context).references
     },
     name,
     "superClass": proto.superClass
   };
 };
 
-class CrcClass {
   /**
-   * Create a `class` representation for use in a CrcClass
+   * @namespace CrcClass
+   * @kind class
+   *
+   * @classdesc
+   * Creates a `class` representation for use in a CrcClass
    * (Class-Responsibility-Collaboration model).
    *
-   * @param {Object} [params] - A parameter object that sets all of
+   * @param {Object} [params = defaultConstructorParams] - A parameter object that sets all of
    * the CrcClass's properties.
    * @param {SourceCode} [params.code] - The ESLint
-   * {@link http://bit.ly/2kfR79f `SourceCode`} object.
+   * [`SourceCode`](http://bit.ly/2kfR79f) object.
    * @param {string} [params.filePath] - The physcical path the source code
    *  file.
    * @param {CrcMeta} [params.meta] - Information about the SourceCode.
    * @param {string} [params.name] - The source code identifier of the class or
    * object to be modeled.
    * @param {array<ASTNode>} [params.references] - ESTree
-   *  {@link https://goo.gl/yTwW1m#node-objects ASTNodes} with locations.
+   *  [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) with locations.
    * @param {CrcClass} [params.superClass] - The `prototype` of the object being
    * modeled. Defaults to `null`.
+   *
    * @example
    * const crcClass = new CrcClass({
    *   code: sourceCode,
@@ -290,8 +515,19 @@ class CrcClass {
    *   name: "Bravo",
    *   superClass: Alpha
    * });
+   *
+   * @property {SourceCode} code - The ESLint
+   * [`SourceCode`](http://bit.ly/2kfR79f) object.
+   * @property {CrcMeta} meta - A CrcMeta instance.
+   * @property {String} name - The name of the "class", i.e.,
+   *  ECMAScript object that is a `prototype` of another constructor function.
+   * @property {CrcClass} superClass - The function constructur that this
+   *  CrcClass isPrototypeOf.
+   *
+   * @this CrcClass
    */
 
+class CrcClass {
   constructor (params = defaultConstructorParams) {
     this.code = params.code;
     this.meta = params.meta;
@@ -302,11 +538,11 @@ class CrcClass {
   /**
    * Create a `CrcClass` from ESTree `Nodes` and ESLint Rule `Contexts`.
    *
-   * @param {CrcContext} context - A summary object with information to derive
+   * @param {CrcContext} [context=null] - A summary object with information to derive
    * a CrcClass.
    * @example
    * const crcClass = CrcClass.create(context);
-   * @returns {CrcClass} A summary representation of a prototypable object.
+   * @returns {CrcClass|CrcClass~NullCrcClass} A summary representation of a PrototypeInspector object.
    */
 
   static create (context = null) {
@@ -319,12 +555,15 @@ class CrcClass {
 
   /**
    * @static
-   * @description A CrcClass NullObject.
+   * @property {NullCrcClass} nullObject - A CrcClass NullObject.
    *
    * 🔒 **Note:** `NullCrcClass` instances can **only** be created
    *  using the static getter `CrcClass.nullObject`.
-   * @type NullCrcClass
-   * @returns {NullCrcClass} A CrcClass NullObject.
+   * @type CrcClass~NullCrcClass
+   * @memberof CrcClass
+   * @returns {CrcClass~NullCrcClass} A CrcClass NullObject.
+   * @example
+   * const nullCrcClass = CrcClass.nullObject;
    */
 
   static get nullObject () {
@@ -336,6 +575,7 @@ class CrcClass {
      *
      * @extends CrcClass
      * @protected
+     * @memberof CrcClass
      * @inner
      * @example
      * const nullCrcClass = CrcClass.nullObject;
@@ -358,39 +598,39 @@ module.exports = CrcClass;
 
 <ol>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcMeta [6 : 13]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [16 : 23]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcResponsibility [45 : 62]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [65 : 72]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>SourceCodeFactory [104 : 121]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [124 : 131]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>PrototypeInspector [164 : 182]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [185 : 192]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>get [229 : 232]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>invoke [236 : 242]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [247 : 254]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>defaultConstructorParams [368 : 392]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>SourceCodeFactory [407 : 424]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcMeta [447 : 454]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>createParamsFromCrcContext [723 : 749]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>module [4565 : 4571]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcClass [4582 : 4590]</samp></li>
 
 </ol>
 
@@ -430,7 +670,14 @@ Tracks contextual data for a collection of source code files.
 <tbody>
 <tr valign="top" align="left">
 <td width="50%">
-None found.
+
+<ol>
+
+<li>Tracks contextual data for a collection of source code files.</li>
+
+<li>Loads/initializes a `CrcCodebase` from ESLint result objects.</li>
+
+</ol>
 
 </td>
 <td width="50%">
@@ -462,6 +709,14 @@ const defaultConstructorParams = {
 /**
  * Tracks contextual data for a collection of source code files.
  *
+ * @param {array.<Result>} results - All results from ESLint.
+ * @class CrcCodebase
+ *
+ * @prop {Map.<SourceCode>} code - A Map of all SourceCode instances.
+ * @prop {array.<CrcContext>} [contexts=[]] - An array of all CrcContexts.
+ * @prop {array.<string>} [filePaths=[]] - An array of all source code file
+ *  paths.
+ * @prop {Map.<ASTNode>} nodes - A Map of all ASTNodes.
  */
 
 class CrcCodebase {
@@ -471,11 +726,15 @@ class CrcCodebase {
   }
 
   /**
-   * Adds.
+   * Loads/initializes a `CrcCodebase` from ESLint result objects.
    *
-   * @param {array.<Result>} results - All
+   * @method load
+   * @memberOf CrcCodebase
+   * @instance
    *
-   * @returns {type} Description.
+   * @param {array.<Result>} results - All results from ESLint.
+   *
+   * @returns {void}
    */
 
   load (results) {
@@ -504,23 +763,23 @@ module.exports = CrcCodebase;
 
 <ol>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcContext [6 : 16]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [19 : 26]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>sortedUniq [52 : 62]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [66 : 73]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>defaultConstructorParams [92 : 116]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>Map [135 : 138]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>Map [194 : 197]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>module [1422 : 1428]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcCodebase [1439 : 1450]</samp></li>
 
 </ol>
 
@@ -548,7 +807,7 @@ module.exports = CrcCodebase;
 
 </h3>
 <blockquote>
-Provides contextual information about source code.
+A CrcContext NullObject. 🔒 **Note:** `NullCrcContext` instances can **only** be created using the static getter `CrcContext.nullObject`.
 </blockquote>
 </th>
 </tr>
@@ -560,7 +819,25 @@ Provides contextual information about source code.
 <tbody>
 <tr valign="top" align="left">
 <td width="50%">
-None found.
+
+<ol>
+
+<li>A CrcContext NullObject.
+
+🔒 **Note:** `NullCrcContext` instances can **only** be created using the
+ static getter `CrcContext.nullObject`.</li>
+
+<li>Factory method for generating a CrcContext object.</li>
+
+<li>Provides contextual information about source code.</li>
+
+<li>The ESLint.SourceCode for this CrcContext.</li>
+
+<li>The physical location of the source code.</li>
+
+<li>The ASTNodes associated with this CrcContext.</li>
+
+</ol>
 
 </td>
 <td width="50%">
@@ -589,8 +866,15 @@ const defaultConstructorParams = {
 };
 
 /**
+ * @namespace CrcContext
+ * @kind class
+ *
+ * @classdesc
  * Provides contextual information about source code.
  *
+ * @property {SourceCode} code - The ESLint.SourceCode for this CrcContext.
+ * @property {string} filePath - The physical location of the source code.
+ * @property {array.<ASTNode>} nodes - The ASTNodes associated with this CrcContext.
  */
 
 class CrcContext {
@@ -606,8 +890,10 @@ class CrcContext {
    *
    * 🔒 **Note:** `NullCrcContext` instances can **only** be created
    *  using the static getter `CrcContext.nullObject`.
-   * @type NullCrcContext
-   * @returns {NullCrcContext} A CrcContext NullObject.
+   * @type CrcContext~NullCrcContext
+   * @returns {CrcContext~NullCrcContext} A CrcContext NullObject.
+   * @example
+   * const nullCrcContext = CrcContext.nullObject;
    */
 
   static get nullObject () {
@@ -619,6 +905,7 @@ class CrcContext {
      *
      * @extends CrcContext
      * @protected
+     * @memberOf CrcContext
      * @inner
      * @example
      * const nullCrcContext = CrcContext.nullObject;
@@ -656,10 +943,6 @@ class CrcContext {
   }
 }
 
-/**
- * @alias module:eslint-plugin-crc/crc/CrcContext
- */
-
 module.exports = CrcContext;
 
 ```
@@ -671,23 +954,23 @@ module.exports = CrcContext;
 
 <ol>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>NodeManager [6 : 17]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [20 : 27]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>SourceCodeFactory [53 : 70]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [73 : 80]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>defaultConstructorParams [114 : 138]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>SourceCodeFactory [153 : 170]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>Map [216 : 219]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>module [2185 : 2191]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcContext [2202 : 2212]</samp></li>
 
 </ol>
 
@@ -715,7 +998,7 @@ module.exports = CrcContext;
 
 </h3>
 <blockquote>
-A summary object used for reporting.
+A CrcMeta NullObject. 🔒 **Note:** `NullCrcMeta` instances can **only** be created using the static getter `CrcMeta.nullObject`.
 </blockquote>
 </th>
 </tr>
@@ -727,7 +1010,52 @@ A summary object used for reporting.
 <tbody>
 <tr valign="top" align="left">
 <td width="50%">
-None found.
+
+<ol>
+
+<li>A CrcMeta NullObject.
+
+🔒 **Note:** `NullCrcMeta` instances can **only** be created using the
+ static getter `CrcMeta.nullObject`.</li>
+
+<li>Collect metadata for CrcClasses, ESTree
+[ASTNodes](https://goo.gl/yTwW1m#node-objects), and ESLint Contexts.</li>
+
+<li>The ESLint Context object.</li>
+
+<li>A summary of the object's purpose.</li>
+
+<li>The full path to the source code file.</li>
+
+<li>The
+ [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) type.</li>
+
+<li>A list of dependents.</li>
+
+<li>Table of content links for template
+ rendering.</li>
+
+<li>All possible parameters.</li>
+
+<li>The ESLint Context object.</li>
+
+<li>A summary of the object's purpose.</li>
+
+<li>The full path to the source code file.</li>
+
+<li>The
+ [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) type.</li>
+
+<li>A list of dependents.</li>
+
+<li>Table of content links for template
+ rendering.</li>
+
+<li>An HTMLLinkElement string.</li>
+
+<li>A slugified markdown link.</li>
+
+</ol>
 
 </td>
 <td width="50%">
@@ -760,30 +1088,37 @@ const defaultConstructorParams = {
 };
 
 /**
- * A summary object used for reporting.
+ * @class CrcMeta
  *
- * @class
+ * @classdesc
+ * Collect metadata for CrcClasses, ESTree
+ * [ASTNodes](https://goo.gl/yTwW1m#node-objects), and ESLint Contexts.
+ *
+ * @property {Context} context - The ESLint Context object.
+ * @property {string} description - A summary of the object's purpose.
+ * @property {string} filePath - The full path to the source code file.
+ * @property {string} kind - The
+ *  [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) type.
+ * @property {array.<Reference>} references - A list of dependents.
+ * @property {object} toc - Table of content links for template
+ *  rendering.
+ *
+ * @param {Object} [params] - All possible parameters.
+ * @param {Context} [params.context] - The ESLint Context object.
+ * @param {string} [params.description] - A summary of the object's purpose.
+ * @param {string} [params.filePath] - The full path to the source code file.
+ * @param {string} [params.kind] - The
+ *  [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) type.
+ * @param {array.<ASTNode>} [params.references] - A list of dependents.
+ * @param {object} [params.toc] - Table of content links for template
+ *  rendering.
+ * @param {string} [params.toc.anchor] - An HTMLLinkElement string.
+ * @param {string} [params.toc.link] - A slugified markdown link.
+ *
+ * @this CrcMeta
  */
 
 class CrcMeta {
-  /**
-   * Collect metadata for CrcClasses, ESTree
-   * {@link https://goo.gl/yTwW1m#node-objects ASTNodes}, and ESLint Contexts.
-   *
-   * @param {Object} [params] - All possible parameters.
-   * @param {Context} [params.context] - The ESLint Context object.
-   * @param {string} [params.description] - A summary of the object's purpose.
-   * @param {string} [params.filePath] - The full path to the source code file.
-   * @param {string} [params.kind] - The
-   * {@link https://goo.gl/yTwW1m#node-objects ASTNode} type.
-   * @param {array.<ASTNode>} [params.references] - A list of dependents.
-   * @param {object} [params.toc] - Table of content links for template
-   *  rendering.
-   * @param {string} [params.toc.anchor] - An HTMLLinkElement string.
-   * @param {string} [params.toc.link] - A slugified markdown link.
-   * @constructor
-   */
-
   constructor (params = defaultConstructorParams) {
     this.context = params.context;
     this.description = params.description;
@@ -799,8 +1134,11 @@ class CrcMeta {
    *
    * 🔒 **Note:** `NullCrcMeta` instances can **only** be created
    *  using the static getter `CrcMeta.nullObject`.
-   * @type NullCrcMeta
-   * @returns {NullCrcMeta} A CrcMeta NullObject.
+   * @type CrcMeta~NullCrcMeta
+   * @example
+   * const nullCrcMeta = CrcMeta.nullObject;
+   *
+   * @returns {CrcMeta~NullCrcMeta} A CrcMeta NullObject.
    */
 
   static get nullObject () {
@@ -813,6 +1151,7 @@ class CrcMeta {
      * @extends CrcMeta
      * @protected
      * @inner
+     * @memberOf CrcMeta
      * @example
      * const nullCrcMeta = CrcMeta.nullObject;
      */
@@ -833,11 +1172,11 @@ module.exports = CrcMeta;
 
 <ol>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>defaultConstructorParams [7 : 31]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>module [2543 : 2549]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcMeta [2560 : 2567]</samp></li>
 
 </ol>
 
@@ -865,7 +1204,7 @@ module.exports = CrcMeta;
 
 </h3>
 <blockquote>
-Default parameters for a CrcModel NullObject.
+Represents a &lt;strong&gt;Class-Responsibility-Collaboration model&lt;/strong&gt;, which expresses the scope of an object&#39;s behaviors (&lt;strong&gt;&lt;em&gt;responsibilities&lt;/em&gt;&lt;/strong&gt;) and the objects it depends on to fulfill its responsibilities (&lt;strong&gt;&lt;em&gt;collaborators&lt;/em&gt;&lt;/strong&gt;).
 </blockquote>
 </th>
 </tr>
@@ -877,7 +1216,32 @@ Default parameters for a CrcModel NullObject.
 <tbody>
 <tr valign="top" align="left">
 <td width="50%">
-None found.
+
+<ol>
+
+<li>Represents a <strong>Class-Responsibility-Collaboration model</strong>,
+which expresses the scope of an object's behaviors
+(<strong><em>responsibilities</em></strong>) and the objects
+it depends on to fulfill its responsibilities
+(<strong><em>collaborators</em></strong>).</li>
+
+<li>A CrcModel NullObject.
+
+🔒 **Note:** `NullCrcModel` instances can **only** be created using the
+ static getter `CrcModel.nullObject`.</li>
+
+<li>A CrcModel NullObject.
+
+🔒 **Note:** `NullCrcModel` instances can **only** be created
+ using the static getter `CrcModel.nullObject`.</li>
+
+<li>CrcModel~NullCrcModel</li>
+
+<li>const nullCrcModel = CrcModel.nullObject;</li>
+
+<li>A CrcModel NullObject.</li>
+
+</ol>
 
 </td>
 <td width="50%">
@@ -899,12 +1263,10 @@ None found.
 const CrcClass = require("./crc-class");
 const CrcMeta = require("./crc-meta");
 const CrcResponsibility = require("./crc-responsibility");
-const {get} = require("lodash");
 
 /**
- * Default parameters for a CrcModel NullObject.
- *
  * @private
+ * @ignore
  */
 
 const defaultConstructorParams = {
@@ -921,13 +1283,24 @@ const defaultConstructorParams = {
  * it depends on to fulfill its responsibilities
  * (<strong><em>collaborators</em></strong>).
  *
- * @property {CrcClass} class - A summary representation of prototypable
+ * @property {CrcClass} class - Provides a summary representation of PrototypeInspector
  *  objects.
- * @property {array.<CrcClass>} collaborators - An array of zero or more objects
+ * @property {array.<CrcClass>} collaborators - Provides an array of zero or more objects
  *  required to fulfill the CrcModel#class's responsibilities.
- * @property {CrcMeta} meta - Additional information.
- * @property {array.<CrcResponsibility>} responsibilities - A list of
+ * @property {CrcMeta} meta - Provides additional information about the object.
+ * @property {array.<CrcResponsibility>} responsibilities - Provides a list of
  * data this object must maintain and/or operations it must perform.
+ *
+ * @param {Object} [params] - A parameter object that optionally sets all of
+ * the CrcModel's properties.
+ * @param {CrcClass} [params.class] - A <code>class</code> representation.
+ * @param {array.<CrcClass>} [params.collaborators] - A collection of zero or
+ * more CrcClasses that this object depends on.
+ * @param {CrcMeta} [params.meta] - An object with meta data necessary for
+ *  visually rendering the CrcModel.
+ * @param {array.<CrcResponsibility>} [params.responsibilities] - A list of
+ * data this object must maintain and/or operations it must perform.
+ *
  * @example
  * // Pass without parameters to create a NullCrcModel object
  * const crcModel = new CrcModel();
@@ -937,31 +1310,16 @@ const defaultConstructorParams = {
  * const crcModel = new CrcModel({
  *   class
  * });
+ *
+ * @this CrcModel
  */
 
 class CrcModel {
-  /**
-   * Create a shadow Class-Responsibility-Collaboration model.
-   *
-   * @class
-   * @param {Object} [params] - A parameter object that optionally sets all of
-   * the CrcModel's properties.
-   * @param {CrcClass} [params.class] - A <code>class</code> representation.
-   * @param {array.<CrcClass>} [params.collaborators] - A collection of zero or
-   * more CrcClasses that this object depends on.
-   * @param {CrcMeta} [params.meta] - An object with meta data necessary for
-   *  visually rendering the CrcModel.
-   * @param {array.<CrcResponsibility>} [params.responsibilities] - A list of
-   * data this object must maintain and/or operations it must perform.
-   */
-
   constructor (params = defaultConstructorParams) {
     this.class = params.class;
     this.collaborators = params.collaborators;
     this.meta = params.meta;
-    this.responsibilities =
-      get(CrcResponsibility.create(params.class), "all") || [];
-    CrcResponsibility.assign(this.class);
+    this.responsibilities = CrcResponsibility.create(this.class);
   }
 
   /**
@@ -970,8 +1328,10 @@ class CrcModel {
    *
    * 🔒 **Note:** `NullCrcModel` instances can **only** be created
    *  using the static getter `CrcModel.nullObject`.
-   * @type NullCrcModel
-   * @returns {NullCrcModel} A CrcModel NullObject.
+   * @type CrcModel~NullCrcModel
+   * @example
+   * const nullCrcModel = CrcModel.nullObject;
+   * @returns {CrcModel~NullCrcModel} A CrcModel NullObject.
    */
 
   static get nullObject () {
@@ -984,6 +1344,7 @@ class CrcModel {
      * @extends CrcModel
      * @protected
      * @inner
+     * @memberOf CrcModel
      * @example
      * const nullCrcModel = CrcModel.nullObject;
      */
@@ -1000,35 +1361,31 @@ module.exports = CrcModel;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong><code>CrcModel</code> is referenced <em>13</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>CrcModel</code> is referenced <em>11</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
 
 <ol>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcClass [6 : 14]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [17 : 24]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcMeta [47 : 54]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [57 : 64]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcResponsibility [86 : 103]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [106 : 113]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>defaultConstructorParams [178 : 202]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcClass [222 : 230]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcMeta [267 : 274]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>module [2983 : 2989]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
-
-  <li>File name: <samp>[ : ]</samp></li>
-
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcModel [3000 : 3008]</samp></li>
 
 </ol>
 
@@ -1056,7 +1413,7 @@ module.exports = CrcModel;
 
 </h3>
 <blockquote>
-Generates an array of `CrcClasses`.
+Creates a report from all ECMAScript resources.
 </blockquote>
 </th>
 </tr>
@@ -1068,7 +1425,19 @@ Generates an array of `CrcClasses`.
 <tbody>
 <tr valign="top" align="left">
 <td width="50%">
-None found.
+
+<ol>
+
+<li>Creates a report from all ECMAScript resources.</li>
+
+<li>Generates an array of CrcModels.</li>
+
+<li>Provides all CrcModels for a set of source
+ code files.</li>
+
+<li>Provides the AST for a set of source code files.</li>
+
+</ol>
 
 </td>
 <td width="50%">
@@ -1092,7 +1461,15 @@ const CrcCodebase = require("./crc-codebase");
 const CrcModel = require("./crc-model");
 
 /**
- * Generates an array of `CrcClasses`.
+ * @class CrcReporter
+ *
+ * @classdesc Generates an array of CrcModels.
+ *
+ * @prop {array.<CrcModel>} crcModels - Provides all CrcModels for a set of source
+ *  code files.
+ * @prop {CrcCodebase} codebase - Provides the AST for a set of source code files.
+ *
+ * @this CrcReporter
  */
 
 class CrcReporter {
@@ -1102,7 +1479,7 @@ class CrcReporter {
   }
 
   /**
-   * Create a report from all ECMAScript resources.
+   * Creates a report from all ECMAScript resources.
    *
    * @param {array.<Result>} results - A list of result objects.
    *
@@ -1139,21 +1516,21 @@ module.exports = CrcReporter;
 
 <ol>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcClass [6 : 14]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [17 : 24]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcCodebase [47 : 58]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [61 : 68]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcModel [94 : 102]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [105 : 112]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>module [1136 : 1142]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>CrcReporter [1153 : 1164]</samp></li>
 
 </ol>
 
@@ -1181,7 +1558,7 @@ module.exports = CrcReporter;
 
 </h3>
 <blockquote>
-Evaluates objects for declarations of intent, i.e., responsibility.
+Get all responsibilities.
 </blockquote>
 </th>
 </tr>
@@ -1193,7 +1570,28 @@ Evaluates objects for declarations of intent, i.e., responsibility.
 <tbody>
 <tr valign="top" align="left">
 <td width="50%">
-None found.
+
+<ol>
+
+<li>Get all responsibilities.</li>
+
+<li>A factory method that generates a doctrine AST and
+responsibility string.</li>
+
+<li>Retrieve the purpose of an object based on its JSDoc description tag's value.</li>
+
+<li>Creates an instance of CrcResponsibility, which evaluates objects
+for declarations of intent, i.e., responsibility.</li>
+
+<li>A list of doctrine comments.</li>
+
+<li>A list of descriptions.</li>
+
+<li>The description for a given CrcClass.</li>
+
+<li>The ECMAScript object under analysis.</li>
+
+</ol>
 
 </td>
 <td width="50%">
@@ -1214,95 +1612,181 @@ None found.
 ```js
 const doctrine = require("doctrine");
 const doctrineOpts = require("./doctrine-opts");
+const {
+  first,
+  get,
+  isEmpty,
+  pull,
+  replace
+} = require("lodash");
 
-const {first, get, isEmpty, replace} = require("lodash");
+/**
+ * @private
+ * @ignore
+ */
 
-const getDescriptionFromTags = (comments) => {
+const cleanText = (text) => {
+  const SINGLE_SPACE = " ";
+
+  return replace(text, /\s+/gim, SINGLE_SPACE).trim();
+};
+
+/**
+ * @private
+ * @ignore
+ */
+
+const getComments = (crcClass) => get(crcClass, "code.ast.comments", [])
+  .map((comment) => doctrine.parse(get(comment, "value"), doctrineOpts.parse));
+
+/**
+ * @private
+ * @ignore
+ */
+
+const getPrimaryDescription =
+  (comments) => get(comments.find((comment) => !isEmpty(get(comment, "description"))), "description", "");
+
+/**
+ * @private
+ * @ignore
+ */
+
+const pullAllTags = (comments) => {
   const comment = comments.find((cmt) => {
     const tags = get(cmt, "tags", []);
     return tags.find((tag) => doctrineOpts.descriptions.includes(tag.title));
   });
-  const tags = get(comment, "tags", []);
+  return get(comment, "tags", []);
+};
+
+/**
+ * @private
+ * @ignore
+ */
+
+const getDescriptionsFromTags = (comments) => {
+  const tags = pullAllTags(comments);
+  return pull(tags.map((tag) => get(tag, "description", null)), null);
+};
+
+/**
+ * @private
+ * @ignore
+ */
+
+const getDescriptionFromTags = (comments) => {
+  const tags = pullAllTags(comments);
   return get(first(tags), "description");
 };
 
-const getPrimaryDescription =
-  (comments) => get(
-    comments.find((comment) => !isEmpty(comment.description)),
-    "description"
-  );
+/**
+ * @private
+ * @ignore
+ */
+
+const getDescriptionFromContext = (context) => {
+  const cxtComments = context.code.ast.comments;
+  const comments = cxtComments.map((comment) => doctrine.parse(comment.value, {
+    "recoverable": true,
+    "sloppy": true,
+    "unwrap": true
+  }));
+
+  const description =
+    getPrimaryDescription(comments) || getDescriptionFromTags(comments);
+
+  return cleanText(description);
+};
 
 /**
- * Evaluates objects for declarations of intent, i.e., responsibility.
+ * @private
+ * @ignore
+ */
+
+const getDescription =
+  (crcClass) => cleanText(getDescriptionFromContext(crcClass.meta.context));
+
+/**
+ * @private
+ * @ignore
+ */
+
+const getAllDescriptions = (comments) => {
+  const descriptions =
+    comments
+      .filter((comment) => !isEmpty(get(comment, "description")))
+      .map((comment) => get(comment, "description"))
+      .filter((description) => !description.startsWith("eslint-disable"));
+  const tagDescriptions = getDescriptionsFromTags(comments);
+  return descriptions.concat(tagDescriptions);
+};
+
+/**
+ * @class CrcResponsibility
  *
+ * @classdesc
+ * Creates an instance of CrcResponsibility, which evaluates objects
+ * for declarations of intent, i.e., responsibility.
+ *
+ * @property {array.<Comment>} comments - A list of doctrine comments.
+ * @property {array.<string>} descriptions - A list of descriptions.
+ * @property {string} primary - The description for a given CrcClass.
+ *
+ * @param {CrcClass} crcClass - The ECMAScript object under analysis.
+ *
+ * @this CrcResponsibility
  */
 
 class CrcResponsibility {
   constructor (crcClass) {
     this.comments = getComments(crcClass);
-
-    // This.all = getDescriptionsFromTags(this.comments);
+    this.descriptions = getAllDescriptions(this.comments);
+    this.primary = getDescription(crcClass);
   }
 
   /**
-   * A factory method that generates a
-   * {@link https://github.com/eslint/doctrine doctrine} AST and
-   * responsibility string (if found).
+   * Get all responsibilities.
    *
+   * @memberof CrcResponsibility
+   * @instance
+   *
+   * @returns {array.<string>} An arrary of resposibilities.
+   */
+
+  valueOf () {
+    return this.descriptions;
+  }
+
+  /**
+   * A factory method that generates a doctrine AST and
+   * responsibility string.
+   *
+   * @static
    * @param {ASTNode} node - An ESLint representation of ECMAScript programming
    * elements.
-   * @param {Context} context - A summary object with `SourceCode` and file info.
-   * @returns {CrcResponsibility} An object with a `doctrine` AST and the
-   * stated responsibility for the `node`.
+   * @param {Context} context - A summary object with SourceCode and file info.
+   * @returns {CrcResponsibility} An object with a doctrine AST and the
+   * stated responsibility for the node.
    */
 
   static create (crcClass) {
     return new CrcResponsibility(crcClass);
   }
 
+  /**
+   * Retrieve the purpose of an object based on its JSDoc description tag's value.
+   *
+   * @static
+   * @method descriptionFromContext
+   * @param {CrcContext} context - The context of the object.
+   * @returns {string} A declaration of purpose.
+   */
+
   static descriptionFromContext (context) {
-    const cxtComments = get(context, "code.ast.comments", []);
-    const comments = cxtComments.map((comment) => doctrine.parse(comment.value, {
-      "recoverable": true,
-      "sloppy": true,
-      "unwrap": true
-    }));
-
-    const description =
-      getPrimaryDescription(comments) || getDescriptionFromTags(comments);
-
-    return replace(description, /\s+/gim, " ").trim();
-  }
-
-  static assign (crcClass) {
-    setDescription(crcClass);
+    return getDescriptionFromContext(context);
   }
 }
-
-const getComments = (crcClass) => {
-  const comments = get(crcClass, "code.ast.comments", []);
-  return comments.map((comment) => doctrine.parse(comment.value, doctrineOpts.parse));
-};
-
-const getDescription =
-  (crcClass) => CrcResponsibility.descriptionFromContext(crcClass.meta.context);
-
-/**
- * Assigns a value to CrcClass#description, if one exists in JSDoc comments.
- *
- * @param {CrcClass} crcClass - The object/class we want to describe.
- *
- * @returns {void} Void.
- *
- * @example
- * setDescription(crcClass);
- * @ignore
- * @private
- */
-
-const setDescription = (crcClass) => {
-  crcClass.meta.description = getDescription(crcClass);
-};
 
 module.exports = CrcResponsibility;
 
@@ -1311,41 +1795,51 @@ module.exports = CrcResponsibility;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong><code>CrcResponsibility</code> is referenced <em>16</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>CrcResponsibility</code> is referenced <em>21</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
 
 <ol>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>doctrine [6 : 14]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [17 : 24]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>doctrineOpts [44 : 56]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [59 : 66]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>first [97 : 102]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>get [106 : 109]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>isEmpty [113 : 120]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>pull [124 : 128]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>replace [132 : 139]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [144 : 151]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>cleanText [202 : 211]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>getComments [352 : 363]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>getPrimaryDescription [538 : 559]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>pullAllTags [708 : 719]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>getDescriptionsFromTags [981 : 1004]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>getDescriptionFromTags [1174 : 1196]</samp></li>
+
+  <li>File name: <samp>getDescriptionFromContext [1337 : 1362]</samp></li>
+
+  <li>File name: <samp>getDescription [1752 : 1766]</samp></li>
+
+  <li>File name: <samp>getAllDescriptions [1885 : 1903]</samp></li>
+
+  <li>File name: <samp>module [4014 : 4020]</samp></li>
+
+  <li>File name: <samp>CrcResponsibility [4031 : 4048]</samp></li>
 
 </ol>
 
@@ -1387,7 +1881,21 @@ Create class-responsibilities-collaborators reporting model objects.
 <tbody>
 <tr valign="top" align="left">
 <td width="50%">
-None found.
+
+<ol>
+
+<li>Create class-responsibilities-collaborators
+reporting model objects.</li>
+
+<li>---------------------------------------------------------------------------
+Requirements
+---------------------------------------------------------------------------</li>
+
+<li>----------------------------------------------------------------------------
+Plugin Definition
+----------------------------------------------------------------------------</li>
+
+</ol>
 
 </td>
 <td width="50%">
@@ -1410,7 +1918,7 @@ None found.
  * Create class-responsibilities-collaborators
  * reporting model objects.
  *
- * @module eslint-plugin-crc/crc
+ * @module crc
  */
 
 /*
@@ -1419,7 +1927,18 @@ None found.
  *---------------------------------------------------------------------------
  */
 
+/**
+ * @private
+ * @ignore
+ */
+
 const requireIndex = require("requireindex");
+
+/**
+ * @private
+ * @ignore
+ */
+
 const crc = requireIndex(__dirname);
 
 /*
@@ -1439,19 +1958,19 @@ module.exports = crc;
 
 <ol>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>requireIndex [320 : 332]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [335 : 342]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>crc [399 : 402]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>requireIndex [405 : 417]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>__dirname [418 : 427]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>module [618 : 624]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>crc [635 : 638]</samp></li>
 
 </ol>
 
@@ -1479,7 +1998,7 @@ module.exports = crc;
 
 </h3>
 <blockquote>
-A utility object that manages {@link https://goo.gl/yTwW1m#node-objects ASTNode} identity and parsing.
+A utility object that manages [`ASTNode`](https://goo.gl/yTwW1m#node-objects) identity and parsing.
 </blockquote>
 </th>
 </tr>
@@ -1491,7 +2010,18 @@ A utility object that manages {@link https://goo.gl/yTwW1m#node-objects ASTNode}
 <tbody>
 <tr valign="top" align="left">
 <td width="50%">
-None found.
+
+<ol>
+
+<li>A utility object that manages [`ASTNode`](https://goo.gl/yTwW1m#node-objects) identity and parsing.</li>
+
+<li>Provides all nodes within an `eslint.SourceCode`
+ object.</li>
+
+<li>Gets a unique key for [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) in source code
+ files.</li>
+
+</ol>
 
 </td>
 <td width="50%">
@@ -1511,23 +2041,26 @@ None found.
 
 ```js
 const estraverse = require("estraverse");
-const prototypable = require("./prototypable");
+const PrototypeInspector = require("./prototype-inspector");
 const {get} = require("lodash");
 
 /**
- * A utility object that manages {@link https://goo.gl/yTwW1m#node-objects ASTNode} identity and parsing.
+ * A utility object that manages [`ASTNode`](https://goo.gl/yTwW1m#node-objects) identity and parsing.
+ *
+ * @class
  */
 
 class NodeManager {
   /**
-   * @static getAllNodes - Provide all nodes within an `eslint.SourceCode`
+   * Provides all nodes within an `eslint.SourceCode`
    *  object.
    *
+   * @static
    * @param {string} namespace  The full path to a source file appended with
    *  a hash (#) to identify specific objects.
    * @param {SourceCode} sourceCode An `eslint.SourceCode` object.
    *
-   * @returns {Map.<string, ASTNode>} A Map of all {@link https://goo.gl/yTwW1m#node-objects ASTNodes}, referencable by
+   * @returns {Map.<string, ASTNode>} A Map of all [`ASTNodes`](https://goo.gl/yTwW1m#node-objects), referencable by
    *  source file.
    */
 
@@ -1544,11 +2077,12 @@ class NodeManager {
   }
 
   /**
-   * @static getNamespace - Provides a unique key for {@link https://goo.gl/yTwW1m#node-objects ASTNodes} in source code
+   * Gets a unique key for [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) in source code
    *  files.
    *
+   * @static
    * @param {string} filePath - The path to the file with source code.
-   * @param {ASTNode} node    - The {@link https://goo.gl/yTwW1m#node-objects ASTNode} within a source code file.
+   * @param {ASTNode} node    - The [`ASTNode`](https://goo.gl/yTwW1m#node-objects) within a source code file.
    *
    * @returns {string|null} The source code file path followed by #Identifier.name
    *  (if applicable).
@@ -1562,11 +2096,11 @@ class NodeManager {
   }
 
   /**
-   * @static getNodeName - Provides the name of an {@link https://goo.gl/yTwW1m#node-objects ASTNode}.
+   * @static getNodeName - Provides the name of an [`ASTNode`](https://goo.gl/yTwW1m#node-objects).
    *
-   * @param {ASTNode} node - The {@link https://goo.gl/yTwW1m#node-objects ASTNode} within a source code file.
+   * @param {ASTNode} node - The [`ASTNode`](https://goo.gl/yTwW1m#node-objects) within a source code file.
    *
-   * @returns {string} The name of an {@link https://goo.gl/yTwW1m#node-objects ASTNode}, prepended by `/#`.
+   * @returns {string} The name of an [`ASTNode`](https://goo.gl/yTwW1m#node-objects), prepended by `/#`.
    */
 
   static getNodeName (node) {
@@ -1578,7 +2112,7 @@ class NodeManager {
   }
 }
 
-Object.assign(NodeManager, prototypable);
+Object.assign(NodeManager, PrototypeInspector);
 
 module.exports = NodeManager;
 
@@ -1591,27 +2125,27 @@ module.exports = NodeManager;
 
 <ol>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>estraverse [6 : 16]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [19 : 26]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>PrototypeInspector [48 : 66]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [69 : 76]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>get [110 : 113]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [117 : 124]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>Object [2047 : 2053]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>NodeManager [2061 : 2072]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>PrototypeInspector [2074 : 2092]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>module [2096 : 2102]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>NodeManager [2113 : 2124]</samp></li>
 
 </ol>
 
@@ -1628,20 +2162,18 @@ module.exports = NodeManager;
 </tr>
 </tfoot>
 </table>
-<a name="object-prototypable"></a>
+<a name="class-prototypeinspector"></a>
 <table width="100%">
 <thead>
 <tr valign="top" align="left">
 <th colspan="2">
 <h3><samp><a rel="noopener"
-            href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object"
-            title="The Object constructor creates an object wrapper.">Object</a><code>prototypable</code></samp>
-
-<samp>extends</samp> <code>eslintScope</code>
+            href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
+            title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>PrototypeInspector</code></samp>
 
 </h3>
 <blockquote>
-Detect the prototype of an {@link https://goo.gl/yTwW1m#node-objects ASTNode}.
+Detects the prototype of an object whenever possible.
 </blockquote>
 </th>
 </tr>
@@ -1653,7 +2185,17 @@ Detect the prototype of an {@link https://goo.gl/yTwW1m#node-objects ASTNode}.
 <tbody>
 <tr valign="top" align="left">
 <td width="50%">
-None found.
+
+<ol>
+
+<li>Detects the prototype of an object whenever possible.</li>
+
+<li>Returns a prototype [`ASTNode`](https://goo.gl/yTwW1m#node-objects).</li>
+
+<li>Returns the [`Scope`](https://goo.gl/AXjJ84#scope-interface) for
+a given Context.</li>
+
+</ol>
 
 </td>
 <td width="50%">
@@ -1666,7 +2208,7 @@ None found.
 <tr valign="top" align="left" width="100%">
 <td bgcolor="#fcfcfc" colspan="2">
 <details>
-<summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>prototypable</code> details...</summary>
+<summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>PrototypeInspector</code> details...</summary>
 <dl><dt><p><strong>Source code</strong></dt>
 <dd>
 <blockquote>
@@ -1727,7 +2269,8 @@ const visitClass = (context) => {
  */
 
 const visitNewExpression = (context) => {
-  const descriptor = "ExpressionStatement > [left.property.name=\"prototype\"]" +
+  const descriptor =
+    "ExpressionStatement > [left.property.name=\"prototype\"]" +
     "[right.type=\"NewExpression\"]";
   const node = queryContext(context, descriptor);
   return {
@@ -1796,127 +2339,112 @@ const visitPrototypeConstructor = (context) => {
 };
 
 /**
- * @private
- * @ignore
+ * Detects the prototype of an object whenever possible.
+ *
+ * @class
+ * @throws {TypeError} ⛔️  **Note:** PrototypeInspector does not have a
+ * working constructor. Invoking new PrototypeInspector will throw a TypeError.
  */
 
-const getPrototypeOf = (node) => {
-  let index = 0;
-  const ONE = 1;
-  let proto = nullResult;
-  const fns = [
-    visitClass,
-    visitNewExpression,
-    visitPrototypeConstructor,
-    visitObjectExpression
-  ];
-
-  for (; index < fns.length; index += ONE) {
-    proto = fns[index](node);
-    if (isString(proto.name)) {
-      break;
-    }
+class PrototypeInspector {
+  constructor () {
+    const msg = "PrototypeInspector is static and does not " +
+      "have a working constructor.";
+    throw new TypeError(msg);
   }
 
-  return proto;
-};
-
-/**
- * @private
- * @ignore
- */
-
-const getScopeOf = (context) => {
-  const scopeManager = eslintScope.analyze(context.code.ast);
-  return scopeManager.acquire(context.code.ast);
-};
-
-/**
- * Detect the prototype of an
- * {@link https://goo.gl/yTwW1m#node-objects ASTNode}.
- *
- * @name prototypable
- * @exports eslint-plugin-crc/crc/prototypable
- * @constant
- */
-
-const prototypable = {
   /**
-   * Returns a prototype {@link https://goo.gl/yTwW1m#node-objects ASTNode}.
+   * Returns a prototype [`ASTNode`](https://goo.gl/yTwW1m#node-objects).
    *
    * @param {ASTNode} node - A node to check. This node type is one of
    *   `Program`, `FunctionDeclaratikon`, `FunctionExpression`, and
    *   `ArrowFunctionExpression`.
+   * @memberOf PrototypeInspector
    * @returns {ASTNode} The node's prototype.
+   * @static
    */
 
-  getPrototypeOf,
+  static getPrototypeOf (node) {
+    let index = 0;
+    const ONE = 1;
+    let proto = nullResult;
+    const fns = [
+      visitClass,
+      visitNewExpression,
+      visitPrototypeConstructor,
+      visitObjectExpression
+    ];
+
+    for (; index < fns.length; index += ONE) {
+      proto = get(fns, index)(node);
+      if (isString(get(proto, "name"))) {
+        break;
+      }
+    }
+
+    return proto;
+  }
 
   /**
-   * Returns the {@link https://goo.gl/AXjJ84#scope-interface Scope} for
+   * Returns the [`Scope`](https://goo.gl/AXjJ84#scope-interface) for
    * a given Context.
    *
    * @param {CrcContext} context - A CrcContext instance.
-   * @returns {@link https://goo.gl/AXjJ84#scope-interface Scope} The scope.
+   * @memberOf PrototypeInspector
+   * @returns {Scope} The ESLint [`Scope`](https://goo.gl/AXjJ84#scope-interface).
+   * @static
    */
 
-  getScopeOf
-};
+  static getScopeOf (context) {
+    const scopeManager = eslintScope.analyze(context.code.ast);
+    return scopeManager.acquire(context.code.ast);
+  }
+}
 
-module.exports = prototypable;
+module.exports = PrototypeInspector;
 
 ```
 
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong><code>prototypable</code> is referenced <em>22</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>PrototypeInspector</code> is referenced <em>17</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
 
 <ol>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>eslintScope [6 : 17]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [20 : 27]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>esquery [51 : 58]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [61 : 68]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>first [91 : 96]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>get [100 : 103]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>isString [107 : 115]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [120 : 127]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>nullResult [178 : 188]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>queryContext [311 : 323]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>visitClass [463 : 473]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>visitNewExpression [786 : 804]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>getSuperClass [1187 : 1200]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>visitObjectExpression [1469 : 1490]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>visitPrototypeConstructor [2085 : 2110]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>module [4079 : 4085]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
-
-  <li>File name: <samp>[ : ]</samp></li>
-
-  <li>File name: <samp>[ : ]</samp></li>
-
-  <li>File name: <samp>[ : ]</samp></li>
-
-  <li>File name: <samp>[ : ]</samp></li>
-
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>PrototypeInspector [4096 : 4114]</samp></li>
 
 </ol>
 
@@ -1924,7 +2452,7 @@ module.exports = prototypable;
 </dd><dt><p><strong>Path</strong></dt>
 <dd>
 <blockquote>
-/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/prototypable.js
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/prototype-inspector.js
 </blockquote>
 </dd>
 </dl>
@@ -1944,7 +2472,7 @@ module.exports = prototypable;
 
 </h3>
 <blockquote>
-A helper object that generates ESLint {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} objects.
+A helper object that generates ESLint [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) objects.
 </blockquote>
 </th>
 </tr>
@@ -1956,7 +2484,25 @@ A helper object that generates ESLint {@link https://goo.gl/Gp7Xjs#sourcecode So
 <tbody>
 <tr valign="top" align="left">
 <td width="50%">
-None found.
+
+<ol>
+
+<li>A helper object that generates ESLint
+[`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) objects.</li>
+
+<li>Generates an AST from source code text.</li>
+
+<li>A [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) NullObject.
+
+🔒 **Note:** `NullSourceCode` instances can **only** be created
+ using the static getter `SourceCode.nullObject`.</li>
+
+<li>An ESLint [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) NullObject.
+
+🔒 **Note:** `NullSourceCode` instances can **only** be created using the
+ static getter `SourceCode.nullObject`.</li>
+
+</ol>
 
 </td>
 <td width="50%">
@@ -1983,29 +2529,29 @@ const path = require("path");
 const {SourceCode} = require("eslint");
 
 /**
- * @private
- * @ignore
- */
-
-const toSourceString = (filePath) => fs.readFileSync(path.resolve(filePath)).toString();
-
-/**
  * A helper object that generates ESLint
- * {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} objects.
+ * [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) objects.
  *
- * @hideconstructor
- * @static
+ * @class
  */
 
 class SourceCodeFactory {
+  constructor (filePath) {
+    // eslint-disable-next-line security/detect-non-literal-fs-filename
+    const src = fs.readFileSync(path.resolve(filePath)).toString();
+    const ast = SourceCodeFactory.getAst(src);
+    this.code = SourceCodeFactory.create(src, ast);
+  }
+
   /**
    * @static Factory method for creating an ESLint SourceCode object.
    *
    * @param {string} src - The raw source code.
    * @param {AST} ast - An Abstract Syntax Tree.
    *
-   * @returns {SourceCode} An ESLint {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode}
-   *  object.
+   * @returns {SourceCode} An ESLint
+   *  [SourceCode](https://goo.gl/Gp7Xjs#sourcecode) object.
+   * @memberOf SourceCodeFactory
    */
 
   static create (src, ast) {
@@ -2017,25 +2563,36 @@ class SourceCodeFactory {
     return SourceCodeFactory.nullObject;
   }
 
+  /**
+   * Generates an AST from source code text.
+   *
+   * @static
+   * @param {string} src - The source code text.
+   * @returns {ASTNode} An ESTree spec-compliant ASTNode.
+   * @memberof SourceCodeFactory
+   */
+
   static getAst (src) {
     return espree.parse(src, astConfig);
   }
 
   /**
-   * A {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} NullObject.
+   * A [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) NullObject.
    *
    * 🔒 **Note:** `NullSourceCode` instances can **only** be created
    *  using the static getter `SourceCode.nullObject`.
    *
    * @static
    * @type NullSourceCode
+   * @example
+   * const nullSourceCode = SourceCode.nullObject;
    * @returns {NullSourceCode} A
-   * {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} NullObject.
+   * [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) NullObject.
    */
 
   static get nullObject () {
     /**
-     * An ESLint {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} NullObject.
+     * An ESLint [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) NullObject.
      *
      * 🔒 **Note:** `NullSourceCode` instances can **only** be created using the
      *  static getter `SourceCode.nullObject`.
@@ -2043,9 +2600,10 @@ class SourceCodeFactory {
      * @extends SourceCode
      * @protected
      * @inner
+     * @memberOf SourceCodeFactory
      * @example
      * const nullSourceCode = SourceCode.nullObject;
-     * @see {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode}
+     * @see [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode)
      */
 
     class NullSourceCode extends SourceCode {}
@@ -2058,7 +2616,7 @@ class SourceCodeFactory {
 
   /**
    * @static parse - Generate an ESLint
-   * {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} object from an ESLint
+   * [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) object from an ESLint
    * {@link  https://goo.gl/XMjsa1#the-result-object Result}
    * object's `filePath`.
    *
@@ -2066,16 +2624,14 @@ class SourceCodeFactory {
    * {@link  https://goo.gl/XMjsa1#the-result-object Result} object.
    *
    * @returns {SourceCode} An ESLint
-   * {@link https://goo.gl/Gp7Xjs#sourcecode SourceCode} object.
+   * [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) object.
    *
    * @see ESLint formatter
    * {@link  https://goo.gl/XMjsa1#the-result-object Result}
    */
 
   static parse (result) {
-    const src = toSourceString(result.filePath);
-    const ast = SourceCodeFactory.getAst(src);
-    return SourceCodeFactory.create(src, ast);
+    return new SourceCodeFactory(result.filePath).code;
   }
 }
 
@@ -2086,39 +2642,37 @@ module.exports = SourceCodeFactory;
 </blockquote>
 </dd><dt><p><strong>References</strong></dt>
 <dd>
-<blockquote><strong><code>SourceCodeFactory</code> is referenced <em>15</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+<blockquote><strong><code>SourceCodeFactory</code> is referenced <em>14</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
 
 <ol>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>astConfig [6 : 15]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [18 : 25]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>crcLogger [49 : 58]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [61 : 68]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>espree [93 : 99]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [102 : 109]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>fs [127 : 129]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [132 : 139]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>path [159 : 163]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [166 : 173]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>SourceCode [190 : 200]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>require [204 : 211]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>module [3179 : 3185]</samp></li>
 
-  <li>File name: <samp>[ : ]</samp></li>
-
-  <li>File name: <samp>[ : ]</samp></li>
+  <li>File name: <samp>SourceCodeFactory [3196 : 3213]</samp></li>
 
 </ol>
 
@@ -2135,3 +2689,13 @@ module.exports = SourceCodeFactory;
 </tr>
 </tfoot>
 </table>
+
+
+---
+
+Thanks for using [`eslint-plugin-crc`](https://github.com/gregswindle/eslint-plugin-crc#eslint-plugin-crc)!
+
+[![PRs Welcome][makeapullrequest-image]][makeapullrequest-url]
+
+[makeapullrequest-image]: https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square
+[makeapullrequest-url]: http://makeapullrequest.com

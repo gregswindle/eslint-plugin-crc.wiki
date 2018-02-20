@@ -22,103 +22,48 @@ The `npm version` command runs these scripts in the following order:
 2. `version`
 3. `postversion`
 
-### 2.1. Organize before you bump
+### 2.1. Release management
 
-Versioning requires coordinating several configuration management tasks that you don't want to try and remember. (Trust me.)
+`eslint-plugin-crc` uses [semantic-release] and several plugins to automate semver bumps, CHANGELOG updates, GitHub releases, and `npm` registration:
 
-> ###### :white_check_mark: Recommended CHANGELOG workflow
->
-> 1. Make changes
-> 2. Commit those changes
-> 3. Make sure Travis turns green
-> 4. Bump version in package.json
-> 5. `conventionalChangelog`
-> 6. Commit `package.json` and `CHANGELOG.md` files
-> 7. Tag
-> 8. Push
-> 9. `conventionalGithubReleaser`
->
-> ###### References
-> * [`conventional-changelog-cli`]:
- Recommended workflow](https://www.npmjs.com/package/conventional-changelog-cli#recommended-workflow) for details.
-> * [`conventional-recommended-bump`](https://github.com/conventional-changelog-archived-repos/conventional-recommended-bump) - Attempts to determine the type of bump to make based on config.
-> * [`conventional-github-releaser`](https://github.com/conventional-changelog/conventional-github-releaser) - Make a new GitHub release from git metadata.
-> * [`conventional-commits-detector`](https://github.com/conventional-changelog/conventional-commits-detector) - Detect what commit message convention your repository is using.
-
-The [_Publish node module_](https://gist.github.com/stevemao/280ef22ee861323993a0) gist (copied below), is a good example of automating releases (in the context of Node.js packages):
-
-```sh
-# np.sh
-# npm publish with goodies
-# prerequisites:
-# `npm install -g trash conventional-recommended-bump conventional-changelog conventional-github-releaser conventional-commits-detector json`
-# `np` with optional argument `patch`/`minor`/`major`/`<version>`
-# defaults to conventional-recommended-bump
-# and optional argument preset `angular`/ `jquery` ...
-# defaults to conventional-commits-detector
-np() {
-    travis status --no-interactive &&
-    trash node_modules &>/dev/null;
-    git pull --rebase &&
-    npm install &&
-    npm test &&
-    cp package.json _package.json &&
-    preset=`conventional-commits-detector` &&
-    echo $preset &&
-    bump=`conventional-recommended-bump -p angular` &&
-    echo ${1:-$bump} &&
-    npm --no-git-tag-version version ${1:-$bump} &>/dev/null &&
-    conventional-changelog -i CHANGELOG.md -s -p ${2:-$preset} &&
-    git add CHANGELOG.md &&
-    version=`cat package.json | json version` &&
-    git commit -m"docs(CHANGELOG): $version" &&
-    mv -f _package.json package.json &&
-    npm version ${1:-$bump} -m "chore(release): %s" &&
-    git push --follow-tags &&
-    conventional-github-releaser -p ${2:-$preset} &&
-    npm publish
-}
-
-# apm publish with goodies
-ap() {
-    travis status --no-interactive &&
-    trash node_modules &>/dev/null;
-    git pull --rebase &&
-    npm install &&
-    apm install &&
-    npm test && # checking coding styles or non atom related tests maybe
-    apm test &&
-    cp package.json _package.json &&
-    preset=`conventional-commits-detector` &&
-    echo $preset &&
-    bump=`conventional-recommended-bump -p angular` &&
-    echo ${1:-$bump} &&
-    npm --no-git-tag-version version ${1:-$bump} &>/dev/null &&
-    conventional-changelog -i CHANGELOG.md -s -p ${2:-$preset} &&
-    git add CHANGELOG.md &&
-    version=`cat package.json | json version` &&
-    git commit -m":memo: CHANGELOG for $version" &&
-    mv -f _package.json package.json &&
-    apm publish ${1:-$bump} &&
-    git push --follow-tags &&
-    conventional-github-releaser -p ${2:-$preset}
-}
-``` 
-
-### 2.2.  `npm version`
-
-> :white_check_mark: This command executes the `preversion`, `version`, and `postversion` scripts in sequence. It also bumps your `package.json`'s version.
-
-```
-$ npm version patch --force -m "v%s"
+```json
+    "@semantic-release/changelog": "1.0.1",
+    "@semantic-release/git": "3.0.1",
+    "@semantic-release/npm": "3.0.2",
+    "semantic-release": "^12.4.1",
 ```
 
-> :information_source: `npm version` is part of the Node package manager. Run `npm version --help` at the root of your project before you go crazy with it.
+The `npm-script` <samp>release</samp> coordinates:
 
-###### References
+```json
+"release": {
+    "verifyConditions": [
+      "@semantic-release/changelog",
+      "@semantic-release/npm",
+      "@semantic-release/git",
+      "@semantic-release/github"
+    ],
+    "publish": [
+      "@semantic-release/changelog",
+      "@semantic-release/npm",
+      "@semantic-release/git",
+      "@semantic-release/github"
+    ]
+  }
+```
 
-* ["Update package.json version automatically."](http://stackoverflow.com/a/39396977)
-* `package.json`'s [`preversion`](https://github.com/gregswindle/eslint-plugin-crc/blob/develop/package.json#L40) and [`postversion`](https://github.com/gregswindle/eslint-plugin-crc/blob/develop/package.json#L42) scripts
+Finally, TravisCI executes semantic-release after any successful merge into `master`:
+
+```yaml
+jobs:
+  include:
+    - stage: release
+      deploy:
+        provider: npm
+        skip_cleanup: true
+        script:
+          - npx travis-deploy-once "npx semantic-release"
+```
 
 ### 2.3. Remove a tag
 
@@ -197,5 +142,29 @@ $ git push origin --delete <branch_name>
 ## 4. Delivery with [`npm-scripts`](https://docs.npmjs.com/misc/scripts)
 
 Once all features are done, done, and done for [MVP 1](https://github.com/gregswindle/eslint-plugin-crc/milestone/1), I'll bump the project to [semantic version](http://semver.org/) 1.0.0 and publish the project on the public [npm registery](https://www.npmjs.com/).
+
+## 5. Node.js Release Working Group
+
+> :speech_balloon: nodejs/Release. (2018). GitHub. Retrieved 20 February 2018, from https://github.com/nodejs/Release/blob/master/README.md
+
+## [Release schedule](https://github.com/nodejs/Release#nodejs-release-working-group)
+
+| Release | Status              | Codename   |Initial Release | Active LTS Start | Maintenance LTS Start | End-of-life               |
+| :--:    | :---:               | :---:      | :---:          | :---:            | :---:                 | :---:                     |
+| v0.10.x | **End-of-Life**     | -          | 2013-03-11     | -                | 2015-10-01            | 2016-10-31                |
+| v0.12.x | **End-of-Life**     | -          | 2015-02-06     | -                | 2016-04-01            | 2016-12-31                |
+| [4.x][] | **Maintenance LTS** | [Argon][]  | 2015-09-08     | 2015-10-01       | 2017-04-01            | 2018-04-30                |
+| 5.x     | **End-of-Life**     |            | 2015-10-29     |                  |                       | 2016-06-30                |
+| [6.x][] | **Active LTS**      | [Boron][]  | 2016-04-26     | 2016-10-18       | 2018-04-30            | April 2019                |
+| 7.x     | **End-of-Life**     |            | 2016-10-25     |                  |                       | 2017-06-30                |
+| [8.x][] | **Active LTS**      | [Carbon][] | 2017-05-30     | 2017-10-31       | April 2019            | December 2019<sup>1</sup> |
+| 9.x     | **Current Release** |            | 2017-10-01     |                  |                       | June 2018                 |
+| 10.x    | **Pending**         | Pending    | Apr 2018       | October 2018     | April 2020            | April 2021                |
+
+Dates are subject to change.
+
+* <sup>1</sup>: The 8.x *Maintenance* LTS cycle is currently scheduled to expire
+  early on December 31, 2019 to align with the scheduled End-of-Life of
+  OpenSSL-1.0.2.
 
 > :information_source: The wiki page [**Semantic versioning**](Semantic-versioning) explains how this project versions its product.
