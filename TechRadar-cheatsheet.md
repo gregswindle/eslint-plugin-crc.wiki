@@ -1,70 +1,37 @@
-> 🤔 This page is a simple "scratchpad" for capturing thoughts, questions, and generally feeding the analytical muse.
+:memo: A cheatsheet for generating TechRadar quadrant and status labels from
+`fakeimg.pl`, an SVG image placeholder service.
 
-## Is an in-memory data-store needed?
+## Table of contents
 
-Maybe look into:
+- [1. Languages and Frameworks](#1-languages-and-frameworks)
+    - [1.1. Labels](#11-labels)
+    - [1.2. Link references ![Markdown][icon-md]](#12-link-references-markdownicon-md)
+- [2. Platforms](#2-platforms)
+    - [2.1. Labels](#21-labels)
+    - [2.2. Link references ![Markdown][icon-md]](#22-link-references-markdownicon-md)
+- [3. Techniques](#3-techniques)
+    - [3.1. Labels](#31-labels)
+    - [3.2. Link references ![Markdown][icon-md]](#32-link-references-markdownicon-md)
+- [4. Tools](#4-tools)
+    - [4.1. Labels](#41-labels)
+    - [4.2. Link references ![Markdown][icon-md]](#42-link-references-markdownicon-md)
 
-### `LokiJS`
+## 1. Languages and Frameworks
 
-- _Description:_
+### 1.1. Labels ![SVG][icon-svg]
 
-    > LokiJS is a document oriented database written in javascript, published under MIT License. Its purpose is to store javascript objects as documents in a nosql fashion and retrieve them with a similar mechanism. Runs in node (including cordova/phonegap and node-webkit), nativescript and the browser.
-
-- _Links:_
-
-    > * [🌐 LokiJS web site](http://lokijs.org/)
-    >
-    > * [:octocat: source code](https://github.com/techfort/LokiJS)
-
-
-### `TaffyDB`
-
-- _Description:_
-
-    > TaffyDB is an open source JavaScript library that provides powerful in-memory database capabilities to both browser and server applications.
-
-- _Links:_
-
-    > * [🌐 TaffyDB web site](http://taffydb.com/)
-    >
-    > * [:octocat: source code](https://github.com/typicaljoe/taffydb)
-
-### Evaluations
-
-- _Google Trends:_
-
-    > [Interest in `lokijs` is greater than `TaffyDB`](https://trends.google.com/trends/explore?cat=31&q=lokijs,taffydb), according to Google Trends. <sup>[Worldwide, Past 12 months, Programming, Web search, as of 2018-02-17]</sup>
-
-- _[`npms.io`](https://npms.io/):_
-
-    > * [LokiJS][npms-lokijs-url]<br>[![Loki score](https://badges.npms.io/lokijs.svg?style=flat-square)][npms-lokijs-url]
-    >
-    > * [TaffyDB][npms-taffydb-url]<br>[![TaffyDB score](https://badges.npms.io/taffydb.svg?style=flat-square)][npms-taffydb-url]
-
-- _[`package-quality`][package-quality-url]:_
-
-    > * [![LokiJS Package Quality](http://npm.packagequality.com/badge/lokijs.png)][package-quality-loki-url]
-    >
-    > * [![TaffyDB Package Quality](http://npm.packagequality.com/badge/taffydb.png)][package-quality-taffydb-url]
-
-## TechRadar labels cheatsheet
-
-### Languages and Frameworks
-
-#### Labels
-
-* _Quadrant:_
+- _Quadrant:_
 
     > ![TechRadar quadrant: Languages and Frameworks][label-tech-radar-langs-frameworks-img]
 
-* _Rings:_
+- _Rings:_
 
     > ![Adopt][label-tech-radar-langs-frameworks-adopt-img]
     > ![Trial][label-tech-radar-langs-frameworks-trial-img]
     > ![Assess][label-tech-radar-langs-frameworks-assess-img]
     > ![Hold][label-tech-radar-langs-frameworks-hold-img]
 
-#### Markdown
+### 1.2. Link references ![Markdown][icon-md]
 
 ```markdown
 <!-- QUADRANT 4: Languages and Frameworks -->
@@ -79,22 +46,22 @@ Maybe look into:
 [label-tech-radar-langs-frameworks-hold-img]: https://fakeimg.pl/80x40/b32059/FFF/?text=Hold&font_size=18
 ```
 
-### Platforms
+## 2. Platforms
 
-#### Labels
+### 2.1. Labels ![SVG][icon-svg]
 
-* _Quadrant:_
+- _Quadrant:_
 
     > ![TechRadar quadrant: Platforms][label-tech-radar-platforms-img]
 
-* _Rings:_
+- _Rings:_
 
     > ![Adopt][label-tech-radar-platforms-adopt-img]
     > ![Trial][label-tech-radar-platforms-trial-img]
     > ![Assess][label-tech-radar-platforms-assess-img]
     > ![Hold][label-tech-radar-platforms-hold-img]
 
-#### Markdown
+### 2.2. Link references ![Markdown][icon-md]
 
 ```markdown
 <!-- QUADRANT 3: Platforms -->
@@ -109,22 +76,19 @@ Maybe look into:
 [label-tech-radar-platforms-hold-img]: https://fakeimg.pl/80x40/f38a3e/FFF/?text=Hold&font_size=18
 ```
 
-### Techniques
+## 3. Techniques
 
-#### Labels
+### 3.1. Labels ![SVG][icon-svg]
 
-* _Quadrant:_
+- _Quadrant:_
 
     > ![TechRadar quadrant: Techniques][label-tech-radar-techniques-img]
 
-* _Rings:_
+- _Rings:_
 
-    > ![Adopt][label-tech-radar-techniques-adopt-img]
-    > ![Trial][label-tech-radar-techniques-trial-img]
-    > ![Assess][label-tech-radar-techniques-assess-img]
-    > ![Hold][label-tech-radar-techniques-hold-img]
+    > ![Adopt][label-tech-radar-techniques-adopt-img] ![Trial][label-tech-radar-techniques-trial-img] ![Assess][label-tech-radar-techniques-assess-img] ![Hold][label-tech-radar-techniques-hold-img]
 
-#### Markdown
+### 3.2. Link references ![Markdown][icon-md]
 
 ```markdown
 <!-- QUADRANT 2: Techniques -->
@@ -139,22 +103,22 @@ Maybe look into:
 [label-tech-radar-techniques-hold-img]: https://fakeimg.pl/80x40/1ebccd/FFF/?text=Hold&font_size=18
 ```
 
-### Tools
+## 4. Tools
 
-#### Labels
+### 4.1. Labels ![SVG][icon-svg]
 
-* _Quadrant:_
+- _Quadrant:_
 
     > ![TechRadar quadrant: Tools][label-tech-radar-tools-img]
 
-* _Rings:_
+- _Rings:_
 
     > ![Adopt][label-tech-radar-tools-adopt-img]
     > ![Trial][label-tech-radar-tools-trial-img]
     > ![Assess][label-tech-radar-tools-assess-img]
     > ![Hold][label-tech-radar-tools-hold-img]
 
-#### Markdown
+### 4.2. Link references ![Markdown][icon-md]
 
 ```markdown
 <!-- QUADRANT 1: Tools -->
@@ -170,6 +134,11 @@ Maybe look into:
 ```
 
 <!--  ⛔️  PLEASE ALPHABETIZE: Hyperlink References  ⛔️ -->
+
+<!-- Icons -->
+
+[icon-md]: icon-markdown-30.png
+[icon-svg]: https://www.w3.org/Icons/SVG/Buttons/svg-w3c-orange.svg
 
 <!-- TechRadar -->
 <!-- QUADRANT 4: Languages and Frameworks -->
