@@ -18,7 +18,7 @@
 
 ## 1. Languages and Frameworks
 
-### 1.1. Labels ![SVG][icon-svg]
+### 1.1. Labels
 
 - _Quadrant:_
 
@@ -48,7 +48,7 @@
 
 ## 2. Platforms
 
-### 2.1. Labels ![SVG][icon-svg]
+### 2.1. Labels
 
 - _Quadrant:_
 
@@ -78,7 +78,7 @@
 
 ## 3. Techniques
 
-### 3.1. Labels ![SVG][icon-svg]
+### 3.1. Labels
 
 - _Quadrant:_
 
@@ -105,7 +105,7 @@
 
 ## 4. Tools
 
-### 4.1. Labels ![SVG][icon-svg]
+### 4.1. Labels
 
 - _Quadrant:_
 

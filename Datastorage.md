@@ -50,13 +50,17 @@
     > - [![TaffyDB Package Quality](http://npm.packagequality.com/badge/taffydb.png)][package-quality-taffydb-url]
 
 - _[`npm-trends`](http://www.npmtrends.com/):_
-    > **lokijs** vs **taffdb** downloads between 2018-08-19 and 2018-02-20
-    > ![lokijs vs taffdb downloads between 2018-08-19 and 2018-02-20](./img-2018-02-20-lokijs-vs-taffydb-npm-trends.png)
+
+    [**`lokijs`** vs **`taffdb`** downloads between 2018-08-19 and 2018-02-20][taffydb-v-lokijs-url].
+
+    > [![lokijs vs taffdb downloads between 2018-08-19 and 2018-02-20][taffydb-v-lokijs-img]][taffydb-v-lokijs-url]
 
 <!--  ⛔️  PLEASE ALPHABETIZE: Hyperlink References  ⛔️ -->
 
 [npms-lokijs-url]: https://npms.io/search?q=lokijs
 [npms-taffydb-url]: https://npms.io/search?q=taffydb
-[package-quality-url]: http://packagequality.com/
 [package-quality-loki-url]: http://packagequality.com/#?package=lokijs
 [package-quality-taffydb-url]: http://packagequality.com/#?package=taffydb
+[package-quality-url]: http://packagequality.com/
+[taffydb-v-lokijs-img]: ./img-2018-02-20-lokijs-vs-taffydb-npm-trends.png
+[taffydb-v-lokijs-url]: http://www.npmtrends.com/lokijs-vs-taffydb
