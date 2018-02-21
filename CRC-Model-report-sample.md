@@ -1,6 +1,6 @@
 # CRC Model Report
 
-> Object count: 13. _Generated on 2018-02-19T16:19:46.898Z_.
+> Object count: 14. _Generated on 2018-02-20T14:11:27.051Z_.
 
 ## Table of contents
 
@@ -16,6 +16,7 @@
 - [Object crc](#object-crc)
 - [class NodeManager](#class-nodemanager)
 - [class PrototypeInspector](#class-prototypeinspector)
+- [class Responsibilities](#class-responsibilities)
 - [class SourceCodeFactory](#class-sourcecodefactory)
 
 ## CRC Models
@@ -33,7 +34,8 @@
 
 </h3>
 <blockquote>
-`eslint-plugin-crc`&#39;s default Espree AST parsing options.
+<p><code>eslint-plugin-crc</code>'s default Espree AST parsing options.</p>
+
 </blockquote>
 </th>
 </tr>
@@ -48,7 +50,8 @@
 
 <ol>
 
-<li>`eslint-plugin-crc`'s default Espree AST parsing options.</li>
+<li><p><code>eslint-plugin-crc</code>'s default Espree AST parsing options.</p>
+</li>
 
 </ol>
 
@@ -187,7 +190,8 @@ module.exports = Object.freeze(astConfig);
 
 </h3>
 <blockquote>
-eslint-disable-next-line no-unused-vars
+<p>eslint-disable-next-line no-unused-vars</p>
+
 </blockquote>
 </th>
 </tr>
@@ -202,12 +206,15 @@ eslint-disable-next-line no-unused-vars
 
 <ol>
 
-<li>Provides an interface for various ways of
-retrieving source code comments.</li>
+<li><p>Provides an interface for various ways of
+retrieving source code comments.</p>
+</li>
 
-<li>Provides tokenized JSDoc.</li>
+<li><p>Provides tokenized JSDoc.</p>
+</li>
 
-<li>Serializes comments as JSON.</li>
+<li><p>Serializes comments as JSON.</p>
+</li>
 
 </ol>
 
@@ -336,7 +343,8 @@ module.exports = CommentsStrategy;
 
 </h3>
 <blockquote>
-Default parameters for a CrcClass.
+<p>Default parameters for a CrcClass.</p>
+
 </blockquote>
 </th>
 </tr>
@@ -351,62 +359,78 @@ Default parameters for a CrcClass.
 
 <ol>
 
-<li>Default parameters for a CrcClass.</li>
+<li><p>Default parameters for a CrcClass.</p>
+</li>
 
-<li>Create CrcClass.prototype.constructor parameters.</li>
+<li><p>Create CrcClass.prototype.constructor parameters.</p>
+</li>
 
-<li>Create a `CrcClass` from ESTree `Nodes` and ESLint Rule `Contexts`.</li>
+<li><p>Create a <code>CrcClass</code> from ESTree <code>Nodes</code> and ESLint Rule <code>Contexts</code>.</p>
+</li>
 
-<li>A CrcClass NullObject.
+<li><p>A CrcClass NullObject.</p>
+<p>🔒 <strong>Note:</strong> <code>NullCrcClass</code> instances can <strong>only</strong> be created using the
+static getter <code>CrcClass.nullObject</code>.</p>
+</li>
 
-🔒 **Note:** `NullCrcClass` instances can **only** be created using the
- static getter `CrcClass.nullObject`.</li>
+<li><p>Creates a <code>class</code> representation for use in a CrcClass
+(Class-Responsibility-Collaboration model).</p>
+</li>
 
-<li>Creates a `class` representation for use in a CrcClass
-(Class-Responsibility-Collaboration model).</li>
+<li><p>A parameter object that sets all of
+the CrcClass's properties.</p>
+</li>
 
-<li>A parameter object that sets all of
-the CrcClass's properties.</li>
+<li><p>The ESLint
+<a href="http://bit.ly/2kfR79f"><code>SourceCode</code></a> object.</p>
+</li>
 
-<li>The ESLint
-[`SourceCode`](http://bit.ly/2kfR79f) object.</li>
+<li><p>The physcical path the source code
+file.</p>
+</li>
 
-<li>The physcical path the source code
- file.</li>
+<li><p>Information about the SourceCode.</p>
+</li>
 
-<li>Information about the SourceCode.</li>
+<li><p>The source code identifier of the class or
+object to be modeled.</p>
+</li>
 
-<li>The source code identifier of the class or
-object to be modeled.</li>
+<li><p>ESTree
+<a href="https://goo.gl/yTwW1m#node-objects"><code>ASTNodes</code></a> with locations.</p>
+</li>
 
-<li>ESTree
- [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) with locations.</li>
+<li><p>The <code>prototype</code> of the object being
+modeled. Defaults to <code>null</code>.</p>
+</li>
 
-<li>The `prototype` of the object being
-modeled. Defaults to `null`.</li>
+<li><p>const crcClass = new CrcClass({
+code: sourceCode,
+meta: {
+context,
+description,
+filePath,
+references
+},
+name: &quot;Bravo&quot;,
+superClass: Alpha
+});</p>
+</li>
 
-<li>const crcClass = new CrcClass({
-  code: sourceCode,
-  meta: {
-    context,
-    description,
-    filePath,
-    references
-  },
-  name: "Bravo",
-  superClass: Alpha
-});</li>
+<li><p>The ESLint
+<a href="http://bit.ly/2kfR79f"><code>SourceCode</code></a> object.</p>
+</li>
 
-<li>The ESLint
-[`SourceCode`](http://bit.ly/2kfR79f) object.</li>
+<li><p>A CrcMeta instance.</p>
+</li>
 
-<li>A CrcMeta instance.</li>
+<li><p>The name of the &quot;class&quot;, i.e.,
+ECMAScript object that is a <code>prototype</code> of another constructor function.</p>
+</li>
 
-<li>The name of the "class", i.e.,
- ECMAScript object that is a `prototype` of another constructor function.</li>
-
-<li>The function constructur that this
- CrcClass isPrototypeOf.</li>
+<li><p>The function constructur that this
+CrcClass isPrototypeOf.</p>
+</li>
 
 </ol>
 
@@ -658,7 +682,8 @@ module.exports = CrcClass;
 
 </h3>
 <blockquote>
-Tracks contextual data for a collection of source code files.
+<p>Tracks contextual data for a collection of source code files.</p>
+
 </blockquote>
 </th>
 </tr>
@@ -673,9 +698,11 @@ Tracks contextual data for a collection of source code files.
 
 <ol>
 
-<li>Tracks contextual data for a collection of source code files.</li>
+<li><p>Tracks contextual data for a collection of source code files.</p>
+</li>
 
-<li>Loads/initializes a `CrcCodebase` from ESLint result objects.</li>
+<li><p>Loads/initializes a <code>CrcCodebase</code> from ESLint result objects.</p>
+</li>
 
 </ol>
 
@@ -807,7 +834,8 @@ module.exports = CrcCodebase;
 
 </h3>
 <blockquote>
-A CrcContext NullObject. 🔒 **Note:** `NullCrcContext` instances can **only** be created using the static getter `CrcContext.nullObject`.
+<p>A CrcContext NullObject. 🔒 <strong>Note:</strong> <code>NullCrcContext</code> instances can <strong>only</strong> be created using the static getter <code>CrcContext.nullObject</code>.</p>
+
 </blockquote>
 </th>
 </tr>
@@ -822,20 +850,25 @@ A CrcContext NullObject. 🔒 **Note:** `NullCrcContext` instances can **only** 
 
 <ol>
 
-<li>A CrcContext NullObject.
+<li><p>A CrcContext NullObject.</p>
+<p>🔒 <strong>Note:</strong> <code>NullCrcContext</code> instances can <strong>only</strong> be created using the
+static getter <code>CrcContext.nullObject</code>.</p>
+</li>
 
-🔒 **Note:** `NullCrcContext` instances can **only** be created using the
- static getter `CrcContext.nullObject`.</li>
+<li><p>Factory method for generating a CrcContext object.</p>
+</li>
 
-<li>Factory method for generating a CrcContext object.</li>
+<li><p>Provides contextual information about source code.</p>
+</li>
 
-<li>Provides contextual information about source code.</li>
+<li><p>The ESLint.SourceCode for this CrcContext.</p>
+</li>
 
-<li>The ESLint.SourceCode for this CrcContext.</li>
+<li><p>The physical location of the source code.</p>
+</li>
 
-<li>The physical location of the source code.</li>
-
-<li>The ASTNodes associated with this CrcContext.</li>
+<li><p>The ASTNodes associated with this CrcContext.</p>
+</li>
 
 </ol>
 
@@ -998,7 +1031,8 @@ module.exports = CrcContext;
 
 </h3>
 <blockquote>
-A CrcMeta NullObject. 🔒 **Note:** `NullCrcMeta` instances can **only** be created using the static getter `CrcMeta.nullObject`.
+<p>A CrcMeta NullObject. 🔒 <strong>Note:</strong> <code>NullCrcMeta</code> instances can <strong>only</strong> be created using the static getter <code>CrcMeta.nullObject</code>.</p>
+
 </blockquote>
 </th>
 </tr>
@@ -1013,47 +1047,63 @@ A CrcMeta NullObject. 🔒 **Note:** `NullCrcMeta` instances can **only** be cre
 
 <ol>
 
-<li>A CrcMeta NullObject.
+<li><p>A CrcMeta NullObject.</p>
+<p>🔒 <strong>Note:</strong> <code>NullCrcMeta</code> instances can <strong>only</strong> be created using the
+static getter <code>CrcMeta.nullObject</code>.</p>
+</li>
 
-🔒 **Note:** `NullCrcMeta` instances can **only** be created using the
- static getter `CrcMeta.nullObject`.</li>
+<li><p>Collect metadata for CrcClasses, ESTree
+<a href="https://goo.gl/yTwW1m#node-objects">ASTNodes</a>, and ESLint Contexts.</p>
+</li>
 
-<li>Collect metadata for CrcClasses, ESTree
-[ASTNodes](https://goo.gl/yTwW1m#node-objects), and ESLint Contexts.</li>
+<li><p>The ESLint Context object.</p>
+</li>
 
-<li>The ESLint Context object.</li>
+<li><p>A summary of the object's purpose.</p>
+</li>
 
-<li>A summary of the object's purpose.</li>
+<li><p>The full path to the source code file.</p>
+</li>
 
-<li>The full path to the source code file.</li>
+<li><p>The
+<a href="https://goo.gl/yTwW1m#node-objects"><code>ASTNodes</code></a> type.</p>
+</li>
 
-<li>The
- [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) type.</li>
+<li><p>A list of dependents.</p>
+</li>
 
-<li>A list of dependents.</li>
+<li><p>Table of content links for template
+rendering.</p>
+</li>
 
-<li>Table of content links for template
- rendering.</li>
+<li><p>All possible parameters.</p>
+</li>
 
-<li>All possible parameters.</li>
+<li><p>The ESLint Context object.</p>
+</li>
 
-<li>The ESLint Context object.</li>
+<li><p>A summary of the object's purpose.</p>
+</li>
 
-<li>A summary of the object's purpose.</li>
+<li><p>The full path to the source code file.</p>
+</li>
 
-<li>The full path to the source code file.</li>
+<li><p>The
+<a href="https://goo.gl/yTwW1m#node-objects"><code>ASTNodes</code></a> type.</p>
+</li>
 
-<li>The
- [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) type.</li>
+<li><p>A list of dependents.</p>
+</li>
 
-<li>A list of dependents.</li>
+<li><p>Table of content links for template
+rendering.</p>
+</li>
 
-<li>Table of content links for template
- rendering.</li>
+<li><p>An HTMLLinkElement string.</p>
+</li>
 
-<li>An HTMLLinkElement string.</li>
-
-<li>A slugified markdown link.</li>
+<li><p>A slugified markdown link.</p>
+</li>
 
 </ol>
 
@@ -1204,7 +1254,8 @@ module.exports = CrcMeta;
 
 </h3>
 <blockquote>
-Represents a &lt;strong&gt;Class-Responsibility-Collaboration model&lt;/strong&gt;, which expresses the scope of an object&#39;s behaviors (&lt;strong&gt;&lt;em&gt;responsibilities&lt;/em&gt;&lt;/strong&gt;) and the objects it depends on to fulfill its responsibilities (&lt;strong&gt;&lt;em&gt;collaborators&lt;/em&gt;&lt;/strong&gt;).
+<p>Represents a <strong>Class-Responsibility-Collaboration model</strong>, which expresses the scope of an object's behaviors (<strong><em>responsibilities</em></strong>) and the objects it depends on to fulfill its responsibilities (<strong><em>collaborators</em></strong>).</p>
+
 </blockquote>
 </th>
 </tr>
@@ -1219,27 +1270,31 @@ Represents a &lt;strong&gt;Class-Responsibility-Collaboration model&lt;/strong&g
 
 <ol>
 
-<li>Represents a <strong>Class-Responsibility-Collaboration model</strong>,
+<li><p>Represents a <strong>Class-Responsibility-Collaboration model</strong>,
 which expresses the scope of an object's behaviors
 (<strong><em>responsibilities</em></strong>) and the objects
 it depends on to fulfill its responsibilities
-(<strong><em>collaborators</em></strong>).</li>
+(<strong><em>collaborators</em></strong>).</p>
+</li>
 
-<li>A CrcModel NullObject.
+<li><p>A CrcModel NullObject.</p>
+<p>🔒 <strong>Note:</strong> <code>NullCrcModel</code> instances can <strong>only</strong> be created using the
+static getter <code>CrcModel.nullObject</code>.</p>
+</li>
 
-🔒 **Note:** `NullCrcModel` instances can **only** be created using the
- static getter `CrcModel.nullObject`.</li>
+<li><p>A CrcModel NullObject.</p>
+<p>🔒 <strong>Note:</strong> <code>NullCrcModel</code> instances can <strong>only</strong> be created
+using the static getter <code>CrcModel.nullObject</code>.</p>
+</li>
 
-<li>A CrcModel NullObject.
+<li><p>CrcModel~NullCrcModel</p>
+</li>
 
-🔒 **Note:** `NullCrcModel` instances can **only** be created
- using the static getter `CrcModel.nullObject`.</li>
+<li><p>const nullCrcModel = CrcModel.nullObject;</p>
+</li>
 
-<li>CrcModel~NullCrcModel</li>
-
-<li>const nullCrcModel = CrcModel.nullObject;</li>
-
-<li>A CrcModel NullObject.</li>
+<li><p>A CrcModel NullObject.</p>
+</li>
 
 </ol>
 
@@ -1413,7 +1468,8 @@ module.exports = CrcModel;
 
 </h3>
 <blockquote>
-Creates a report from all ECMAScript resources.
+<p>Creates a report from all ECMAScript resources.</p>
+
 </blockquote>
 </th>
 </tr>
@@ -1428,14 +1484,18 @@ Creates a report from all ECMAScript resources.
 
 <ol>
 
-<li>Creates a report from all ECMAScript resources.</li>
+<li><p>Creates a report from all ECMAScript resources.</p>
+</li>
 
-<li>Generates an array of CrcModels.</li>
+<li><p>Generates an array of CrcModels.</p>
+</li>
 
-<li>Provides all CrcModels for a set of source
- code files.</li>
+<li><p>Provides all CrcModels for a set of source
+code files.</p>
+</li>
 
-<li>Provides the AST for a set of source code files.</li>
+<li><p>Provides the AST for a set of source code files.</p>
+</li>
 
 </ol>
 
@@ -1558,7 +1618,8 @@ module.exports = CrcReporter;
 
 </h3>
 <blockquote>
-Get all responsibilities.
+<p>Get all responsibilities.</p>
+
 </blockquote>
 </th>
 </tr>
@@ -1573,23 +1634,31 @@ Get all responsibilities.
 
 <ol>
 
-<li>Get all responsibilities.</li>
+<li><p>Get all responsibilities.</p>
+</li>
 
-<li>A factory method that generates a doctrine AST and
-responsibility string.</li>
+<li><p>A factory method that generates a doctrine AST and
+responsibility string.</p>
+</li>
 
-<li>Retrieve the purpose of an object based on its JSDoc description tag's value.</li>
+<li><p>Retrieve the purpose of an object based on its JSDoc description tag's value.</p>
+</li>
 
-<li>Creates an instance of CrcResponsibility, which evaluates objects
-for declarations of intent, i.e., responsibility.</li>
+<li><p>Creates an instance of CrcResponsibility, which evaluates objects
+for declarations of intent, i.e., responsibility.</p>
+</li>
 
-<li>A list of doctrine comments.</li>
+<li><p>A list of doctrine comments.</p>
+</li>
 
-<li>A list of descriptions.</li>
+<li><p>A list of descriptions.</p>
+</li>
 
-<li>The description for a given CrcClass.</li>
+<li><p>The description for a given CrcClass.</p>
+</li>
 
-<li>The ECMAScript object under analysis.</li>
+<li><p>The ECMAScript object under analysis.</p>
+</li>
 
 </ol>
 
@@ -1645,7 +1714,8 @@ const getComments = (crcClass) => get(crcClass, "code.ast.comments", [])
  */
 
 const getPrimaryDescription =
-  (comments) => get(comments.find((comment) => !isEmpty(get(comment, "description"))), "description", "");
+  (comments) => get(comments
+    .find((cmt) => !isEmpty(get(cmt, "description"))), "description", "");
 
 /**
  * @private
@@ -1825,21 +1895,21 @@ module.exports = CrcResponsibility;
 
   <li>File name: <samp>getPrimaryDescription [538 : 559]</samp></li>
 
-  <li>File name: <samp>pullAllTags [708 : 719]</samp></li>
+  <li>File name: <samp>pullAllTags [705 : 716]</samp></li>
 
-  <li>File name: <samp>getDescriptionsFromTags [981 : 1004]</samp></li>
+  <li>File name: <samp>getDescriptionsFromTags [978 : 1001]</samp></li>
 
-  <li>File name: <samp>getDescriptionFromTags [1174 : 1196]</samp></li>
+  <li>File name: <samp>getDescriptionFromTags [1171 : 1193]</samp></li>
 
-  <li>File name: <samp>getDescriptionFromContext [1337 : 1362]</samp></li>
+  <li>File name: <samp>getDescriptionFromContext [1334 : 1359]</samp></li>
 
-  <li>File name: <samp>getDescription [1752 : 1766]</samp></li>
+  <li>File name: <samp>getDescription [1749 : 1763]</samp></li>
 
-  <li>File name: <samp>getAllDescriptions [1885 : 1903]</samp></li>
+  <li>File name: <samp>getAllDescriptions [1882 : 1900]</samp></li>
 
-  <li>File name: <samp>module [4014 : 4020]</samp></li>
+  <li>File name: <samp>module [4011 : 4017]</samp></li>
 
-  <li>File name: <samp>CrcResponsibility [4031 : 4048]</samp></li>
+  <li>File name: <samp>CrcResponsibility [4028 : 4045]</samp></li>
 
 </ol>
 
@@ -1869,7 +1939,8 @@ module.exports = CrcResponsibility;
 
 </h3>
 <blockquote>
-Create class-responsibilities-collaborators reporting model objects.
+<p>Create class-responsibilities-collaborators reporting model objects.</p>
+
 </blockquote>
 </th>
 </tr>
@@ -1884,16 +1955,17 @@ Create class-responsibilities-collaborators reporting model objects.
 
 <ol>
 
-<li>Create class-responsibilities-collaborators
-reporting model objects.</li>
+<li><p>Create class-responsibilities-collaborators
+reporting model objects.</p>
+</li>
 
-<li>---------------------------------------------------------------------------
-Requirements
----------------------------------------------------------------------------</li>
+<li><hr>
+<h2>Requirements</h2>
+</li>
 
-<li>----------------------------------------------------------------------------
-Plugin Definition
-----------------------------------------------------------------------------</li>
+<li><hr>
+<h2>Plugin Definition</h2>
+</li>
 
 </ol>
 
@@ -1998,7 +2070,8 @@ module.exports = crc;
 
 </h3>
 <blockquote>
-A utility object that manages [`ASTNode`](https://goo.gl/yTwW1m#node-objects) identity and parsing.
+<p>A utility object that manages <a href="https://goo.gl/yTwW1m#node-objects"><code>ASTNode</code></a> identity and parsing.</p>
+
 </blockquote>
 </th>
 </tr>
@@ -2013,13 +2086,16 @@ A utility object that manages [`ASTNode`](https://goo.gl/yTwW1m#node-objects) id
 
 <ol>
 
-<li>A utility object that manages [`ASTNode`](https://goo.gl/yTwW1m#node-objects) identity and parsing.</li>
+<li><p>A utility object that manages <a href="https://goo.gl/yTwW1m#node-objects"><code>ASTNode</code></a> identity and parsing.</p>
+</li>
 
-<li>Provides all nodes within an `eslint.SourceCode`
- object.</li>
+<li><p>Provides all nodes within an <code>eslint.SourceCode</code>
+object.</p>
+</li>
 
-<li>Gets a unique key for [`ASTNodes`](https://goo.gl/yTwW1m#node-objects) in source code
- files.</li>
+<li><p>Gets a unique key for <a href="https://goo.gl/yTwW1m#node-objects"><code>ASTNodes</code></a> in source code
+files.</p>
+</li>
 
 </ol>
 
@@ -2173,7 +2249,8 @@ module.exports = NodeManager;
 
 </h3>
 <blockquote>
-Detects the prototype of an object whenever possible.
+<p>Detects the prototype of an object whenever possible.</p>
+
 </blockquote>
 </th>
 </tr>
@@ -2188,12 +2265,15 @@ Detects the prototype of an object whenever possible.
 
 <ol>
 
-<li>Detects the prototype of an object whenever possible.</li>
+<li><p>Detects the prototype of an object whenever possible.</p>
+</li>
 
-<li>Returns a prototype [`ASTNode`](https://goo.gl/yTwW1m#node-objects).</li>
+<li><p>Returns a prototype <a href="https://goo.gl/yTwW1m#node-objects"><code>ASTNode</code></a>.</p>
+</li>
 
-<li>Returns the [`Scope`](https://goo.gl/AXjJ84#scope-interface) for
-a given Context.</li>
+<li><p>Returns the <a href="https://goo.gl/AXjJ84#scope-interface"><code>Scope</code></a> for
+a given Context.</p>
+</li>
 
 </ol>
 
@@ -2461,18 +2541,19 @@ module.exports = PrototypeInspector;
 </tr>
 </tfoot>
 </table>
-<a name="class-sourcecodefactory"></a>
+<a name="class-responsibilities"></a>
 <table width="100%">
 <thead>
 <tr valign="top" align="left">
 <th colspan="2">
 <h3><samp><a rel="noopener"
             href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
-            title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>SourceCodeFactory</code></samp>
+            title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>Responsibilities</code></samp>
 
 </h3>
 <blockquote>
-A helper object that generates ESLint [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) objects.
+<p>Determines the responsibilities of an object.</p>
+
 </blockquote>
 </th>
 </tr>
@@ -2487,20 +2568,123 @@ A helper object that generates ESLint [`SourceCode`](https://goo.gl/Gp7Xjs#sourc
 
 <ol>
 
-<li>A helper object that generates ESLint
-[`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) objects.</li>
+<li><p>Determines the responsibilities of an object.</p>
+</li>
 
-<li>Generates an AST from source code text.</li>
+</ol>
 
-<li>A [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) NullObject.
+</td>
+<td width="50%">
+ None found.
 
-🔒 **Note:** `NullSourceCode` instances can **only** be created
- using the static getter `SourceCode.nullObject`.</li>
+</td>
+</tr>
+</tbody>
+<tfoot valign="top" align="left">
+<tr valign="top" align="left" width="100%">
+<td bgcolor="#fcfcfc" colspan="2">
+<details>
+<summary><img src="icon-javascript-filled-25.png" alt="Select to toggle details" align="top" title="Select to toggle details"><code>Responsibilities</code> details...</summary>
+<dl><dt><p><strong>Source code</strong></dt>
+<dd>
+<blockquote>
 
-<li>An ESLint [`SourceCode`](https://goo.gl/Gp7Xjs#sourcecode) NullObject.
+```js
+const DocumentationCommentsStrategy =
+  require("./comment-strategies/documentation-comments-strategy");
 
-🔒 **Note:** `NullSourceCode` instances can **only** be created using the
- static getter `SourceCode.nullObject`.</li>
+/**
+ * Determines the responsibilities of an object.
+ *
+ * @class Responsibilities
+ */
+
+class Responsibilities {
+  constructor (crcClass) {
+    this.comments = new DocumentationCommentsStrategy([crcClass.meta.filePath]);
+    this.class = crcClass;
+    this.descriptions = null;
+    this.primary = null;
+  }
+}
+
+module.exports = Responsibilities;
+
+```
+
+</blockquote>
+</dd><dt><p><strong>References</strong></dt>
+<dd>
+<blockquote><strong><code>Responsibilities</code> is referenced <em>4</em> times in <em>n<sub>1</sub></em> files.</strong><br><br>
+
+<ol>
+
+  <li>File name: <samp>DocumentationCommentsStrategy [6 : 35]</samp></li>
+
+  <li>File name: <samp>require [40 : 47]</samp></li>
+
+  <li>File name: <samp>module [416 : 422]</samp></li>
+
+  <li>File name: <samp>Responsibilities [433 : 449]</samp></li>
+
+</ol>
+
+</blockquote>
+</dd><dt><p><strong>Path</strong></dt>
+<dd>
+<blockquote>
+/Users/swindle/Projects/github/gregswindle/eslint-plugin-crc/lib/crc/responsibilities.js
+</blockquote>
+</dd>
+</dl>
+</details>
+</td>
+</tr>
+</tfoot>
+</table>
+<a name="class-sourcecodefactory"></a>
+<table width="100%">
+<thead>
+<tr valign="top" align="left">
+<th colspan="2">
+<h3><samp><a rel="noopener"
+            href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class"
+            title="The class declaration creates a new class with a given name using prototype-based inheritance.">class</a><code>SourceCodeFactory</code></samp>
+
+</h3>
+<blockquote>
+<p>A helper object that generates ESLint <a href="https://goo.gl/Gp7Xjs#sourcecode"><code>SourceCode</code></a> objects.</p>
+
+</blockquote>
+</th>
+</tr>
+<tr valign="top" align="left">
+<th>Responsibilities</th>
+<th>Collaborators</th>
+</tr>
+</thead>
+<tbody>
+<tr valign="top" align="left">
+<td width="50%">
+
+<ol>
+
+<li><p>A helper object that generates ESLint
+<a href="https://goo.gl/Gp7Xjs#sourcecode"><code>SourceCode</code></a> objects.</p>
+</li>
+
+<li><p>Generates an AST from source code text.</p>
+</li>
+
+<li><p>A <a href="https://goo.gl/Gp7Xjs#sourcecode"><code>SourceCode</code></a> NullObject.</p>
+<p>🔒 <strong>Note:</strong> <code>NullSourceCode</code> instances can <strong>only</strong> be created
+using the static getter <code>SourceCode.nullObject</code>.</p>
+</li>
+
+<li><p>An ESLint <a href="https://goo.gl/Gp7Xjs#sourcecode"><code>SourceCode</code></a> NullObject.</p>
+<p>🔒 <strong>Note:</strong> <code>NullSourceCode</code> instances can <strong>only</strong> be created using the
+static getter <code>SourceCode.nullObject</code>.</p>
+</li>
 
 </ol>
 
@@ -2690,12 +2874,11 @@ module.exports = SourceCodeFactory;
 </tfoot>
 </table>
 
-
 ---
 
 Thanks for using [`eslint-plugin-crc`](https://github.com/gregswindle/eslint-plugin-crc#eslint-plugin-crc)!
 
-[![PRs Welcome][makeapullrequest-image]][makeapullrequest-url]
+[![PRs Welcome][makeapullrequest-image]][makeapullrequest-url] We welcome contributions with GitHub **issues** and **pull requests**.
 
 [makeapullrequest-image]: https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square
 [makeapullrequest-url]: http://makeapullrequest.com
