@@ -33,7 +33,7 @@
 >
 > Phonological and grammatical rules are not considered part of the lexicon.
 >
-> Lexicon. (2015). SIL Glossary of Linguistic Terms. Retrieved 18 February 2018, from https://glossary.sil.org/term/lexicon
+> _Lexicon._ (2015). _SIL Glossary of Linguistic Terms._ Retrieved 18 February 2018, from <https://glossary.sil.org/term/lexicon>
 
 - [concepts-parser-js](https://github.com/entitizer/concepts-parser-js)
 
@@ -51,7 +51,7 @@
 
 > In the field of artificial intelligence, Semantic role labeling, sometimes also called shallow semantic parsing, is a process in natural language processing that assigns labels to words or phrases in a sentence that indicate their semantic role in the sentence, such as that of an agent, goal, or result.[1] It consists of the detection of the semantic arguments associated with the predicate or verb of a sentence and their classification into their specific roles. For example, given a sentence like "Mary sold the book to John", the task would be to recognize the verb "to sell" as representing the predicate, "Mary" as representing the seller (agent), "the book" as representing the goods (theme), and "John" as representing the recipient. This is an important step towards making sense of the meaning of a sentence. A semantic analysis of this sort is at a lower-level of abstraction than a syntax tree, i.e. it has more categories, thus groups fewer clauses in each category. For instance, "the book belongs to me" would need two labels such as "possessed" and "possessor" whereas "the book was sold to John" would need two other labels such as "goal" (or "theme") and "receiver" (or "recipient") even though these two clauses would be very similar as far as "subject" and "object" functions are concerned.
 >
-> Semantic role labeling. (2018). En.wikipedia.org. Retrieved 18 February 2018, from https://en.wikipedia.org/wiki/Semantic_role_labeling
+> _Semantic role labeling._ (2018). _En.wikipedia.org._ Retrieved 18 February 2018, from <https://en.wikipedia.org/wiki/Semantic_role_labeling>
 
 - [node-red-contrib-srl](https://github.com/GeekEdem/node-red-contrib-srl)
 
