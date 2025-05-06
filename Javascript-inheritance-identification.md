@@ -182,11 +182,15 @@ function f() {
 ### 4.1. Source code
 
 ```js
+// esquery: 
+// FunctionDeclaration > BlockStatement > ExpressionStatement > AssignmentExpression > MemberExpression > ThisExpression
 function Polygon(height, width) {
   this.height = height
   this.width = width
 }
 
+// esquery:
+// FunctionDeclaration > BlockStatement > ExpressionStatement > CallExpression
 function Square(sideLength) {
   // Inherit Polygon's properties.
   // Without Polygon.call (or Polygon.apply),
@@ -197,6 +201,8 @@ function Square(sideLength) {
 // Inherit Polygon's constructor
 // Omitting this results in
 // s instanceof Polygon => false
+// esquery:
+// ExpressionStatement > AssignmentExpression > CallExpression
 Square.prototype = Object.create(Polygon.prototype)
 
 Square.prototype.area = function() {
